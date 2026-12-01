@@ -1,0 +1,225 @@
+# Formato: =id|etiquetas|kcal,proteína,carbos,grasa (por porción, 4 porciones)|descripción
+# ingrediente=cantidad; ...   ·   acción|título|instrucción|minutos   ·   *toque de chef  !error común  >acompañamiento
+# etiquetas: sl=sin lactosa sg=sin gluten lc=bajo en carbohidratos lig=ligero pic=picante
+=1|sl,sg|560,36,58,20|Arroz amarillo con pollo en una sola olla, típico de Goiás, con cúrcuma y un toque de pequi.
+Muslos y contramuslos de pollo=1 kg; Arroz blanco=2 tazas (400 g); Cebolla picada=1 grande; Ajo=4 dientes; Cúrcuma=1 cdta; Pimiento rojo=1/2 unidad; Agua caliente=4 tazas (1 L); Aceite=3 cdas; Limón=1 unidad; Sal=al gusto; Perejil y cebolleta=1 puñado
+temperar|Sazona el pollo|Corta el pollo en presas, sazona con limón, ajo, sal y cúrcuma. Deja reposar 15 minutos.|15
+fritar|Dora el pollo|En una olla grande con aceite caliente, a fuego alto, dora las presas por todos lados hasta que estén bien doradas.|10
+refogar|Sofríe|Baja a fuego medio, agrega cebolla y pimiento y sofríe hasta ablandar.|4
+misturar|Agrega el arroz|Suma el arroz lavado y escurrido y mezcla 2 minutos para que se impregne.|2
+cozinhar|Cocina todo junto|Cubre con el agua caliente, ajusta la sal, tapa y cocina a fuego bajo hasta que el arroz esté seco y suave. El pollo debe llegar a 74 °C.|25
+servir|Termina|Apaga, deja reposar tapado 5 minutos y termina con perejil y cebolleta picados.|5
+*Si consigues pequi en conserva, agrega 4 frutos con el agua: es el sabor auténtico de Goiás.
+!Revolver el arroz mientras cocina: se vuelve pastoso.
+>Ensalada de tomate y pepino
+=2|sl,sg,lc|430,38,12,26|Pollo guisado con quimbombó (okra), al estilo de Minas Gerais.
+Muslos de pollo=1 kg; Quimbombó (okra)=400 g; Cebolla=1 unidad; Ajo=3 dientes; Tomate=2 unidades; Aceite=3 cdas; Vinagre=1 cda; Agua=2 tazas; Sal y pimienta=al gusto; Cebolleta=al gusto
+temperar|Sazona|Sazona el pollo con sal, pimienta y ajo picado. Reposa 10 minutos.|10
+cortar|Prepara el quimbombó|Lava y SECA bien el quimbombó, corta en rodajas y mézclalo con el vinagre para quitar la baba.|8
+fritar|Dora el pollo|En aceite caliente a fuego alto, dora las presas por todos lados.|10
+cozinhar|Guisa|Agrega cebolla y tomate, sofríe, suma el agua, tapa y cocina a fuego medio hasta que el pollo esté tierno.|25
+fritar|Saltea el quimbombó aparte|En otra sartén con poco aceite, saltea el quimbombó a fuego alto hasta que deje de soltar baba.|6
+misturar|Une y sirve|Junta el quimbombó al pollo, cocina 5 minutos más y termina con cebolleta.|5
+*Saltear el quimbombó aparte y a fuego fuerte es el secreto para que no quede baboso.
+!Lavar el quimbombó y no secarlo: suelta mucha baba.
+>Polenta blanda o arroz blanco
+=3|sl,sg|420,32,30,18|Pollo guisado con papas en salsa de tomate, el clásico de casa.
+Muslos y contramuslos=1 kg; Papas=4 medianas; Cebolla=1 unidad; Ajo=3 dientes; Tomate=3 unidades; Pasta de tomate=2 cdas; Pimentón dulce=1 cdta; Aceite=2 cdas; Agua=2 tazas; Sal, pimienta y perejil=al gusto
+temperar|Sazona|Sazona el pollo con sal, pimienta, ajo y pimentón.|10
+fritar|Dora|Dora las presas en aceite caliente a fuego alto.|8
+refogar|Sofríe|Agrega cebolla y tomate picados y la pasta de tomate; sofríe 4 minutos.|4
+cozinhar|Guisa|Suma el agua, tapa y cocina 15 minutos a fuego medio.|15
+cozinhar|Agrega las papas|Agrega las papas en cubos grandes y cocina hasta que estén tiernas y la salsa espese.|20
+servir|Sirve|Corrige la sal y termina con perejil.|1
+*Corta las papas del mismo tamaño para que se cocinen parejas.
+!Agregar las papas al inicio: se deshacen.
+>Arroz blanco
+=4|sg|520,36,14,36|Strogonoff de pollo cremoso con champiñones, ketchup y mostaza.
+Pechuga de pollo en tiras=700 g; Cebolla=1 unidad; Ajo=2 dientes; Champiñones=200 g; Kétchup=3 cdas; Mostaza=1 cda; Crema de leche=1 caja (200 g); Mantequilla=1 cda; Aceite=1 cda; Sal y pimienta=al gusto
+temperar|Sazona|Sazona el pollo con sal y pimienta.|3
+fritar|Dora|En mantequilla y aceite bien calientes, dora el pollo en dos tandas.|8
+refogar|Sofríe|Agrega cebolla, ajo y champiñones; cocina hasta que se doren.|5
+misturar|Salsa|Suma kétchup y mostaza, mezcla y apaga el fuego.|2
+cozinhar|Crema|Incorpora la crema de leche y calienta a fuego bajo, sin hervir, 2 minutos.|2
+servir|Sirve|Sirve de inmediato con arroz y papas paja.|1
+*Agrega la crema con el fuego apagado: queda sedosa y no se corta.
+!Hervir la crema: se separa y queda granulada.
+>Arroz blanco y papas paja
+=5|sg|560,38,30,30|Fricassé de pollo con maíz y crema, gratinado con queso y papas paja.
+Pechuga de pollo cocida y desmenuzada=600 g; Maíz en conserva=1 lata (200 g); Crema de leche=1 caja (200 g); Queso crema=150 g; Cebolla=1 unidad; Ajo=2 dientes; Mozzarella rallada=150 g; Papas paja=100 g; Aceite=1 cda; Sal=al gusto
+cozinhar|Cocina el pollo|Cocina la pechuga en agua con sal 20 minutos y desmenúzala.|20
+refogar|Sofríe|Sofríe cebolla y ajo en aceite y agrega el pollo desmenuzado.|5
+misturar|Crema de maíz|Licúa el maíz con la crema de leche y el queso crema; mezcla con el pollo.|4
+assar|Gratina|Pasa a una fuente, cubre con mozzarella y hornea a 200 °C hasta dorar.|15
+servir|Termina|Al servir, cubre con papas paja.|1
+*Pon las papas paja solo al servir para que queden crujientes.
+!Gratinar con el horno frío: el queso suelta grasa y no dora.
+>Arroz blanco
+=6|sl,sg,lc|430,34,4,30|Pollo a la passarinho: trocitos fritos crujientes con mucho ajo, para picar.
+Alitas o pollo en trozos pequeños=1 kg; Ajo=8 dientes; Limón=2 unidades; Fécula de maíz=3 cdas; Aceite para freír=1 L; Sal y pimienta=al gusto; Perejil=al gusto
+cortar|Corta|Corta el pollo en trozos pequeños con hueso.|8
+temperar|Marina|Sazona con jugo de limón, sal, pimienta y la mitad del ajo. Reposa 30 minutos.|30
+misturar|Seca y enharina|Seca bien los trozos y pásalos ligeramente por la fécula.|4
+fritar|Fríe|Fríe en aceite a 170 °C, en tandas, hasta dorar y que el interior llegue a 74 °C.|12
+fritar|Ajo frito|Fríe el resto del ajo laminado hasta dorar claro y escúrrelo.|2
+servir|Sirve|Cubre el pollo con el ajo frito y perejil.|1
+*Fríe en tandas pequeñas: el aceite no se enfría y queda crujiente.
+!Ajo muy dorado: amarga.
+>Limón y salsa picante
+=7|sg|540,40,10,38|Pollo desmenuzado con catupiry (queso crema) cremoso y gratinado.
+Pechuga de pollo=700 g; Catupiry o queso crema=200 g; Cebolla=1 unidad; Ajo=2 dientes; Tomate=2 unidades; Crema de leche=100 g; Mozzarella=100 g; Aceite=1 cda; Sal y orégano=al gusto
+cozinhar|Cocina y desmenuza|Cocina el pollo en agua con sal y desmenúzalo.|20
+refogar|Sofríe|Sofríe cebolla, ajo y tomate; suma el pollo y la crema de leche.|6
+misturar|Arma|Pon el pollo en una fuente y cubre con el catupiry en cucharadas.|3
+assar|Gratina|Cubre con mozzarella y orégano y gratina a 200 °C.|15
+servir|Sirve|Sirve caliente.|1
+*El catupiry en cucharadas (no mezclado) deja bolsitas cremosas al gratinar.
+!Pollo sin sazonar antes de desmenuzar: queda insípido.
+>Arroz blanco y ensalada
+=8|sl,sg|520,40,14,34|Xinxim de gallina bahiano, con maní, castañas, camarón seco y aceite de dendê.
+Pollo en presas=1 kg; Camarón seco=100 g; Maní tostado=80 g; Castañas de cajú=50 g; Cebolla=1 unidad; Ajo=3 dientes; Jengibre rallado=1 cdta; Aceite de dendê=3 cdas; Limón=1 unidad; Cilantro=1 puñado; Sal=al gusto
+temperar|Sazona|Sazona el pollo con limón, ajo y sal.|15
+misturar|Pasta|Licúa el camarón seco, el maní, las castañas, la cebolla y el jengibre con poca agua.|4
+fritar|Dora|Dora el pollo en el dendê a fuego medio-alto.|8
+cozinhar|Guisa|Agrega la pasta, un poco de agua, tapa y cocina hasta que el pollo esté tierno.|25
+servir|Termina|Termina con cilantro picado.|1
+*Remoja el camarón seco 10 minutos para quitar el exceso de sal.
+!Mucho dendê al inicio: el sabor se vuelve pesado.
+>Arroz blanco y farofa
+=9|sl,sg|480,38,6,32|Gallina a la cabidela: guiso tradicional en salsa oscura con vinagre.
+Gallina o pollo de campo en presas=1,2 kg; Sangre del ave con vinagre=1 taza; Cebolla=2 unidades; Ajo=4 dientes; Tomate=2 unidades; Vino tinto=1/2 taza; Laurel=2 hojas; Aceite=2 cdas; Sal y pimienta=al gusto; Cebolleta=al gusto
+temperar|Marina|Sazona la gallina con ajo, sal, pimienta y vino; deja 1 hora.|60
+fritar|Dora|Dora las presas en aceite caliente.|10
+cozinhar|Guisa|Agrega cebolla, tomate, laurel y agua; cocina tapado hasta que esté muy tierna.|60
+misturar|Espesa|Baja el fuego al mínimo y agrega la sangre con vinagre de a poco, revolviendo sin parar, sin hervir.|5
+servir|Sirve|Termina con cebolleta.|1
+*La sangre se agrega al final y sin hervir, como si fuera una crema.
+!Hervir después de la sangre: se corta.
+>Arroz blanco y angú (polenta)
+=10|sl,sg|470,40,8,30|Pollo de campo en salsa, cocido lento con achiote hasta quedar tierno.
+Pollo de campo en presas=1,2 kg; Cebolla=1 unidad; Ajo=4 dientes; Tomate=2 unidades; Achiote (colorau)=1 cda; Laurel=2 hojas; Aceite=2 cdas; Agua=1 L; Sal y pimienta=al gusto; Cebolleta=al gusto
+temperar|Sazona|Sazona con ajo, sal, pimienta y achiote; reposa 30 minutos.|30
+fritar|Dora|Dora bien las presas en aceite.|10
+cozinhar|Cocción lenta|Agrega cebolla, tomate, laurel y el agua; tapa y cocina 1 hora y media a fuego bajo.|90
+servir|Termina|La salsa debe quedar espesa. Corrige sal y suma cebolleta.|2
+*En olla a presión: 35 minutos después de que pite.
+!Pollo de campo cocido poco tiempo: queda duro.
+>Arroz y angú
+=11|sg|520,34,46,22|Escondidinho: puré de yuca cubriendo pollo guisado, gratinado.
+Yuca (mandioca)=1 kg; Pollo desmenuzado=600 g; Cebolla=1 unidad; Ajo=2 dientes; Tomate=2 unidades; Mantequilla=2 cdas; Leche=1/2 taza; Queso rallado=100 g; Sal=al gusto; Cebolleta=al gusto
+cozinhar|Cocina la yuca|Cocina la yuca en agua con sal hasta que esté muy blanda; retira la fibra.|30
+misturar|Puré|Haz un puré con la yuca caliente, la mantequilla y la leche.|5
+refogar|Relleno|Sofríe cebolla, ajo y tomate; suma el pollo y la cebolleta.|8
+misturar|Arma|En una fuente pon el pollo y cubre con el puré.|3
+assar|Gratina|Cubre con queso y hornea a 200 °C hasta dorar.|15
+*Pisa la yuca todavía caliente: el puré queda liso.
+!Dejar la fibra central de la yuca: queda con hilos.
+>Ensalada verde
+=12|sl,sg|500,34,40,20|Pollo en salsa servido sobre polenta cremosa.
+Muslos de pollo=1 kg; Harina de maíz para polenta=1 taza (180 g); Agua=4 tazas; Cebolla=1 unidad; Ajo=3 dientes; Tomate=3 unidades; Aceite=2 cdas; Sal y orégano=al gusto
+temperar|Sazona|Sazona el pollo con sal, ajo y orégano.|10
+fritar|Dora|Dora el pollo en aceite.|8
+cozinhar|Salsa|Agrega cebolla y tomate y un poco de agua; cocina tapado hasta que esté tierno.|30
+cozinhar|Polenta|Hierve el agua con sal, agrega la harina en lluvia revolviendo y cocina 15 minutos.|15
+servir|Sirve|Sirve la polenta con el pollo y la salsa por encima.|1
+*Agrega la harina de maíz en lluvia y batiendo: no se forman grumos.
+!Polenta poco cocida: queda con sabor a crudo.
+>Ensalada de hojas
+=13|sl,sg,lc|360,42,8,18|Filetes de pollo encebollados en sartén, rápidos y jugosos.
+Filetes de pechuga=700 g; Cebollas en aros=2 grandes; Ajo=2 dientes; Limón=1 unidad; Aceite=2 cdas; Sal y pimienta=al gusto
+temperar|Sazona|Sazona los filetes con limón, ajo, sal y pimienta.|10
+fritar|Sella|En sartén muy caliente con aceite, sella los filetes 4 minutos por lado.|8
+refogar|Cebolla|En la misma sartén, saltea la cebolla hasta que esté dorada y blanda.|6
+servir|Une|Vuelve los filetes a la sartén con la cebolla 1 minuto y sirve.|1
+*Un chorrito de agua en la sartén al final despega el dorado y hace una salsita.
+!Sartén fría: el pollo se cuece en su jugo y no se dora.
+>Arroz y frijoles
+=14||620,44,34,34|Milanesa de pollo cubierta con salsa de tomate y queso gratinado.
+Filetes de pechuga finos=4 unidades; Huevos=2; Pan rallado=1 taza; Harina=1/2 taza; Salsa de tomate=1 1/2 tazas; Mozzarella=200 g; Parmesano rallado=3 cdas; Aceite para freír=1 taza; Sal y orégano=al gusto
+temperar|Sazona|Sazona los filetes con sal y pimienta.|3
+misturar|Empaniza|Pasa por harina, huevo batido y pan rallado.|6
+fritar|Fríe|Fríe a fuego medio hasta dorar por ambos lados.|8
+assar|Gratina|Pon en fuente, cubre con salsa, mozzarella y parmesano; gratina a 220 °C.|12
+servir|Sirve|Termina con orégano.|1
+*Aplana los filetes al mismo grosor: se cocinan parejos.
+!Salsa demasiado líquida: ablanda el empanizado.
+>Arroz blanco y papas fritas
+=15|sl,sg|520,34,50,18|Pollo guisado con yuca tierna que absorbe toda la salsa.
+Muslos de pollo=1 kg; Yuca=700 g; Cebolla=1 unidad; Ajo=3 dientes; Tomate=2 unidades; Achiote=1 cdta; Aceite=2 cdas; Agua=1 L; Sal y cilantro=al gusto
+temperar|Sazona|Sazona el pollo con ajo, sal y achiote.|10
+fritar|Dora|Dora el pollo en aceite.|8
+cozinhar|Guisa|Agrega cebolla, tomate y agua; cocina 20 minutos.|20
+cozinhar|Yuca|Suma la yuca en trozos y cocina hasta que esté muy tierna y la salsa espese.|25
+servir|Termina|Termina con cilantro.|1
+*En olla a presión: pollo y yuca juntos, 15 minutos.
+!Yuca dura: algunas raíces tardan más; prueba antes de servir.
+>Ensalada de repollo
+=16|sl,sg|400,38,22,16|Pollo en salsa agridulce de maracuyá.
+Pechuga en cubos=700 g; Pulpa de maracuyá=1 taza; Azúcar o miel=2 cdas; Cebolla=1 unidad; Ajo=2 dientes; Fécula de maíz=1 cda; Aceite=1 cda; Sal y pimienta=al gusto
+temperar|Sazona|Sazona el pollo con sal, pimienta y ajo.|5
+fritar|Dora|Dora el pollo en aceite caliente.|8
+refogar|Cebolla|Agrega la cebolla y sofríe 2 minutos.|2
+cozinhar|Salsa|Suma la maracuyá colada y la miel; cocina 3 minutos.|3
+misturar|Espesa|Agrega la fécula disuelta en agua y cocina hasta brillar.|2
+*Deja algunas semillas de maracuyá al final: decoran y dan textura.
+!Mucha miel: tapa la acidez que es el encanto del plato.
+>Arroz blanco
+=17|sl,sg,lig|360,34,24,12|Pollo con verduras en olla a presión: rápido y completo.
+Muslos de pollo=800 g; Papas=2; Zanahorias=2; Calabacín=1; Cebolla=1; Ajo=3 dientes; Tomate=2; Aceite=1 cda; Agua=1 taza; Sal, pimienta y laurel=al gusto
+temperar|Sazona|Sazona el pollo con sal, pimienta y ajo.|10
+fritar|Dora|En la olla a presión abierta, dora el pollo en aceite.|8
+refogar|Sofríe|Agrega cebolla y tomate.|3
+cozinhar|Presión|Suma papas, zanahorias, laurel y agua; cierra y cocina 12 minutos después de que pite.|12
+cozinhar|Calabacín|Libera la presión, agrega el calabacín y cocina 3 minutos con la olla abierta.|3
+*Las verduras grandes primero, las blandas al final.
+!Abrir la olla sin liberar toda la presión: es peligroso.
+>Arroz blanco
+=18||560,30,34,34|Vatapá de pollo: crema bahiana de pan, leche de coco, maní y dendê.
+Pechuga cocida y desmenuzada=500 g; Pan del día anterior=4 panes; Leche de coco=400 ml; Leche=1 taza; Maní tostado=80 g; Castañas de cajú=50 g; Camarón seco=60 g; Cebolla=1; Jengibre=1 cdta; Aceite de dendê=3 cdas; Sal y cilantro=al gusto
+misturar|Remoja|Remoja el pan en la leche y la leche de coco.|10
+misturar|Licúa|Licúa el pan remojado con maní, castañas, camarón, cebolla y jengibre.|4
+cozinhar|Cocina la crema|Cocina en olla con el dendê a fuego bajo, revolviendo, hasta espesar.|15
+misturar|Pollo|Agrega el pollo desmenuzado y cocina 5 minutos.|5
+servir|Termina|Termina con cilantro.|1
+*Revuelve siempre: la crema se pega fácil en el fondo.
+!Fuego alto: se quema por debajo.
+>Arroz blanco o acarajé
+=19|sl,sg|470,38,10,30|Moqueca de pollo con leche de coco, dendê, pimientos y cilantro.
+Muslos sin hueso en trozos=800 g; Leche de coco=400 ml; Cebolla en rodajas=1; Tomates en rodajas=2; Pimientos de colores=1 de cada; Ajo=3 dientes; Limón=1; Aceite de dendê=2 cdas; Cilantro=1 puñado; Sal=al gusto
+temperar|Marina|Sazona el pollo con limón, ajo y sal; 15 minutos.|15
+misturar|Capas|En una olla de barro o cacerola, haz capas de cebolla, tomate, pimientos y pollo.|5
+cozinhar|Cocina|Agrega la leche de coco y el dendê; tapa y cocina a fuego medio sin revolver.|25
+servir|Termina|Termina con mucho cilantro.|1
+*No revuelvas: se mueve la olla para que todo se mezcle sin romper las capas.
+!Leche de coco hirviendo fuerte: se separa.
+>Arroz blanco y pirão
+=20|sl,sg|510,32,36,26|Bobó de pollo: crema de yuca con leche de coco y dendê.
+Pechuga en cubos=600 g; Yuca cocida=500 g; Leche de coco=400 ml; Cebolla=1; Ajo=3 dientes; Tomate=2; Pimiento=1/2; Aceite de dendê=2 cdas; Cilantro=1 puñado; Sal=al gusto
+misturar|Crema de yuca|Licúa la yuca cocida con la leche de coco hasta que quede lisa.|4
+fritar|Dora|Dora el pollo sazonado en el dendê.|8
+refogar|Sofríe|Agrega cebolla, ajo, tomate y pimiento.|4
+cozinhar|Une|Suma la crema de yuca y cocina 10 minutos a fuego bajo.|10
+servir|Termina|Corrige la sal y termina con cilantro.|1
+*Si espesa demasiado, aclara con un poco de agua caliente.
+!Yuca poco cocida: la crema queda arenosa.
+>Arroz blanco
+=21|sl,sg|430,34,30,16|Pirão: puré de harina de yuca hecho con el caldo del pollo.
+Pollo en presas=1 kg; Harina de yuca=1 taza; Cebolla=1; Ajo=3 dientes; Tomate=2; Aceite=2 cdas; Agua=1,5 L; Sal y cilantro=al gusto
+temperar|Sazona|Sazona el pollo con ajo y sal.|10
+cozinhar|Caldo|Cocina el pollo con cebolla, tomate y el agua hasta que esté tierno.|40
+misturar|Pirão|Retira el pollo. Al caldo hirviendo agrega la harina en lluvia, batiendo.|3
+cozinhar|Cocina|Cocina 5 minutos revolviendo hasta que espese.|5
+servir|Sirve|Sirve el pollo con el pirão y cilantro.|1
+*La harina siempre en lluvia y con batidor: sin grumos.
+!Caldo sin sabor: el pirão queda insípido; ajusta la sal antes.
+>Arroz blanco
+=22|sl,sg,lc|420,38,8,26|Pollo guisado con ora-pro-nóbis, hoja típica de Minas.
+Muslos de pollo=1 kg; Hojas de ora-pro-nóbis (o espinaca)=2 tazas; Cebolla=1; Ajo=3 dientes; Tomate=2; Aceite=2 cdas; Agua=2 tazas; Sal y pimienta=al gusto
+temperar|Sazona|Sazona el pollo con ajo, sal y pimienta.|10
+fritar|Dora|Dora el pollo en aceite.|8
+cozinhar|Guisa|Agrega cebolla, tomate y agua; cocina tapado hasta que esté tierno.|30
+misturar|Hojas|Agrega las hojas picadas y cocina 3 minutos.|3
+servir|Sirve|Sirve caliente.|1
+*Sin ora-pro-nóbis, usa espinaca o col rizada.
+!Cocinar las hojas mucho tiempo: pierden color y textura.
+>Angú y arroz

@@ -1,0 +1,132 @@
+=190|sl,sg,lig|300,24,30,8|Canja: sopa de gallina con arroz, reconfortante.
+Pechuga o muslo=500 g; Arroz=1/2 taza; Zanahoria=1; Papa=1; Cebolla=1; Ajo=2 dientes; Agua=2 L; Perejil=al gusto; Sal=al gusto
+cozinhar|Caldo|Cocina el pollo con cebolla y ajo en el agua 25 minutos; desmenuza.|25
+cozinhar|Verduras|Agrega arroz, zanahoria y papa en cubitos; cocina 20 minutos.|20
+servir|Termina|Vuelve el pollo y termina con perejil.|2
+*La sopa de cuando estás enferma.
+!Arroz mucho tiempo: se deshace.
+>—
+=191|sl,sg,lig|260,24,22,8|Sopa de pollo con verduras.
+Pollo en cubos=400 g; Zanahoria=1; Calabacín=1; Papa=1; Apio=1 rama; Cebolla=1; Caldo=1,5 L; Sal y pimienta=al gusto
+refogar|Sofríe|Sofríe cebolla, apio y el pollo.|6
+cozinhar|Cocina|Agrega caldo, papa y zanahoria; 15 minutos.|15
+cozinhar|Calabacín|Agrega el calabacín 5 minutos.|5
+*Las verduras duras primero.
+!Verduras pasadas: sin textura.
+>Pan
+=192|sl,sg|320,22,30,12|Crema de pollo con arracacha (mandioquinha).
+Arracacha o papa=500 g; Pollo desmenuzado=300 g; Cebolla=1; Ajo=2 dientes; Caldo=1 L; Aceite=1 cda; Cebolleta=al gusto
+cozinhar|Cocina|Cocina la arracacha con cebolla y ajo en el caldo 20 minutos.|20
+misturar|Licúa|Licúa hasta crema.|3
+cozinhar|Pollo|Agrega el pollo y calienta.|5
+*La arracacha da una crema dulce y sedosa.
+!Licuar muy caliente sin tapa abierta: salpica.
+>Pan tostado
+=193|sl|320,26,34,8|Sopa de fideos con pollo.
+Pollo=400 g; Fideos finos=100 g; Zanahoria=1; Apio=1 rama; Cebolla=1; Caldo=1,5 L; Perejil=al gusto
+cozinhar|Caldo|Cocina el pollo con verduras en el caldo 20 minutos; desmenuza.|20
+cozinhar|Fideos|Agrega los fideos 6 minutos.|6
+servir|Termina|Vuelve el pollo y perejil.|1
+*Los fideos al final, si no se hinchan.
+!Guardar con fideos: absorben todo el caldo.
+>—
+=194|sg|360,22,30,16|Crema de pollo con maíz.
+Maíz=2 tazas; Pollo desmenuzado=300 g; Cebolla=1; Leche=1 taza; Caldo=2 tazas; Mantequilla=1 cda; Sal=al gusto
+refogar|Sofríe|Sofríe la cebolla en mantequilla.|3
+cozinhar|Cocina|Agrega maíz y caldo 10 minutos.|10
+misturar|Licúa|Licúa con la leche.|3
+cozinhar|Pollo|Agrega el pollo y calienta.|4
+*Deja unos granos enteros para textura.
+!Hervir con leche fuerte: se corta.
+>—
+=195|sl,sg|360,28,36,10|Sopa de pollo con frijoles blancos.
+Frijoles blancos cocidos=2 tazas; Pollo en cubos=400 g; Cebolla=1; Ajo=2 dientes; Espinaca=2 tazas; Caldo=1,5 L; Romero=1 rama
+refogar|Sofríe|Sofríe cebolla, ajo y pollo.|6
+cozinhar|Cocina|Agrega caldo, frijoles y romero; 15 minutos.|15
+misturar|Espinaca|Agrega la espinaca 2 minutos.|2
+*Aplasta algunos frijoles: espesa la sopa.
+!Romero mucho tiempo: amarga.
+>Pan
+=196|sl,sg|330,22,28,14|Caldo verde portugués con pollo.
+Papas=4; Col rizada en tiras finas=3 tazas; Pollo desmenuzado=300 g; Cebolla=1; Ajo=2 dientes; Caldo=1,5 L; Aceite de oliva=3 cdas
+cozinhar|Base|Cocina papas, cebolla y ajo en el caldo 20 minutos y licúa.|23
+cozinhar|Col|Agrega la col y el pollo; 5 minutos.|5
+servir|Termina|Sirve con un chorrito de aceite de oliva.|1
+*Col cortada muy fina: es el secreto.
+!Col mucho tiempo: pierde el verde.
+>Pan de maíz
+=197|sl,sg,pic|380,26,14,24|Tom kha gai: sopa tailandesa de pollo y leche de coco.
+Pechuga en láminas=400 g; Leche de coco=400 ml; Caldo=2 tazas; Hierba limón=2 tallos; Jengibre=4 rodajas; Champiñones=150 g; Limón=2; Salsa de pescado=2 cdas; Chile=1; Cilantro=al gusto
+cozinhar|Aromáticos|Hierve caldo con hierba limón y jengibre 5 minutos.|5
+cozinhar|Coco|Agrega leche de coco, pollo y champiñones; 8 minutos a fuego suave.|8
+misturar|Sazona|Apaga y agrega limón, salsa de pescado y chile.|1
+servir|Termina|Cilantro encima.|1
+*Golpea la hierba limón para liberar aroma.
+!Hervir fuerte la leche de coco: se separa.
+>Arroz jazmín
+=198|sl|360,26,40,10|Sopa de pollo con cebada.
+Cebada perlada=1/2 taza; Pollo=400 g; Zanahoria=1; Apio=1; Cebolla=1; Caldo=2 L; Tomillo=1 rama
+cozinhar|Cebada|Cocina la cebada con el caldo y verduras 35 minutos.|35
+cozinhar|Pollo|Agrega el pollo en cubos 15 minutos.|15
+*La cebada espesa naturalmente.
+!Poco líquido: la cebada lo absorbe todo.
+>—
+=199|sl,sg|320,26,24,12|Sopa avgolemono griega de pollo, limón y huevo.
+Caldo de pollo=1,5 L; Pollo desmenuzado=300 g; Arroz=1/3 taza; Huevos=2; Limones=2; Sal=al gusto
+cozinhar|Arroz|Cocina el arroz en el caldo 15 minutos.|15
+misturar|Temperado|Bate huevos con jugo de limón y agrega de a poco un cucharón de caldo caliente, batiendo.|3
+misturar|Une|Vuelve la mezcla a la olla a fuego bajo sin hervir; agrega el pollo.|3
+*Temperar el huevo evita que se cuaje.
+!Hervir después del huevo: se corta.
+>Pan
+=200|sl,sg|380,28,46,8|Pho vietnamita de pollo con fideos de arroz.
+Pollo=500 g; Fideos de arroz=200 g; Cebolla=1; Jengibre=1 trozo; Anís estrellado=2; Canela=1 rama; Salsa de pescado=2 cdas; Agua=2 L; Brotes de soja, hierbas, limón=para servir
+assar|Tuesta|Tuesta cebolla y jengibre en la hornalla hasta quemar un poco.|5
+cozinhar|Caldo|Cocina con el pollo, anís, canela y el agua 40 minutos; cuela y desmenuza.|40
+cozinhar|Fideos|Remoja o cocina los fideos según el paquete.|5
+servir|Arma|Fideos, pollo, caldo hirviendo y toppings.|3
+*Tostar cebolla y jengibre da el sabor ahumado.
+!Fideos dentro del caldo: se pasan.
+>Limón y hierbas
+=201|sl,sg,pic|340,24,30,14|Sopa de tortilla mexicana con pollo.
+Pollo desmenuzado=300 g; Tomates=3; Cebolla=1/2; Ajo=2 dientes; Chile chipotle=1; Caldo=1,5 L; Tortillas de maíz=4; Aguacate=1; Aceite=para freír
+misturar|Base|Licúa tomates, cebolla, ajo y chipotle.|3
+cozinhar|Caldo|Fríe la salsa 5 minutos y agrega caldo; 10 minutos.|15
+fritar|Tortillas|Corta tortillas en tiras y fríe.|4
+servir|Sirve|Sopa con pollo, tortillas, aguacate y crema opcional.|2
+*Tiras de tortilla crocantes al servir.
+!Tortillas en la sopa antes: se ablandan.
+>—
+=202|sl|560,36,60,18|Ramen de pollo con huevo marinado.
+Fideos de ramen=4 porciones; Caldo de pollo=2 L; Salsa de soya=4 cdas; Jengibre=1 trozo; Ajo=3 dientes; Pechuga=2; Huevos=4; Cebolleta=al gusto; Aceite de ajonjolí=1 cda
+cozinhar|Huevos|Cocina los huevos 6,5 minutos, enfría y marina en soya 1 hora.|70
+cozinhar|Caldo|Hierve caldo con jengibre, ajo y soya 20 minutos.|20
+cozinhar|Pollo|Cocina el pollo en el caldo y córtalo en láminas.|15
+servir|Arma|Fideos, caldo, pollo, huevo partido, cebolleta y gotas de ajonjolí.|5
+*Huevo a 6,5 minutos: yema cremosa.
+!Fideos en el caldo mucho tiempo: se pasan.
+>—
+=203|sl|340,24,36,10|Sopa de pollo con capeletis.
+Capeletis=200 g; Caldo de pollo=1,5 L; Pollo desmenuzado=200 g; Zanahoria=1; Cebolleta=al gusto
+cozinhar|Caldo|Hierve el caldo con la zanahoria 10 minutos.|10
+cozinhar|Pasta|Agrega capeletis y cocina según el paquete.|8
+servir|Termina|Agrega pollo y cebolleta.|1
+*Rápida y reconfortante.
+!Capeletis de más: se rompen.
+>Parmesano
+=204|sl,sg,lig|300,26,28,8|Sopa de pollo con quinoa.
+Quinoa=1/2 taza; Pollo en cubos=400 g; Zanahoria=1; Calabacín=1; Cebolla=1; Caldo=1,5 L; Cúrcuma=1/2 cdta
+refogar|Sofríe|Sofríe cebolla y pollo con cúrcuma.|6
+cozinhar|Cocina|Agrega caldo, quinoa y zanahoria; 15 minutos.|15
+cozinhar|Calabacín|Agrega calabacín 5 minutos.|5
+*Lava la quinoa antes.
+!Quinoa sin lavar: amarga.
+>—
+=205|sl,sg,lig|260,22,26,6|Caldo de pollo con calabaza y jengibre.
+Calabaza=600 g; Pollo desmenuzado=300 g; Jengibre=1 trozo; Cebolla=1; Caldo=1 L; Aceite=1 cda
+cozinhar|Cocina|Cocina calabaza, cebolla y jengibre en el caldo 20 minutos.|20
+misturar|Licúa|Licúa hasta crema.|3
+cozinhar|Pollo|Agrega el pollo y calienta.|4
+*El jengibre da calor y frescura.
+!Mucho jengibre: picante.
+>Semillas de calabaza

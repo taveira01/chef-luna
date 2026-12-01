@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>+300 Recetas de Pollo con la Chef Luna</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:"Nunito","Segoe UI",sans-serif;color:#3a2a1f;background:#fdf6ec}
+h1,h2,h3{font-family:"Poppins","Segoe UI",sans-serif;margin:0;line-height:1.1}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm;background:#fdf6ec}
+.page:last-child{page-break-after:auto}
+.cover{background:linear-gradient(150deg,#f07a1f 0%,#ea6a12 45%,#f4a62a 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20mm}
+.cover::before,.cover::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}
+.cover::before{width:150mm;height:150mm;right:-50mm;top:-50mm}
+.cover::after{width:110mm;height:110mm;left:-40mm;bottom:-40mm}
+.cover > *{position:relative;z-index:1}
+.kicker{font-family:Poppins;font-weight:800;letter-spacing:.2em;font-size:12pt;opacity:.95}
+.big{font-size:76pt;font-weight:800;line-height:.9;margin:6mm 0 2mm;text-shadow:0 3mm 0 rgba(0,0,0,.08)}
+.cover h1{font-size:30pt;font-weight:800}
+.cover .sub{font-size:15pt;font-weight:700;margin-top:5mm;max-width:130mm}
+.pill{display:inline-block;margin-top:9mm;background:#fff;color:#ea6a12;font-family:Poppins;font-weight:800;padding:3mm 7mm;border-radius:999px;font-size:12pt}
+.luna{filter:drop-shadow(0 4mm 6mm rgba(0,0,0,.2))}
+.head{display:flex;align-items:center;gap:5mm;margin-bottom:8mm}
+.head h2{font-size:24pt;font-weight:800}
+.eyebrow{color:#ea6a12;font-family:Poppins;font-weight:800;font-size:10pt;letter-spacing:.14em;text-transform:uppercase}
+p{font-size:12.5pt;line-height:1.6;margin:0 0 4mm}
+.card{background:#fffdf9;border-radius:6mm;padding:7mm;box-shadow:0 1.5mm 0 rgba(122,72,30,.08),0 3mm 8mm rgba(122,72,30,.08);border:.3mm solid #f1e2d0}
+.cta{display:block;text-decoration:none;text-align:center;margin:8mm auto 3mm;max-width:150mm;padding:7mm 8mm;border-radius:6mm;
+  background:linear-gradient(145deg,#f58a2c,#ea6a12 55%,#d35a0a);color:#fff;font-family:Poppins;font-weight:800;font-size:22pt;letter-spacing:.01em;
+  box-shadow:0 2mm 0 #b44c08,0 6mm 14mm rgba(234,106,18,.35)}
+.cta small{display:block;font-family:Nunito;font-weight:700;font-size:11pt;opacity:.95;margin-top:1.5mm}
+.link{display:block;text-align:center;font-size:10pt;color:#8b7565;word-break:break-all}
+.link a{color:#ea6a12;font-weight:800}
+.steps{display:flex;flex-direction:column;gap:6mm;margin-top:4mm}
+.step{display:grid;grid-template-columns:16mm 1fr;gap:5mm;align-items:start}
+.num{width:16mm;height:16mm;border-radius:5mm;background:#f4b52a;color:#3b2a00;font-family:Poppins;font-weight:800;font-size:18pt;display:grid;place-items:center}
+.step h3{font-size:15pt;margin-bottom:1.5mm}
+.step p{margin:0;font-size:12pt}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.feat{background:#fffdf9;border-radius:5mm;padding:6mm;border:.3mm solid #f1e2d0}
+.feat .e{font-size:20pt}
+.feat h3{font-size:13pt;margin:2mm 0 1.5mm}
+.feat p{font-size:11pt;margin:0;line-height:1.45}
+.idx{columns:3;column-gap:7mm;font-size:8.6pt;line-height:1.35}
+.idx h4{font-family:Poppins;font-size:10pt;color:#ea6a12;margin:3mm 0 1mm;break-after:avoid}
+.idx ol{margin:0 0 2mm;padding-left:7mm}
+.idx li{break-inside:avoid}
+.idx li::marker{color:#b59a85;font-weight:700}
+.foot{position:absolute;left:20mm;right:20mm;bottom:10mm;display:flex;justify-content:space-between;font-size:9pt;color:#b59a85;font-weight:700}
+.note{background:#dff3e5;color:#13703a;border-radius:5mm;padding:5mm 6mm;font-weight:700;font-size:11.5pt}
+</style>
+</head>
+<body>
+
+<!-- 1. CAPA -->
+<section class="page cover">
+  <div class="kicker">LIBRO DIGITAL + APP CON INTELIGENCIA ARTIFICIAL</div>
+  <div class="big">+300</div>
+  <h1>RECETAS DE POLLO</h1>
+  <div class="sub">Fáciles, económicas y deliciosas, guiadas paso a paso por tu chef con IA</div>
+  <div style="margin-top:10mm">{{LUNA_200}}</div>
+  <div class="pill">👑 con la Chef Luna</div>
+</section>
+
+<!-- 2. BIENVENIDA + BOTÓN -->
+<section class="page">
+  <div class="head">{{LUNA_70}}<div><div class="eyebrow">Bienvenida</div><h2>¡Tu cocina ahora tiene una chef!</h2></div></div>
+  <p>Gracias por tu compra. Este libro te da acceso a <b>Chef Luna</b>, la app donde están tus <b>más de 300 recetas de pollo</b> y una chef con inteligencia artificial que cocina contigo.</p>
+  <div class="card">
+    <p style="margin:0">Con Luna puedes tomar una foto de un plato y saber qué es, decir qué tienes en la nevera y recibir recetas que puedes hacer ahora, adaptar cualquier receta a tu dieta y cocinar con el paso a paso narrado, con temporizador.</p>
+  </div>
+  <a class="cta" href="{{URL}}">👉 HAZ CLIC AQUÍ<small>para entrar en tu app Chef Luna</small></a>
+  <span class="link">o copia este enlace en tu navegador: <a href="{{URL}}">{{URL}}</a></span>
+  <p class="note" style="margin-top:10mm">🔑 Para entrar solo necesitas <b>el mismo email que usaste en la compra</b>. No hay contraseña.</p>
+  <div class="foot"><span>Chef Luna · +300 recetas de pollo</span><span>2</span></div>
+</section>
+
+<!-- 3. CÓMO ENTRAR -->
+<section class="page">
+  <div class="eyebrow">Acceso</div>
+  <div class="head" style="margin-top:2mm"><h2>Entra en 3 pasos</h2></div>
+  <div class="steps">
+    <div class="step"><span class="num">1</span><div><h3>Haz clic en el botón</h3><p>Toca <b>“HAZ CLIC AQUÍ”</b> de la página anterior (o el de abajo). Se abre la app Chef Luna en tu navegador.</p></div></div>
+    <div class="step"><span class="num">2</span><div><h3>Escribe tu email</h3><p>Usa <b>el mismo email de tu compra en Hotmart</b> y toca <b>Entrar</b>. Quedas conectada por 30 días.</p></div></div>
+    <div class="step"><span class="num">3</span><div><h3>Tenla como app en tu celular</h3><p><b>Android (Chrome):</b> menú ⋮ → “Agregar a la pantalla de inicio”.<br><b>iPhone (Safari):</b> botón Compartir → “Agregar a inicio”.<br>Listo: Luna aparece con su ícono junto a tus apps.</p></div></div>
+  </div>
+  <a class="cta" href="{{URL}}">👉 HAZ CLIC AQUÍ<small>y empieza a cocinar</small></a>
+  <div class="card" style="margin-top:8mm"><b>¿No puedes entrar?</b><p style="margin:2mm 0 0;font-size:11pt">Revisa el email de confirmación de Hotmart y usa exactamente ese email. Si acabas de pagar, espera un minuto: la confirmación puede tardar un poco.</p></div>
+  <div class="foot"><span>Chef Luna · +300 recetas de pollo</span><span>3</span></div>
+</section>
+
+<!-- 4. QUÉ HACE LUNA -->
+<section class="page">
+  <div class="eyebrow">Tu chef con IA</div>
+  <div class="head" style="margin-top:2mm"><h2>Lo que Luna hace por ti</h2></div>
+  <div class="grid">
+    <div class="feat"><span class="e">📸</span><h3>¿Qué plato es este?</h3><p>Toma una foto y Luna reconoce el plato y te enseña a prepararlo.</p></div>
+    <div class="feat"><span class="e">🧊</span><h3>Cocinar con lo que tengo</h3><p>Dile qué hay en tu nevera y te muestra lo que puedes hacer ahora y qué falta.</p></div>
+    <div class="feat"><span class="e">🎙️</span><h3>Háblale</h3><p>Describe el plato que quieres, aunque no recuerdes el nombre. Ella lo encuentra.</p></div>
+    <div class="feat"><span class="e">👩‍🍳</span><h3>Modo cocina</h3><p>Paso a paso animado y narrado, con temporizador y comandos de voz, sin tocar la pantalla.</p></div>
+    <div class="feat"><span class="e">🥗</span><h3>Adapta a tu dieta</h3><p>Sin lactosa, sin gluten, low carb o alergias: la receta se reescribe para ti.</p></div>
+    <div class="feat"><span class="e">🛒</span><h3>Menú y compras</h3><p>Menú de la semana y lista de compras ordenada por sección del supermercado.</p></div>
+    <div class="feat"><span class="e">⚖️</span><h3>Porciones a tu medida</h3><p>De 1 a 20 personas: las cantidades se recalculan solas.</p></div>
+    <div class="feat"><span class="e">🏆</span><h3>Reto de los 300</h3><p>Marca cada plato que hagas, sube de nivel y gana logros.</p></div>
+  </div>
+  <div class="foot"><span>Chef Luna · +300 recetas de pollo</span><span>4</span></div>
+</section>
+
+<!-- 5+. ÍNDICE -->
+{{INDEX_PAGES}}
+
+<!-- FINAL -->
+<section class="page" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  {{LUNA_160}}
+  <h2 style="font-size:28pt;margin-top:8mm">¿Lista para cocinar?</h2>
+  <p style="max-width:140mm;margin-top:4mm">Todas estas recetas te esperan, con ingredientes, paso a paso, consejos de chef y nutrición, dentro de la app.</p>
+  <a class="cta" href="{{URL}}" style="width:150mm">👉 HAZ CLIC AQUÍ<small>entra con el email de tu compra</small></a>
+  <span class="link"><a href="{{URL}}">{{URL}}</a></span>
+  <div class="foot"><span>Chef Luna · +300 recetas de pollo</span><span>¡Buen provecho!</span></div>
+</section>
+
+</body>
+</html>

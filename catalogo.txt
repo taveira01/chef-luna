@@ -1,0 +1,316 @@
+#br|Brasileños
+Galinhada goiana (arroz con pollo y cúrcuma);60;2;arroz cúrcuma pequi olla
+Pollo con quimbombó;60;2;quimbombó okra minero polenta
+Pollo guisado con papas;50;1;papa tomate caldo olla
+Strogonoff de pollo;35;1;crema de leche champiñones kétchup
+Fricassé de pollo;50;2;maíz crema gratinado papas pai
+Pollo a la passarinho;40;2;ajo frito picada trozos
+Pollo con catupiry;45;1;queso crema desmenuzado cremoso
+Xinxim de gallina;60;2;maní castañas camarón seco aceite de dendê bahiano
+Gallina a la cabidela;90;3;salsa oscura sangre vinagre
+Pollo de campo en salsa;90;2;gallina de campo cocida achiote
+Escondidinho de pollo;60;2;yuca puré gratinado
+Pollo con polenta;50;2;polenta salsa de tomate
+Pollo encebollado;30;1;cebolla sartén filete
+Pollo a la parmesana;50;2;empanizado salsa de tomate queso gratinado
+Pollo con yuca;60;1;yuca mandioca cocida
+Pollo en salsa de maracuyá;40;2;maracuyá agridulce
+Pollo con verduras en olla exprés;35;1;olla a presión zanahoria papa
+Vatapá de pollo;60;3;pan leche de coco dendê maní
+Moqueca de pollo;45;2;dendê leche de coco pimiento cilantro
+Bobó de pollo;60;2;yuca leche de coco dendê
+Pirão con pollo;50;2;harina de yuca caldo
+Pollo con ora-pro-nóbis;50;2;ora-pro-nóbis minero hojas
+#as|Al horno
+Pollo entero al horno con hierbas;90;2;entero limón romero tomillo
+Pollo al horno con papas;80;1;papa bandeja muslo
+Pollo al horno con farofa;90;2;farofa relleno entero
+Pollo rostizado de panadería;90;1;rostizado giratorio dorado entero
+Pollo a la cerveza;80;2;cerveza horno salsa
+Pollo a la lata;90;2;lata de cerveza de pie entero
+Muslos al horno con miel y mostaza;50;1;miel mostaza muslo
+Contramuslo al horno con naranja;55;1;naranja contramuslo
+Alitas al horno barbacoa;45;1;alas barbacoa salsa
+Pollo a la sal;90;2;costra de sal entero
+Pollo relleno con farofa de tocino;100;3;tocino relleno entero
+Pechuga rellena de espinaca y ricota;45;2;rollo espinaca ricota
+Rollo de pollo;70;3;enrollado jamón queso
+Pollo al horno con calabaza;60;1;calabaza zapallo
+Pollo gratinado con queso crema;50;1;gratinado horno queso crema
+Muslo al horno con pimentón y ajo;50;1;pimentón ajo muslo
+Pollo al horno con limón y aceitunas;60;1;limón aceitunas
+Pollo mariposa al horno;60;2;spatchcock abierto entero
+Pollo en papillote con verduras;55;1;papel aluminio verduras
+#gr|A la parrilla
+Pechuga a la plancha con hierbas;20;1;filete plancha hierbas
+Pollo a la plancha con limón y ajo;20;1;limón ajo filete
+Brochetas de pollo;30;1;asado brocheta cubos
+Corazones de pollo a la parrilla;25;1;corazón asado
+Alitas a la parrilla;40;1;alas asado brasa
+Pollo a la parrilla con chimichurri;25;1;chimichurri perejil
+Pollo a la plancha con salsa de yogur;25;1;yogur hierbabuena
+Pollito a la brasa;60;2;pollito asado entero
+Pollo a la plancha con pesto;25;1;albahaca pesto
+Contramuslo deshuesado a la plancha;30;1;contramuslo sin hueso
+Pollo piri-piri;40;2;portugués guindilla picante
+Pollo a la plancha con piña;30;1;piña tropical
+Pollo a la plancha con cebolla;20;1;plancha cebolla sándwich
+Medallón de pollo con tocino;30;1;tocino envuelto medallón
+Filete de pollo en salsa madeira;35;2;vino madeira champiñones
+Pollo con costra de parmesano;25;1;parmesano costra
+Pollo a la plancha con pimentón ahumado;25;1;pimentón ahumado
+Brochetas de pollo con verduras;35;1;pimiento cebolla brocheta
+#fr|Empanizados y fritos
+Milanesa de pollo;30;1;empanizado pan rallado huevo
+Pollo frito estilo americano;45;2;suero de leche crujiente sur de EE. UU.
+Nuggets caseros;35;1;nuggets niños empanizado
+Tiras de pollo con cornflakes;30;1;cereal cornflakes crujiente
+Pollo frito coreano;50;3;gochujang crujiente agridulce picante
+Karaage;35;2;japonés salsa de soya jengibre fécula
+Alitas búfalo;40;2;alas picantes salsa búfalo
+Pollo empanizado con coco;35;1;coco rallado
+Pollo empanizado con panko;30;1;panko crujiente
+Croquetas de pollo;50;2;croqueta masa cocida
+Bolitas de pollo con queso;45;2;bolitas rellenas queso
+Pollo cordon bleu;50;2;relleno jamón queso empanizado
+Pollo popcorn;30;1;palomitas trocitos
+Schnitzel de pollo;30;1;fino empanizado limón alemán
+Pollo frito con harina de maíz;40;1;harina de maíz crujiente
+Katsu de pollo;35;2;japonés tonkatsu salsa
+Pollo empanizado con parmesano y hierbas;30;1;parmesano hierbas
+Tempura de pollo;30;2;tempura masa ligera japonés
+#mo|Salsas y guisos
+Pollo en salsa de tomate casera;40;1;salsa de tomate cubos
+Pollo en salsa blanca;35;1;bechamel leche
+Pollo en salsa de mostaza;30;1;mostaza crema
+Pollo a la naranja;35;1;naranja agridulce
+Pollo en salsa de gorgonzola;30;2;gorgonzola queso cremoso
+Pollo con crema de maíz;40;1;maíz tierno cremoso
+Pollo en salsa madeira con champiñones;35;2;vino madeira hongos
+Pollo a la cacciatore;60;2;italiano tomate pimiento vino
+Pollo al vino;120;3;coq au vin francés tocino
+Pollo en salsa de pimiento;35;1;pimiento rojo
+Pollo en salsa de cerveza y mostaza;45;2;cerveza mostaza
+Pollo agridulce con piña;35;1;piña agridulce
+Pollo en salsa de finas hierbas;30;1;finas hierbas crema
+Pollo guisado con zanahoria y arvejas;45;1;arvejas guisantes zanahoria caldo
+Pollo en salsa de tomate seco;35;1;tomate seco crema
+Pollo piccata;30;2;limón alcaparras mantequilla
+Pollo marsala;35;2;vino marsala hongos
+Pollo al pesto cremoso;30;1;pesto crema de leche
+Picadillo de pollo;35;1;cubitos salsa desmenuzado
+#ma|Pastas
+Pasta con pollo en salsa blanca;30;1;pasta salsa blanca
+Lasaña de pollo;70;2;lasaña capas queso
+Fettuccine Alfredo con pollo;30;1;alfredo parmesano crema
+Penne con pollo y brócoli;30;1;penne brócoli
+Ñoquis con pollo desmenuzado;60;2;ñoquis papa
+Canelones de pollo;70;2;canelones rellenos
+Espaguetis con pollo al pesto;25;1;espagueti pesto
+Pasta al horno con pollo;50;1;horno gratinado pasta
+Rondelli de pollo;70;3;rondelli rollitos
+Ravioles de pollo;80;3;ravioles pasta fresca rellena
+Pasta en una olla con pollo;30;1;una sola olla cremoso rápido
+Tallarines con pollo y tomate seco;30;1;tallarines tomate seco
+Crepas de pollo gratinadas;50;2;panqueques salsa gratinados
+Penne arrabbiata con pollo;30;1;picante tomate guindilla
+Pasta con pollo y queso crema;25;1;queso crema cremoso
+Fusilli con pollo y calabacín;30;1;tornillos calabacín
+Conchiglioni rellenos de pollo;60;2;conchas rellenas
+Espaguetis carbonara con pollo;30;2;huevo parmesano tocino
+Pasta con pollo cajún;30;2;cajún picante crema
+#ar|Arroces y granos
+Arroz con pollo brasileño;40;1;arroz una sola olla
+Risotto de pollo con azafrán;45;2;risotto arborio azafrán
+Risotto de pollo con limón;45;2;risotto limón
+Arroz al horno con pollo;50;1;arroz horno gratinado
+Paella de pollo;60;3;paella español azafrán pimiento
+Arroz carretero de pollo;45;1;carretero gaúcho
+Arroz a la griega con pollo;35;1;pasas zanahoria arvejas
+Pollo con quinoa y verduras;35;1;quinoa saludable
+Jambalaya de pollo;50;2;cajún salchicha arroz
+Arroz cremoso de pollo;35;1;cremoso queso crema
+Feijão tropeiro con pollo;45;2;frijoles harina de yuca minero
+Cuscús paulista de pollo;60;2;cuscús harina de maíz molde
+Cuscús nordestino con pollo;30;1;copos de maíz cuscusera
+Baião de dois con pollo;50;2;frijol caupí queso coalho
+Arroz biro-biro con pollo;35;1;papas pai huevo cebolla
+Pollo con lentejas;45;1;lentejas
+Arroz de gallina a la portuguesa;60;2;portugués chorizo
+Risotto de pollo con hongos;45;2;risotto hongos shiitake
+#sa|Ensaladas
+Salpicón de pollo;30;1;mayonesa papas pai zanahoria pasas
+Ensalada César con pollo;25;1;lechuga crutones parmesano aderezo césar
+Ensalada de pollo con mango;20;1;mango tropical
+Ensalada Cobb con pollo;30;1;tocino huevo aguacate
+Ensalada de pasta con pollo;30;1;pasta fría
+Ensalada de pollo con garbanzos;20;1;garbanzos
+Ensalada tailandesa de pollo;25;2;maní limón picante
+Ensalada de pollo con aguacate;20;1;aguacate palta
+Ensalada de pollo con mayonesa de yogur;20;1;yogur ligera
+Ensalada tibia de pollo y camote;35;1;camote batata tibia
+Ensalada de quinoa con pollo;30;1;quinoa
+Ensalada de pollo con fresas;20;1;fresas hojas
+Ensalada oriental de pollo con ajonjolí;25;1;ajonjolí soya repollo
+Ensalada coronation de pollo;25;1;curry mayonesa inglés
+Bowl de pollo con arroz y verduras;30;1;bowl poke
+Ensalada de pollo con naranja;20;1;naranja plancha
+Ensalada de pollo con frijol carita;25;1;frijol carita
+Larb de pollo;25;2;tailandés carne molida hierbabuena
+#la|Sándwiches
+Sándwich natural de pollo;15;1;pan de molde zanahoria mayonesa
+Hamburguesa de pollo;30;1;burger pan
+Wrap de pollo;20;1;tortilla enrollado
+Bauru de pollo;20;1;pan francés queso tomate
+Sándwich de pollo crujiente;40;2;empanizado pan brioche
+Hot dog de pollo;25;1;perro caliente desmenuzado
+Sándwich de pollo al horno;30;1;pan de molde horno
+Beirute de pollo;25;1;pan árabe prensado
+Pollo en pan pita;20;1;pan árabe
+Club sándwich de pollo;25;1;tres pisos tocino
+Panini de pollo con pesto;20;1;panini prensado
+Pizza de pollo con catupiry;60;2;pizza masa queso crema
+Bruschetta de pollo;20;1;pan italiano tomate
+Croissant de pollo;20;1;croissant relleno
+Pan de ajo relleno de pollo;30;1;pan de ajo
+Sándwich X-pollo;25;1;lonchería hamburguesa
+Tostada de pollo con queso;15;1;tostada rápida
+Tapioca de pollo;15;1;tapioca almidón de yuca
+Crepa de pollo;30;1;crepa rellena
+#sg|Bocadillos y tartas
+Coxinha de pollo;90;3;croqueta en forma de muslo masa fiesta
+Empanadita de pollo (empada);80;2;tartaleta masa quebrada
+Tarta de pollo de licuadora;60;1;licuadora masa fácil
+Tarta de pollo con masa quebrada;80;2;masa quebrada relleno
+Pastel frito de pollo;50;2;pastel frito feria
+Sfiha de pollo;80;2;sfiha árabe masa
+Empadão goiano;90;3;chorizo palmito queso
+Quiche de pollo;60;2;quiche huevos crema
+Tarta de pollo con palmito;70;2;palmito
+Enrollados de pollo;60;2;masa enrollada
+Risoles de pollo;80;3;risoles media luna
+Pan relleno de pollo;90;2;pan casero trenzado
+Calzone de pollo;70;2;calzone pizza cerrada
+Pastel salado de pollo;60;1;pastel salado fiesta
+Tarta de pollo con papa;60;1;puré de papa
+Hojaldre de pollo;50;2;masa de hojaldre
+Kibbeh de pollo;60;2;trigo kibbe
+Muffin salado de pollo;40;1;muffin panecillo
+Empanada al horno de pollo;60;2;empanada horneada
+#si|Sopas y caldos
+Canja de gallina (sopa con arroz);60;1;canja arroz caldo
+Sopa de pollo con verduras;45;1;verduras caldo
+Caldo de pollo con arracacha;45;1;arracacha crema
+Sopa de fideos con pollo;40;1;fideos sopa
+Crema de pollo con maíz;40;1;maíz crema
+Sopa de pollo con frijol blanco;50;1;frijol blanco
+Caldo verde con pollo;40;1;col rizada papa
+Tom kha gai;35;2;tailandés leche de coco hierba limón
+Sopa de pollo con cebada;60;1;cebada perlada
+Sopa avgolemono;45;2;griego limón huevo
+Caldo de pollo con calabaza y jengibre;40;1;calabaza jengibre
+Pho de pollo;60;2;vietnamita fideos de arroz anís
+Sopa de tortilla con pollo;45;2;mexicana tortilla
+Ramen de pollo;60;3;ramen japonés huevo
+Sopa de pollo con capeletis;40;1;capeletis
+Sopa de pollo con quinoa;40;1;quinoa
+#ori|Asiáticos
+Pollo xadrez (pollo con pimientos y maní);30;1;pimiento maní soya
+Yakisoba de pollo;40;2;fideos verduras soya
+Pollo teriyaki;30;1;teriyaki brillante
+Arroz frito con pollo;25;1;chaufa arroz huevo
+Pollo agridulce chino;35;2;agridulce empanizado
+Pollo Kung Pao;30;2;guindilla maní sichuan
+Pollo con jengibre y cebolleta;25;1;jengibre cebolleta
+Pad kra pao de pollo;20;2;albahaca tailandés huevo frito
+Pad thai de pollo;40;2;fideos de arroz maní
+Curry verde tailandés de pollo;40;2;curry verde leche de coco
+Pollo satay;40;2;brocheta maní
+Pollo laqueado con miel y soya;40;1;miel soya brillante
+Pollo General Tso;40;2;empanizado picante dulce
+Pollo con castañas de cajú;30;1;castañas de cajú anacardos
+Yakitori;35;2;brocheta japonesa tare
+Oyakodon;25;2;bol arroz huevo japonés
+Pollo bulgogi;40;2;coreano pera ajonjolí
+Gyozas de pollo;60;3;dumpling empanadilla china
+Bao de pollo;90;3;pan al vapor
+Lo mein de pollo;30;1;fideos de trigo chino
+#mex|Latinos
+Tacos de pollo;30;1;tortilla maíz cilantro
+Burrito de pollo;35;1;tortilla frijoles arroz
+Quesadilla de pollo;20;1;tortilla queso
+Fajitas de pollo;30;1;pimiento cebolla tiras
+Enchiladas de pollo;50;2;tortilla salsa roja horno
+Tinga de pollo;45;2;chipotle desmenuzado
+Nachos con pollo;25;1;totopos queso
+Pollo a la brasa peruano;90;2;peruano asado ají
+Ají de gallina;60;2;peruano crema amarilla pan
+Arroz con pollo latino;50;2;latino arroz cerveza cilantro
+Pollo en mole;90;3;mole chocolate chiles
+Chimichanga de pollo;40;2;burrito frito
+Burrito bowl de pollo;30;1;bol frijoles maíz
+Pollo guisado cubano;60;2;cubano guiso papa
+Tamales de pollo;120;3;masa de maíz hoja
+Tacos de pollo al chipotle;30;1;chipotle ahumado
+Empanada argentina de pollo;70;2;empanada masa horno
+Pollo jerk jamaiquino;60;2;jamaiquino picante especias
+#med|Mediterráneos y europeos
+Pollo al limón italiano;40;1;pollo al limone
+Souvlaki de pollo;35;1;griego brocheta
+Gyros de pollo;40;2;griego pan pita tzatziki
+Pollo a la provenzal;45;1;hierbas provenzales tomate
+Pollo a la mediterránea;40;1;aceitunas tomate orégano
+Saltimbocca de pollo;30;2;jamón crudo salvia
+Pollo al horno a la portuguesa;60;1;portugués papa aceite de oliva
+Pollo con chorizo y garbanzos;45;2;chorizo español
+Pollo a la vasca;50;2;pimiento piperrada
+Pollo a la normanda;50;2;manzana crema sidra francés
+Pollo al vino blanco;45;2;vino blanco
+Pollo con polenta cremosa y hongos;45;2;polenta hongos
+Pollo Kiev;50;3;mantequilla de hierbas empanizado
+Pollo Marbella;80;2;ciruelas aceitunas alcaparras
+Pollo con feta y tomate;40;1;queso feta griego
+Pollo griego con papas y orégano;70;1;griego papa orégano
+Pollo a la jardinera;45;1;verduras arvejas
+Pollo Marengo;50;2;francés tomate champiñones
+Pollo Tetrazzini;50;2;pasta gratinada americano
+#ind|Indios y árabes
+Pollo tikka masala;50;2;indio salsa tomate crema
+Pollo tandoori;60;2;yogur especias rojo
+Butter chicken;50;2;murgh makhani mantequilla tomate
+Pollo al curry con leche de coco;40;1;curry leche de coco
+Biryani de pollo;80;3;arroz basmati especias
+Pollo korma;45;2;anacardos crema suave
+Pollo vindaloo;50;2;picante vinagre
+Shawarma de pollo;40;2;árabe pan especias
+Pollo con zaatar;40;1;zaatar tomillo ajonjolí
+Kafta de pollo;35;1;brocheta molida árabe
+Tajín de pollo con albaricoques;70;2;marroquí albaricoques
+Kabsa de pollo;70;2;Arabia arroz especias
+Musakhan;60;2;palestino zumaque cebolla
+Pollo tikka en brocheta;40;2;brocheta yogur
+Maafe de pollo;60;2;africano maní
+Shish tawook;40;1;libanés ajo yogur
+Joojeh kabab;45;2;persa azafrán limón
+Pollo madrás;45;2;curry picante
+#fit|Fit y freidora de aire
+Pollo sazonado en freidora de aire;25;1;freidora de aire filete
+Alitas en freidora de aire;30;1;freidora de aire alas
+Pollo empanizado en freidora de aire;25;1;freidora de aire empanizado
+Pollo desmenuzado para tuppers;30;1;cocido desmenuzado
+Pollo con camote al horno;45;1;camote batata
+Hamburguesa de pollo fit;25;1;fit hamburguesa
+Panqueque de pollo con avena;25;1;avena panqueque
+Omelette de pollo;15;1;huevos tortilla
+Pollo con brócoli al vapor;20;1;vapor brócoli
+Calabacín relleno de pollo;40;1;calabacín horno
+Pizza con masa de pollo;40;2;baja en carbohidratos pizza
+Pollo con verduras salteadas;20;1;salteado wok
+Escondidinho de camote con pollo;50;1;camote gratinado
+Strogonoff fit de pollo;30;1;yogur ligero
+Pollo con cúrcuma;20;1;cúrcuma
+Tupper de pollo con arroz integral;40;1;tupper integral
+Wrap de lechuga con pollo;15;1;lechuga bajo en carbohidratos
+Albóndigas de pollo en salsa de tomate;40;1;albóndigas salsa
+Crepioca de pollo;15;1;crepioca tapioca huevo
+Berenjena rellena de pollo;45;1;berenjena horno

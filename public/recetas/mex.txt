@@ -1,0 +1,148 @@
+=226|sl,sg|420,32,38,16|Tacos de pollo con tortillas de maíz y cilantro.
+Muslos deshuesados=600 g; Tortillas de maíz=12; Cebolla=1; Cilantro=1 puñado; Limón=2; Comino=1 cdta; Pimentón=1 cdta; Ajo=2 dientes; Aceite=1 cda
+temperar|Sazona|Sazona el pollo con comino, pimentón, ajo, sal y limón.|10
+grelhar|Cocina|Cocina en plancha 6 minutos por lado y pica.|12
+misturar|Calienta|Calienta las tortillas.|3
+servir|Arma|Tortilla, pollo, cebolla y cilantro picados, y limón.|3
+*Dos tortillas por taco: no se rompen.
+!Tortillas frías: se quiebran.
+>Salsa verde
+=227||620,38,66,20|Burrito de pollo con arroz y frijoles.
+Tortillas grandes de trigo=4; Pollo cocido desmenuzado=400 g; Arroz cocido=1 1/2 tazas; Frijoles refritos=1 taza; Queso rallado=1 taza; Salsa=1/2 taza; Crema=4 cdas
+misturar|Calienta|Calienta las tortillas.|2
+misturar|Rellena|Frijoles, arroz, pollo, queso, salsa y crema en el centro.|5
+misturar|Enrolla|Dobla los lados y enrolla apretado.|3
+grelhar|Dora|Dora en sartén por todos lados.|4
+*Dorar sella el burrito.
+!Relleno en exceso: se rompe.
+>—
+=228||480,34,34,22|Quesadilla de pollo.
+Tortillas=4; Pollo desmenuzado=300 g; Queso=200 g; Pimiento=1/2; Cebolla=1/2
+misturar|Arma|Pon queso, pollo y verduras en media tortilla y dobla.|5
+grelhar|Dora|Dora en sartén seca 3 minutos por lado.|6
+*Queso en ambas capas: pega todo.
+!Fuego alto: queso frío por dentro.
+>Guacamole
+=229|sl|440,36,40,14|Fajitas de pollo con pimientos.
+Pechuga en tiras=600 g; Pimientos=3; Cebolla=1; Comino=1 cdta; Chile en polvo=1 cdta; Ajo=2 dientes; Limón=1; Tortillas=8; Aceite=2 cdas
+temperar|Sazona|Sazona el pollo con especias, ajo y limón.|10
+fritar|Pollo|Saltea a fuego alto y reserva.|6
+fritar|Verduras|Saltea pimientos y cebolla en tiras.|5
+servir|Sirve|Mezcla y sirve caliente con tortillas.|2
+*Sartén humeante: sabor a parrilla.
+!Verduras blandas: deben quedar al dente.
+>Guacamole y crema
+=230|sg|520,36,38,24|Enchiladas de pollo en salsa roja, gratinadas.
+Tortillas de maíz=12; Pollo desmenuzado=400 g; Tomates=4; Chile guajillo o pimentón=2; Cebolla=1/2; Ajo=2 dientes; Queso=150 g; Crema=1/2 taza
+cozinhar|Salsa|Cocina tomates, chile, cebolla y ajo; licúa.|10
+misturar|Rellena|Pasa cada tortilla por la salsa, rellena con pollo y enrolla.|15
+assar|Hornea|Cubre con salsa y queso; hornea a 190 °C 15 minutos.|15
+servir|Termina|Crema y cebolla.|1
+*Tortillas calientes antes de pasar por salsa: no se rompen.
+!Tortillas frías: se quiebran.
+>Arroz rojo
+=231|sl,sg,pic|360,32,14,18|Tinga de pollo con chipotle.
+Pollo cocido desmenuzado=500 g; Cebollas=2; Tomates=3; Chiles chipotle=2; Ajo=2 dientes; Orégano=1 cdta; Aceite=2 cdas
+misturar|Salsa|Licúa tomates, chipotle y ajo.|3
+refogar|Cebolla|Sofríe la cebolla en tiras.|6
+cozinhar|Une|Agrega la salsa y el pollo; cocina 10 minutos.|10
+*Sobre tostadas con crema y lechuga.
+!Mucho chipotle: muy picante.
+>Tostadas
+=232|sg|560,30,44,30|Nachos con pollo y queso fundido.
+Totopos=200 g; Pollo desmenuzado=300 g; Queso=200 g; Frijoles=1 taza; Jalapeños=al gusto; Guacamole y crema=al gusto
+misturar|Arma|Capa de totopos, frijoles, pollo y queso.|5
+assar|Gratina|Hornea a 200 °C 8 minutos.|8
+servir|Termina|Jalapeños, guacamole y crema.|2
+*Dos capas de totopos: queso en todos.
+!Toppings fríos antes de hornear: se ablandan.
+>—
+=233|sl,sg|500,44,6,32|Pollo a la brasa peruano con ají amarillo.
+Pollo entero=1,6 kg; Salsa de soya sin gluten=3 cdas; Comino=1 cdta; Pimentón=1 cda; Ajo=5 dientes; Limón=2; Vinagre=2 cdas; Aceite=3 cdas; Romero=1 cdta
+misturar|Adobo|Licúa todos los condimentos.|3
+temperar|Marina|Marina el pollo toda la noche.|720
+assar|Hornea|Hornea a 200 °C 1 hora 15, girando.|75
+*Sirve con salsa de ají amarillo y papas fritas.
+!Marinar poco: menos sabor.
+>Papas fritas y ensalada
+=234||520,34,30,28|Ají de gallina peruano: crema amarilla de pollo con pan.
+Pechuga cocida desmenuzada=500 g; Pan de molde=4 rebanadas; Leche evaporada=1 taza; Ají amarillo en pasta=3 cdas; Cebolla=1; Ajo=3 dientes; Nueces=1/4 taza; Queso parmesano=1/4 taza; Aceite=3 cdas
+misturar|Pan|Remoja el pan en la leche y licúa.|5
+refogar|Base|Sofríe cebolla, ajo y ají.|6
+cozinhar|Crema|Agrega pan licuado, nueces y queso; cocina 5 minutos.|5
+misturar|Pollo|Agrega el pollo y caldo si espesa mucho.|5
+*Sirve con arroz, papa y huevo duro.
+!Sin ají amarillo: usa pimiento amarillo + un toque de chile.
+>Arroz, papa y aceitunas
+=235|sl|540,36,58,16|Arroz con pollo latino con cerveza y cilantro.
+Muslos=8; Arroz=2 tazas; Cilantro=1 manojo; Cerveza=1 taza; Pimiento=1; Cebolla=1; Ajo=3 dientes; Arvejas=1/2 taza; Caldo=2 tazas
+misturar|Verde|Licúa cilantro con un poco de caldo.|3
+fritar|Dora|Dora el pollo y reserva.|10
+refogar|Sofríe|Sofríe cebolla, pimiento y ajo; agrega el arroz.|5
+cozinhar|Cocina|Cerveza, licuado verde, caldo y pollo; tapa 20 minutos.|20
+*El cilantro licuado da el color verde típico peruano.
+!Destapar: el arroz no se cocina.
+>Salsa criolla
+=236|sl,sg|560,34,30,34|Pollo en mole poblano.
+Presas de pollo=1 kg; Mole en pasta=150 g; Caldo=3 tazas; Chocolate amargo=20 g; Ajonjolí=2 cdas; Azúcar=1 cdta
+cozinhar|Pollo|Cocina el pollo en caldo 30 minutos.|30
+cozinhar|Mole|Disuelve el mole en el caldo caliente, agrega chocolate y azúcar; 10 minutos.|10
+misturar|Une|Baña el pollo y espolvorea ajonjolí.|2
+*El mole casero lleva 20+ ingredientes; la pasta es una gran ayuda.
+!Mole espeso de más: agrega caldo.
+>Arroz y tortillas
+=237||640,36,56,30|Chimichanga: burrito frito y crujiente.
+Tortillas grandes=4; Pollo desmenuzado=400 g; Frijoles=1 taza; Queso=150 g; Aceite=1 taza
+misturar|Arma|Rellena y enrolla como burrito.|10
+fritar|Fríe|Fríe con la unión hacia abajo hasta dorar.|6
+*Sirve con crema y salsa.
+!Aceite frío: absorbe grasa.
+>Guacamole
+=238|sl,sg|520,36,58,14|Burrito bowl de pollo con frijoles y maíz.
+Arroz cocido=2 tazas; Pollo a la plancha en cubos=400 g; Frijoles negros=1 taza; Maíz=1 taza; Tomate=2; Aguacate=1; Lechuga=2 tazas; Limón=2; Cilantro=al gusto
+misturar|Base|Arroz con limón y cilantro.|2
+misturar|Arma|Acomoda por sectores pollo, frijoles, maíz, tomate, aguacate y lechuga.|8
+*Todo el sabor del burrito, sin tortilla.
+!Arroz caliente: marchita la lechuga.
+>—
+=239|sl,sg|420,34,26,18|Pollo guisado cubano con papas.
+Muslos=8; Papas=3; Pimiento=1; Cebolla=1; Ajo=4 dientes; Tomate triturado=1 taza; Comino=1 cdta; Orégano=1 cdta; Vino seco=1/2 taza; Aceitunas=10
+fritar|Dora|Dora el pollo.|10
+refogar|Sofrito|Sofríe cebolla, pimiento, ajo, comino y orégano.|5
+cozinhar|Guisa|Agrega vino, tomate, papas y aceitunas; tapa 35 minutos.|35
+*El sofrito es la base de la cocina cubana.
+!Papas en trozos pequeños: se deshacen.
+>Arroz blanco
+=240|sl,sg|340,16,40,14|Tamales de pollo en hoja de maíz (rinde 15).
+Harina de maíz para tamal=3 tazas; Caldo=2 1/2 tazas; Manteca o aceite=2/3 taza; Polvo de hornear=1 cdta; Pollo en salsa roja=400 g; Hojas de maíz=20
+misturar|Remoja|Remoja las hojas en agua caliente 30 minutos.|30
+misturar|Masa|Bate manteca, harina, polvo y caldo hasta que flote una bolita en agua.|10
+misturar|Arma|Unta masa en la hoja, pon pollo y cierra.|30
+cozinhar|Vapor|Cocina al vapor 1 hora.|60
+*Prueba de la bolita flotante: tamal esponjoso.
+!Abrir antes de tiempo: masa cruda.
+>Atole o café
+=241|sl,sg,pic|440,32,38,16|Tacos de pollo al chipotle.
+Pollo desmenuzado=400 g; Chipotle en adobo=2; Tomate=2; Cebolla=1; Tortillas de maíz=12; Cilantro=al gusto
+misturar|Salsa|Licúa tomate y chipotle.|3
+cozinhar|Pollo|Sofríe la cebolla, agrega pollo y salsa 8 minutos.|10
+servir|Arma|En tortillas con cilantro y cebolla.|3
+*Ahumado y picante.
+!Mucho chipotle: muy picante.
+>Frijoles
+=242||340,16,32,16|Empanadas argentinas de pollo (rinde 12).
+Tapas de empanada=12; Pollo desmenuzado=400 g; Cebolla=2; Pimiento=1; Comino=1 cdta; Pimentón=1 cdta; Huevo duro=2; Aceitunas=10
+refogar|Relleno|Sofríe cebolla y pimiento, agrega pollo y especias; enfría y suma huevo y aceitunas.|15
+misturar|Arma|Rellena y haz el repulgue.|15
+assar|Hornea|Hornea a 220 °C 15 minutos.|15
+*Relleno frío: masa crujiente.
+!Relleno caliente: masa blanda.
+>—
+=243|sl,sg,pic|420,36,14,24|Pollo jerk jamaiquino, especiado y picante.
+Muslos=8; Cebolleta=4; Chile habanero=1; Ajo=4 dientes; Pimienta de Jamaica=1 cda; Tomillo=1 cdta; Canela=1/2 cdta; Soya sin gluten=2 cdas; Limón=2; Azúcar morena=1 cda
+misturar|Adobo|Licúa todo menos el pollo.|3
+temperar|Marina|Marina toda la noche.|720
+grelhar|Asa|Asa o hornea a 200 °C 40 minutos.|40
+*Usa guantes con el habanero.
+!Mucho habanero: muy picante.
+>Arroz con frijoles

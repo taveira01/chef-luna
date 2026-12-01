@@ -1,0 +1,154 @@
+=42|sl,sg,lc,lig|260,40,2,10|Pechuga a la plancha con hierbas, jugosa en 15 minutos.
+Pechugas=4; Ajo=2 dientes; Hierbas secas (orégano, tomillo)=1 cdta; Limón=1; Aceite de oliva=2 cdas; Sal y pimienta=al gusto
+cortar|Aplana|Abre o aplana las pechugas a 1,5 cm de grosor parejo.|5
+temperar|Sazona|Sazona con ajo, hierbas, limón, aceite, sal y pimienta; 10 minutos.|10
+grelhar|Plancha|En plancha muy caliente, 4–5 minutos por lado sin moverlas.|10
+servir|Reposa|Reposa 3 minutos antes de cortar.|3
+*Grosor parejo = cocción pareja: nada seco, nada crudo.
+!Moverla en la plancha: no marca ni dora.
+>Ensalada y arroz integral
+=43|sl,sg,lc,lig|260,40,2,10|Pollo a la plancha con limón y ajo.
+Filetes de pechuga=700 g; Limones=2; Ajo=4 dientes; Perejil=1 puñado; Aceite de oliva=2 cdas; Sal y pimienta=al gusto
+temperar|Marina|Marina con jugo de limón, ajo, aceite, sal y pimienta 20 minutos.|20
+grelhar|Plancha|Cocina en plancha caliente 4 minutos por lado.|8
+servir|Termina|Rocía con limón fresco y perejil.|1
+*Marina como máximo 2 horas: el limón cocina la carne.
+!Plancha tibia: el pollo suelta agua.
+>Ensalada de tomate
+=44|sl,sg,lc|320,38,4,16|Brochetas de pollo en cubos, para la parrilla o la plancha.
+Pechuga o muslo en cubos=800 g; Ajo=3 dientes; Pimentón=1 cdta; Comino=1/2 cdta; Limón=1; Aceite=3 cdas; Sal=al gusto; Palitos=8
+temperar|Marina|Marina el pollo con todos los condimentos 30 minutos.|30
+misturar|Arma|Ensarta los cubos en los palitos (remojados en agua si son de madera).|8
+grelhar|Asa|Asa a fuego medio-alto 10–12 minutos, girando.|12
+*Muslo en cubos queda más jugoso que pechuga.
+!Cubos muy apretados: el centro queda crudo.
+>Farofa y vinagreta
+=45|sl,sg,lc|300,30,2,18|Corazones de pollo a la parrilla, clásico del asado.
+Corazones de pollo=800 g; Ajo=3 dientes; Limón=1; Aceite=2 cdas; Sal gruesa=al gusto; Palitos=6
+cortar|Limpia|Retira la grasa y venas de los corazones.|10
+temperar|Sazona|Sazona con ajo, limón, aceite y sal; 20 minutos.|20
+grelhar|Asa|Ensarta y asa a fuego alto 10 minutos, girando.|10
+*No los cocines de más: quedan gomosos.
+!Sin limpiar: amargan.
+>Pan de ajo
+=46|sl,sg,lc|360,30,2,26|Alitas a la parrilla con sal gruesa y limón.
+Alitas=1,2 kg; Sal gruesa=1 cda; Limón=2; Ajo=3 dientes; Pimienta=al gusto
+temperar|Sazona|Sazona con sal gruesa, ajo y pimienta.|10
+grelhar|Asa|Asa a fuego medio 30 minutos, girando, hasta dorar y que el jugo salga claro.|30
+servir|Termina|Rocía con limón.|1
+*Fuego medio: alto quema la piel antes de cocinar el hueso.
+!Dar vuelta todo el tiempo: no se doran.
+>Vinagreta brasileña
+=47|sl,sg,lc|330,38,4,18|Pollo a la parrilla con chimichurri fresco.
+Pechugas o muslos deshuesados=800 g; Perejil=1 taza; Ajo=3 dientes; Orégano=1 cdta; Ají molido=1/2 cdta; Vinagre=2 cdas; Aceite de oliva=1/2 taza; Sal=al gusto
+misturar|Chimichurri|Pica perejil y ajo y mezcla con orégano, ají, vinagre, aceite y sal. Reposa 30 minutos.|30
+temperar|Sazona|Sazona el pollo con sal y 2 cdas de chimichurri.|5
+grelhar|Asa|Asa 5–6 minutos por lado.|12
+servir|Sirve|Sirve con chimichurri por encima.|1
+*El chimichurri hecho la víspera sabe mejor.
+!Licuar el perejil: queda pasta y oscurece.
+>Papas a la parrilla
+=48|sg,lc,lig|300,42,6,10|Pollo a la plancha con salsa de yogur y hierbabuena.
+Pechugas=4; Yogur natural=1 taza; Hierbabuena=1 puñado; Pepino=1/2; Ajo=1 diente; Limón=1; Aceite=1 cda; Sal y pimienta=al gusto
+temperar|Sazona|Sazona las pechugas con limón, sal, pimienta y aceite.|10
+grelhar|Plancha|Cocina 5 minutos por lado.|10
+misturar|Salsa|Mezcla yogur, hierbabuena, pepino rallado escurrido, ajo y sal.|5
+servir|Sirve|Sirve el pollo en láminas con la salsa fría.|1
+*Escurre el pepino rallado: la salsa no se aguada.
+!Salsa con yogur dulce: no funciona; usa natural.
+>Pan pita y ensalada
+=49|sl,sg|520,46,2,36|Pollitos a la brasa, abiertos y dorados.
+Pollitos (galetos)=2 unidades; Ajo=5 dientes; Limón=2; Vino blanco=1/2 taza; Pimentón=1 cdta; Aceite=3 cdas; Sal y pimienta=al gusto
+cortar|Abre|Abre los pollitos por el espinazo y aplánalos.|8
+temperar|Marina|Marina con todo 2 horas en la nevera.|120
+grelhar|Asa|Asa a fuego medio, primero del lado del hueso, 35–40 minutos en total.|40
+*Tapa la parrilla los primeros 20 minutos: cocina parejo.
+!Brasa muy fuerte: quema la piel.
+>Papas fritas y polenta frita
+=50|sg,lc|380,40,3,24|Pollo a la plancha con pesto de albahaca.
+Pechugas=4; Albahaca=2 tazas; Parmesano=1/3 taza; Nueces o piñones=1/4 taza; Ajo=1 diente; Aceite de oliva=1/2 taza; Sal=al gusto
+misturar|Pesto|Procesa albahaca, parmesano, nueces, ajo, aceite y sal.|5
+temperar|Sazona|Sazona el pollo con sal y 2 cdas de pesto.|5
+grelhar|Plancha|Cocina 5 minutos por lado.|10
+servir|Sirve|Sirve con más pesto por encima.|1
+*Agrega el pesto al final: el calor fuerte lo oscurece.
+!Pesto en la plancha caliente: se quema.
+>Pasta o ensalada
+=51|sl,sg,lc|360,36,2,24|Contramuslo deshuesado a la plancha, jugoso y con piel crocante.
+Contramuslos deshuesados con piel=8; Ajo=3 dientes; Pimentón=1 cdta; Limón=1; Sal y pimienta=al gusto
+temperar|Sazona|Sazona con ajo, pimentón, limón, sal y pimienta.|10
+grelhar|Piel abajo|Cocina piel abajo en sartén fría que vas calentando, 10 minutos sin mover.|10
+grelhar|Da vuelta|Gira y cocina 5 minutos más.|5
+*Empezar en sartén fría derrite la grasa: piel extra crocante.
+!Aplastar con la espátula: pierde los jugos.
+>Arroz y frijoles
+=52|sl,sg,pic|380,38,6,22|Pollo piri-piri a la portuguesa, picante y ahumado.
+Muslos=8; Guindillas (piri-piri)=4; Ajo=4 dientes; Pimentón=1 cda; Limón=1; Vinagre=2 cdas; Aceite=1/4 taza; Sal=al gusto
+misturar|Salsa|Licúa guindillas, ajo, pimentón, limón, vinagre, aceite y sal.|4
+temperar|Marina|Marina el pollo con la mitad de la salsa 2 horas.|120
+grelhar|Asa|Asa a fuego medio 25 minutos, pincelando con salsa.|25
+servir|Sirve|Sirve con el resto de la salsa aparte.|1
+*Ajusta las guindillas al gusto: quítales las semillas para menos picante.
+!Tocarse los ojos tras picar guindillas: usa guantes.
+>Papas fritas y ensalada
+=53|sl,sg|330,38,14,12|Pollo a la plancha con piña caramelizada.
+Pechugas=4; Piña en rodajas=4; Miel=1 cda; Salsa de soya sin gluten=2 cdas; Ajo=2 dientes; Aceite=1 cda; Sal y pimienta=al gusto
+temperar|Marina|Marina el pollo con soya, ajo y miel 20 minutos.|20
+grelhar|Pollo|Plancha 5 minutos por lado.|10
+grelhar|Piña|Plancha la piña hasta marcar y caramelizar.|4
+servir|Sirve|Sirve el pollo con la piña encima.|1
+*La piña asada aporta jugo y acidez dulce.
+!Piña de lata en almíbar: muy dulce y se quema.
+>Arroz blanco
+=54|sl,sg,lc|300,38,6,12|Filetes de pollo a la plancha con mucha cebolla, para sándwich o plato.
+Filetes de pechuga=700 g; Cebollas=2; Ajo=2 dientes; Orégano=1 cdta; Aceite=2 cdas; Sal y pimienta=al gusto
+temperar|Sazona|Sazona con ajo, orégano, sal y pimienta.|5
+grelhar|Plancha|Cocina en plancha caliente 4 minutos por lado.|8
+refogar|Cebolla|En la misma plancha, cocina la cebolla en tiras hasta dorar.|6
+servir|Sirve|Sirve el pollo cubierto de cebolla.|1
+*Sal en la cebolla la ayuda a soltar jugo y dorar.
+!Cebolla en fuego muy alto: se quema por fuera y queda cruda.
+>Pan francés o arroz
+=55|sl,sg,lc|420,40,2,28|Medallones de pollo envueltos en tocino.
+Pechugas=3; Tocino en lonjas=12; Pimienta=al gusto; Ajo en polvo=1/2 cdta; Sal=poca
+cortar|Medallones|Corta las pechugas en medallones gruesos (4 cm).|5
+temperar|Sazona|Sazona con pimienta, ajo y poca sal (el tocino es salado).|3
+misturar|Envuelve|Envuelve cada medallón con tocino y cierra con palillo.|8
+grelhar|Cocina|Dora en sartén o parrilla 6 minutos por lado.|12
+*Empieza por el lado de la unión del tocino: se sella.
+!Mucha sal: el tocino ya sala.
+>Puré y ensalada
+=56|sl|380,40,10,16|Filete de pollo en salsa madeira con champiñones.
+Filetes de pechuga=700 g; Champiñones=200 g; Vino madeira o vino tinto dulce=1/2 taza; Caldo=1/2 taza; Fécula=1 cdta; Mantequilla o aceite=1 cda; Sal y pimienta=al gusto
+grelhar|Sella|Sella los filetes sazonados en sartén caliente y reserva.|8
+refogar|Champiñones|Dora los champiñones en la misma sartén.|4
+cozinhar|Salsa|Agrega vino y caldo, reduce a la mitad y espesa con fécula.|6
+misturar|Une|Vuelve el pollo a la salsa 2 minutos.|2
+*Desglasa con el vino: el fondo dorado es sabor.
+!Fécula sin disolver: grumos.
+>Arroz blanco y papas
+=57|sg,lc|360,44,4,18|Pollo con costra de parmesano, crujiente en sartén.
+Filetes de pechuga=700 g; Parmesano rallado=1/2 taza; Huevo=1; Orégano=1 cdta; Aceite=2 cdas; Sal y pimienta=al gusto
+temperar|Sazona|Sazona los filetes con sal y pimienta.|3
+misturar|Empaniza|Pasa por huevo batido y luego por parmesano con orégano.|5
+fritar|Dora|Cocina en sartén con aceite a fuego medio 4 minutos por lado.|8
+*Fuego medio: el queso dora sin quemarse.
+!Parmesano en polvo industrial: no hace costra.
+>Ensalada verde
+=58|sl,sg,lc|300,38,2,14|Pollo a la plancha con pimentón ahumado.
+Pechugas o muslos deshuesados=800 g; Pimentón ahumado=2 cdtas; Ajo en polvo=1 cdta; Comino=1/2 cdta; Aceite=2 cdas; Sal=al gusto
+misturar|Rub|Mezcla las especias con sal.|2
+temperar|Unta|Unta el pollo con aceite y el rub.|5
+grelhar|Plancha|Cocina 5 minutos por lado.|10
+*El pimentón ahumado da sabor a parrilla sin brasas.
+!Especias en plancha muy caliente: se queman y amargan.
+>Ensalada de maíz
+=59|sl,sg,lig|300,36,10,12|Brochetas de pollo con verduras de colores.
+Pechuga en cubos=700 g; Pimientos de colores=2; Cebolla morada=1; Calabacín=1; Ajo=2 dientes; Orégano=1 cdta; Aceite=3 cdas; Sal y pimienta=al gusto
+temperar|Marina|Marina el pollo con ajo, orégano, aceite, sal y pimienta 20 minutos.|20
+cortar|Verduras|Corta las verduras en cuadrados del tamaño del pollo.|8
+misturar|Arma|Alterna pollo y verduras en los palitos.|8
+grelhar|Asa|Asa 12 minutos girando.|12
+*Mismo tamaño de cubos = cocción pareja.
+!Verduras muy finas: se queman.
+>Arroz o cuscús

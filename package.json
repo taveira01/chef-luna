@@ -1,0 +1,19 @@
+{
+  "name": "chef-luna",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chef Luna: 300 pratos de frango com foto, voz e passo a passo guiado por IA.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node --test tests/",
+    "codigos": "node scripts/gerar-codigos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0"
+  }
+}
