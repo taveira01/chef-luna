@@ -1,5 +1,5 @@
 // Service worker: o app abre mesmo sem internet (catálogo e telas). A IA continua precisando de conexão.
-const CACHE = "chef-luna-v13";
+const CACHE = "chef-luna-v14";
 const SHELL = ["/", "/index.html", "/app.js", "/manifest.webmanifest", "/icon.svg"];
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); });

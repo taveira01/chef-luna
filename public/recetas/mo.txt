@@ -1,4 +1,4 @@
-=78|sl,sg|360,36,14,16|Pollo en salsa de tomate casera, sencillo y lleno de sabor.
+=78|sl,sg|420,38,9,26|Pollo en salsa de tomate casera, sencillo y lleno de sabor.
 Pechuga o muslo en cubos=800 g; Tomates maduros=5; Cebolla=1; Ajo=3 dientes; Albahaca=unas hojas; Azúcar=1 pizca; Aceite de oliva=2 cdas; Sal y pimienta=al gusto
 temperar|Sazona|Sazona el pollo con sal y pimienta.|3
 fritar|Dora|Dora el pollo en aceite y reserva.|8
@@ -8,7 +8,7 @@ servir|Termina|Termina con albahaca.|1
 *La pizca de azúcar equilibra la acidez del tomate.
 !Tomate poco cocido: salsa ácida.
 >Pasta o arroz
-=79||440,38,14,24|Pollo en salsa blanca (bechamel) suave.
+=79||360,42,10,15|Pollo en salsa blanca (bechamel) suave.
 Pechuga en cubos=700 g; Leche=2 tazas; Harina=2 cdas; Mantequilla=2 cdas; Cebolla=1/2; Nuez moscada=1 pizca; Sal y pimienta=al gusto
 fritar|Dora|Dora el pollo sazonado y reserva.|8
 refogar|Roux|Derrite la mantequilla, sofríe la cebolla y agrega la harina 1 minuto.|3
@@ -17,7 +17,7 @@ misturar|Une|Vuelve el pollo y cocina 5 minutos.|5
 *Leche tibia = bechamel sin grumos.
 !Harina cruda: sabe a engrudo; cocínala 1 minuto.
 >Arroz blanco
-=80|sg|420,36,6,28|Pollo en salsa cremosa de mostaza.
+=80|sg|360,40,4,19|Pollo en salsa cremosa de mostaza.
 Pechuga en cubos=700 g; Mostaza=2 cdas; Mostaza en grano=1 cda; Crema de leche=200 g; Cebolla=1/2; Vino blanco=1/4 taza; Aceite=1 cda; Sal y pimienta=al gusto
 fritar|Dora|Dora el pollo y reserva.|8
 refogar|Cebolla|Sofríe la cebolla y desglasa con el vino.|3
@@ -26,7 +26,7 @@ misturar|Une|Vuelve el pollo y calienta.|3
 *La mostaza en grano da textura.
 !Hervir con crema: se corta.
 >Puré de papas
-=81|sl,sg|380,34,24,14|Pollo a la naranja, agridulce y brillante.
+=81|sl,sg|290,38,13,9|Pollo a la naranja, agridulce y brillante.
 Pechuga en cubos=700 g; Jugo de naranja=1 taza; Ralladura=1 naranja; Miel=1 cda; Salsa de soya sin gluten=2 cdas; Jengibre=1 cdta; Fécula=1 cda; Aceite=1 cda
 fritar|Dora|Dora el pollo y reserva.|8
 cozinhar|Salsa|Hierve jugo, ralladura, miel, soya y jengibre 3 minutos.|3
@@ -35,7 +35,7 @@ misturar|Une|Vuelve el pollo y cubre con la salsa.|2
 *Ralladura al final: aroma fresco.
 !Jugo industrial muy dulce: empalaga.
 >Arroz blanco
-=82|sg,lc|480,36,4,34|Pollo en salsa de gorgonzola.
+=82|sg,lc|460,45,4,29|Pollo en salsa de gorgonzola.
 Pechuga en cubos=700 g; Gorgonzola=100 g; Crema de leche=200 g; Nueces=1/4 taza; Ajo=1 diente; Aceite=1 cda; Pimienta=al gusto
 fritar|Dora|Dora el pollo y reserva.|8
 cozinhar|Salsa|Calienta la crema con el ajo, agrega el gorgonzola y derrite a fuego bajo.|4
@@ -43,7 +43,7 @@ misturar|Une|Vuelve el pollo; termina con nueces.|2
 *Poca sal: el gorgonzola ya es salado.
 !Fuego alto: el queso se vuelve grumoso.
 >Pasta corta
-=83|sg|430,34,24,22|Pollo con crema de maíz tierno.
+=83|sg|380,42,14,16|Pollo con crema de maíz tierno.
 Pechuga en cubos=700 g; Maíz en conserva=1 lata; Leche=1 taza; Crema de leche=100 g; Cebolla=1/2; Mantequilla=1 cda; Sal=al gusto
 misturar|Crema|Licúa la mitad del maíz con la leche.|3
 fritar|Dora|Dora el pollo en mantequilla con la cebolla.|8
@@ -52,7 +52,7 @@ misturar|Termina|Agrega la crema de leche y apaga.|1
 *Granos enteros + licuados = textura y cremosidad.
 !Sin colar el maíz licuado: mejor, aporta cuerpo.
 >Arroz blanco
-=84||400,38,10,20|Pollo en salsa madeira con champiñones.
+=84||330,40,8,11|Pollo en salsa madeira con champiñones.
 Pechuga en filetes=700 g; Champiñones=250 g; Vino madeira=1/2 taza; Caldo=1 taza; Harina=1 cda; Mantequilla=2 cdas; Sal y pimienta=al gusto
 grelhar|Sella|Sella el pollo en mantequilla y reserva.|8
 refogar|Champiñones|Saltea los champiñones.|5
@@ -61,7 +61,7 @@ misturar|Une|Vuelve el pollo 3 minutos.|3
 *Champiñones en sartén caliente y sin sal al inicio: doran mejor.
 !Mucha sal al inicio: sueltan agua.
 >Arroz y papas
-=85|sl,sg|420,38,14,20|Pollo a la cacciatore: guiso italiano con tomate, pimiento y vino.
+=85|sl,sg|610,38,18,42|Pollo a la cacciatore: guiso italiano con tomate, pimiento y vino.
 Muslos=8; Tomate triturado=2 tazas; Pimientos=2; Cebolla=1; Ajo=3 dientes; Vino tinto=1/2 taza; Aceitunas=10; Romero=1 rama; Aceite=2 cdas; Sal=al gusto
 fritar|Dora|Dora los muslos y reserva.|10
 refogar|Sofríe|Sofríe cebolla, pimientos y ajo.|6
@@ -70,16 +70,16 @@ servir|Termina|Agrega aceitunas los últimos 5 minutos.|5
 *Mejor al día siguiente.
 !Vino sin evaporar: salsa ácida.
 >Polenta o pan
-=86||520,40,10,30|Pollo al vino tinto (coq au vin) con tocino y champiñones.
+=86||700,41,13,45|Pollo al vino tinto (coq au vin) con tocino y champiñones.
 Muslos y contramuslos=1,2 kg; Vino tinto=2 tazas; Tocino=120 g; Champiñones=200 g; Cebollitas=10; Ajo=3 dientes; Harina=1 cda; Tomillo=2 ramas; Sal y pimienta=al gusto
-temperar|Marina|Marina el pollo en el vino con tomillo toda la noche.|720
+temperar|Marina|Marina el pollo en el vino con tomillo toda la noche, en la nevera.|720
 fritar|Tocino|Dora el tocino y reserva; dora el pollo escurrido en esa grasa.|12
 cozinhar|Guisa|Agrega harina, el vino de la marinada y ajo; cocina tapado 1 hora a fuego bajo.|60
 refogar|Guarnición|Saltea champiñones y cebollitas y agrégalos con el tocino.|10
 *Usa un vino que tomarías: el sabor se concentra.
 !Fuego alto: el pollo se seca.
 >Puré y pan
-=87|sl,sg|340,34,14,14|Pollo en salsa de pimiento rojo asado.
+=87|sl,sg|300,39,6,12|Pollo en salsa de pimiento rojo asado.
 Pechuga en cubos=700 g; Pimientos rojos=2; Cebolla=1/2; Ajo=2 dientes; Caldo=1/2 taza; Pimentón=1 cdta; Aceite=2 cdas; Sal=al gusto
 assar|Asa los pimientos|Asa los pimientos en el horno o la hornalla hasta ennegrecer; pela.|20
 misturar|Salsa|Licúa pimientos, cebolla, ajo, caldo y pimentón.|3
@@ -88,7 +88,7 @@ cozinhar|Une|Agrega la salsa y cocina 10 minutos.|10
 *Encierra los pimientos asados en bolsa 10 minutos: se pelan solos.
 !Dejar piel quemada: amarga.
 >Arroz o pasta
-=88||420,36,16,20|Pollo en salsa de cerveza y mostaza.
+=88||590,36,16,39|Pollo en salsa de cerveza y mostaza.
 Muslos=8; Cerveza=1 lata; Mostaza=2 cdas; Cebolla=2; Miel=1 cda; Harina=1 cda; Aceite=2 cdas; Sal y pimienta=al gusto
 fritar|Dora|Dora los muslos y reserva.|10
 refogar|Cebolla|Carameliza la cebolla 10 minutos.|10
@@ -96,7 +96,7 @@ cozinhar|Guisa|Agrega harina, cerveza, mostaza y miel; vuelve el pollo y cocina 
 *La cebolla caramelizada da dulzor que equilibra la cerveza.
 !Cerveza muy amarga: más miel.
 >Papas al horno
-=89|sl,sg|380,32,30,12|Pollo agridulce con piña.
+=89|sl,sg|340,39,24,9|Pollo agridulce con piña.
 Pechuga en cubos=700 g; Piña en cubos=1 1/2 tazas; Pimiento=1; Cebolla=1; Vinagre=3 cdas; Azúcar=2 cdas; Kétchup=3 cdas; Fécula=1 cda; Aceite=1 cda
 fritar|Dora|Dora el pollo.|8
 refogar|Verduras|Saltea pimiento y cebolla 3 minutos.|3
@@ -105,7 +105,7 @@ misturar|Espesa|Espesa con fécula disuelta.|1
 *Verduras al dente para que crujan.
 !Mucha fécula: queda gelatinoso.
 >Arroz blanco
-=90|sg|420,36,6,28|Pollo en salsa de finas hierbas.
+=90|sg|340,39,3,18|Pollo en salsa de finas hierbas.
 Pechuga en filetes=700 g; Crema de leche=200 g; Perejil, cebollín y estragón=3 cdas; Ajo=1 diente; Vino blanco=1/4 taza; Mantequilla=1 cda; Sal=al gusto
 grelhar|Sella|Sella el pollo en mantequilla y reserva.|8
 cozinhar|Salsa|Desglasa con vino, agrega ajo y crema; cocina 3 minutos.|4
@@ -113,7 +113,7 @@ misturar|Hierbas|Agrega las hierbas picadas y el pollo.|2
 *Hierbas frescas siempre al final.
 !Hervir la crema: se corta.
 >Arroz o papas
-=91|sl,sg|360,34,16,14|Pollo guisado con zanahoria y arvejas.
+=91|sl,sg|570,39,14,40|Pollo guisado con zanahoria y arvejas.
 Muslos=8; Zanahorias=2; Arvejas=1 taza; Cebolla=1; Ajo=2 dientes; Tomate=2; Caldo=2 tazas; Aceite=2 cdas; Sal=al gusto
 fritar|Dora|Dora el pollo.|8
 refogar|Sofríe|Sofríe cebolla, ajo y tomate.|4
@@ -122,7 +122,7 @@ cozinhar|Arvejas|Agrega las arvejas 5 minutos.|5
 *Arvejas al final mantienen el color.
 !Zanahoria muy fina: se deshace.
 >Arroz blanco
-=92|sg|430,36,10,26|Pollo en crema de tomate seco.
+=92|sg|370,41,6,19|Pollo en crema de tomate seco.
 Pechuga en cubos=700 g; Tomate seco=1/2 taza; Crema de leche=200 g; Ajo=2 dientes; Albahaca=unas hojas; Parmesano=2 cdas; Aceite del tomate seco=1 cda
 fritar|Dora|Dora el pollo en el aceite del tomate seco.|8
 refogar|Ajo|Agrega ajo y tomate seco picado.|2
@@ -131,7 +131,7 @@ servir|Termina|Termina con albahaca.|1
 *El aceite del frasco de tomate seco tiene muchísimo sabor.
 !Tomate seco sin hidratar (si es seco al aire): queda duro.
 >Pasta corta
-=93||380,38,6,22|Pollo piccata con limón y alcaparras.
+=93||260,33,7,10|Pollo piccata con limón y alcaparras.
 Filetes de pechuga=4; Harina=1/4 taza; Limón=1; Alcaparras=2 cdas; Caldo=1/2 taza; Mantequilla=2 cdas; Perejil=al gusto
 misturar|Enharina|Sazona y pasa los filetes por harina.|3
 fritar|Dora|Dora en mantequilla 3 minutos por lado y reserva.|6
@@ -140,7 +140,7 @@ misturar|Termina|Vuelve el pollo y suma perejil.|1
 *Un trozo de mantequilla fría al final da brillo.
 !Demasiado limón: muy ácido; prueba.
 >Puré o pasta
-=94||420,38,12,20|Pollo marsala con champiñones.
+=94||300,34,9,11|Pollo marsala con champiñones.
 Filetes de pechuga=4; Vino marsala o dulce=1/2 taza; Champiñones=200 g; Caldo=1/2 taza; Harina=2 cdas; Mantequilla=2 cdas; Sal=al gusto
 misturar|Enharina|Pasa el pollo sazonado por harina.|3
 fritar|Dora|Dora y reserva.|6
@@ -149,7 +149,7 @@ cozinhar|Salsa|Agrega marsala y caldo; reduce y vuelve el pollo.|6
 *El marsala aporta dulzor tostado.
 !Reducir poco: salsa aguada.
 >Puré
-=95|sg|460,38,4,32|Pollo en pesto cremoso.
+=95|sg|410,41,4,25|Pollo en pesto cremoso.
 Pechuga en cubos=700 g; Pesto=3 cdas; Crema de leche=200 g; Tomates cherry=10; Parmesano=2 cdas; Aceite=1 cda; Sal=al gusto
 fritar|Dora|Dora el pollo.|8
 cozinhar|Crema|Agrega la crema y los tomates; cocina 3 minutos.|3
@@ -157,7 +157,7 @@ misturar|Pesto|Apaga y agrega pesto y parmesano.|1
 *Pesto con el fuego apagado: mantiene el color verde.
 !Hervir el pesto: se oscurece.
 >Pasta
-=96|sl,sg|360,36,10,18|Picadillo de pollo en cubitos con verduras, rápido para todos los días.
+=96|sl,sg|330,40,13,12|Picadillo de pollo en cubitos con verduras, rápido para todos los días.
 Pechuga en cubitos=700 g; Papa=1; Zanahoria=1; Cebolla=1; Ajo=2 dientes; Tomate=2; Comino=1/2 cdta; Aceite=2 cdas; Sal=al gusto
 fritar|Dora|Dora el pollo.|8
 refogar|Sofríe|Sofríe cebolla, ajo y tomate.|4

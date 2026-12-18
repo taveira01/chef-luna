@@ -813,7 +813,7 @@ new MutationObserver(() => {
 addEventListener("offline", () => toast(T.offline));
 addEventListener("online", () => toast(T.online));
 
-if ("serviceWorker" in navigator && location.protocol === "https:" || location.hostname === "localhost") {
+if (false && "serviceWorker" in navigator && location.protocol === "https:" || location.hostname === "localhost") {
   navigator.serviceWorker?.register("sw.js").then(reg => {
     reg.addEventListener("updatefound", () => {
       const nw = reg.installing; nw?.addEventListener("statechange", () => {
@@ -1695,7 +1695,7 @@ async function localCreation(name, desc) {
 }
 
 /* --- desvío: primero gratis, la IA gratuita solo donde ayuda (foto/charla) --- */
-const FALLBACK_CODES = new Set(["no_ai", "rate_limited", "budget", "upstream_error", "offline", "config", "refused", "invalid_json", "model_not_found", "region"]);
+const FALLBACK_CODES = new Set(["no_ai", "rate_limited", "budget", "upstream_error", "offline", "config", "refused", "invalid_json"]);
 const __aiNet = ai;
 ai = async function (kind, p) {
   if (kind === "recipe") { const d = p.id ? byId(p.id) : null; const lr = d ? await localRecipe(d) : null; if (lr) return lr; }
@@ -1714,6 +1714,618 @@ ai = async function (kind, p) {
 };
 Object.assign(ERR, { photo_free_off: "Reconocer fotos necesita la IA gratuita de Google, que no está activada o llegó al límite de hoy. Escríbele a Luna qué plato es y te ayuda igual.", no_ai: "Esta función necesita la IA gratuita, que no está activada. Usa la búsqueda o «Cocinar con lo que tengo»." });
 loadAll(); // precarga el recetario en segundo plano (y queda disponible sin internet)
+
+
+/* ===== v5.0 · Funciones nuevas 1/6: receta con una foto o un audio ===== */
+st.prefs.likes = Array.isArray(st.prefs.likes) ? st.prefs.likes : [];
+st.prefs.seen = Array.isArray(st.prefs.seen) ? st.prefs.seen : [];
+const FRIDGE = ["papa", "queso", "crema de leche", "tomate", "maíz", "arroz", "pasta", "pimiento", "zanahoria", "limón", "huevo", "queso crema", "tocino", "jamón", "yuca", "brócoli", "coliflor", "calabacín", "espinaca", "champiñones", "camote", "lechuga", "pepino", "aguacate", "mango", "piña", "naranja", "frijoles", "garbanzos", "leche", "mantequilla", "yogur", "pan", "tortillas", "miel", "salsa de soya", "leche de coco", "pan rallado", "berenjena", "cebolleta"];
+const ING_STOP = new Set("picado picada picados picadas cortado cortada cubos rodajas grande grandes mediano mediana pequeño pequeña unidad unidades fresco fresca frescos frescas entero entera molido molida rallado rallada cocido cocida deshuesado deshuesada sin piel trozos tiras gusto taza tazas cucharada cucharadas cdas cdta pizca puñado hoja hojas diente dientes rama ramas filete filetes presas muslos muslo contramuslo contramuslos pechuga pechugas alitas pollo gallina caldo agua sal aceite pimienta ajo cebolla limon blanco blanca negro negra rojo roja verde amarillo dulce extra virgen opcional".split(" "));
+let ING_WORDS = null;
+async function ingWords() {
+  if (ING_WORDS) return ING_WORDS; await loadAll(); const s = new Set();
+  for (const r of Object.values(RB)) for (const i of r.ingredientes) for (const w of norm(String(i.item).replace(/\(.*?\)/g, "")).replace(/[^a-z0-9ñ\s]/g, " ").split(/\s+/)) if (w.length > 3 && !ING_STOP.has(w) && !STOP.has(w)) s.add(w);
+  return (ING_WORDS = s);
+}
+// lo que la persona dijo o escribió -> ingredientes que reconocemos
+async function itemsFromText(text) {
+  const n = " " + norm(text).replace(/[^a-z0-9ñ\s]/g, " ").replace(/\s+/g, " ") + " ";
+  const out = []; let rest = n;
+  for (const f of [...FRIDGE, ...T5.common].sort((a, b) => b.length - a.length)) { const k = norm(f); if (rest.includes(" " + k + " ") || rest.includes(" " + k + "s ") || rest.includes(" " + k + "es ")) { if (!out.includes(f)) out.push(f); rest = rest.split(k).join(" "); } }
+  const iw = await ingWords();
+  for (const w of rest.split(" ")) { if (w.length < 4 || STOP.has(w)) continue; const sing = w.replace(/(es|s)$/, ""); const hit = iw.has(w) ? w : iw.has(sing) ? sing : null; if (hit && !out.some(o => norm(o).includes(hit))) out.push(hit); }
+  return out.slice(0, 15);
+}
+async function dishFromText(text) {
+  await loadAll(); const ws = words(text); if (!ws.length) return null;
+  const best = DISHES.map(d => { const nm = norm(d.name); let s = 0; for (const w of ws) if (nm.includes(w)) s += 3; return [d, s]; }).sort((a, b) => b[1] - a[1])[0];
+  return best && best[1] >= 3 && best[1] >= ws.length * 3 * 0.6 ? best[0] : null;
+}
+// Claude dentro de la app (solo donde está disponible): mira la foto de verdad
+let __samp = null;
+const lunaSample = () => (__samp ??= (async () => { try { if (typeof claude === "undefined" || !claude?.use) return null; return await Promise.race([claude.use("sample"), new Promise(r => setTimeout(() => r(null), 9000))]); } catch { return null; } })());
+const dataURLtoBlob = (u) => { const [m, b] = u.split(","); const bin = atob(b); const a = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i); return new Blob([a], { type: (/data:(.*?);/.exec(m) || [])[1] || "image/jpeg" }); };
+const VISION_PROMPT = () => `Eres la Chef Luna. Mira la FOTO. Puede ser (a) un plato de comida o (b) una nevera, despensa, mesada o ingredientes sueltos.
+Si es un plato, compáralo con el catálogo (id|nombre|palabras clave) y elige el más parecido. Si son ingredientes, lista en español los ingredientes que se ven (máximo 12, nombres simples como "papa", "queso", "tomate").
+Responde SOLO con JSON: {"tipo":"plato|ingredientes|nada","id":null,"nome_visto":"","confianca":0,"alternativas":[],"ingredientes":[],"o_que_vejo":"1 frase"}
+CATÁLOGO:
+${catalogForPrompt()}`;
+async function seePhoto(dataURL) {
+  // 1) servidor de Luna (versión publicada) · 2) Claude en la app · 3) la persona marca lo que ve
+  try { const r = await ai("photo", { image: dataURL, modo: "auto" }); if (r && (r.id || r.nome_visto || (r.ingredientes || []).length || r.tem_comida === false)) return r; } catch {}
+  const s = await lunaSample();
+  let canImg = true; try { canImg = !!(await s?.limits?.())?.images; } catch { canImg = false; }
+  if (s && canImg) { try { const r = await s.json(VISION_PROMPT(), { images: [dataURLtoBlob(dataURL)] }); if (r && typeof r === "object") return r; } catch (e) { if (e?.code && e.code !== "not_granted") console.warn("vision", e.code); } }
+  return { manual: true };
+}
+function resultCard(p) {
+  const d = byId(p.id); if (!d) return null;
+  const kc = RB[d.id]?.nutricao?.kcal;
+  const pct = p.usa?.length + p.falta?.length ? p.usa.length / (p.usa.length + p.falta.length) : 1;
+  return h("button", { class: "card", onclick: () => go("prato", d), style: "display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;color:var(--ink)" },
+    h("div", { style: `border-radius:16px;background:color-mix(in srgb, ${CAT[d.cat][1]} 22%, var(--surface))` }, dishArt(d, 72)),
+    h("div", { class: "stack", style: "gap:6px;min-width:0" }, h("h3", {}, d.name),
+      h("div", { class: "chiprow" }, h("span", { class: "mini" }, `⏱ ${d.min} min`), kc ? h("span", { class: "mini y" }, `🔥 ${kc} kcal`) : null, h("span", { class: "mini g" }, DIF[d.dif])),
+      p.usa ? h("div", { class: "prog", style: "height:8px" }, h("i", { style: `width:${Math.round(pct * 100)}%` })) : null,
+      p.usa?.length ? h("span", { class: "small", style: "font-weight:600" }, `✓ ${T5.uses}: ${p.usa.join(", ")}`) : null,
+      p.falta ? h("span", { class: "small", style: `font-weight:600;color:${p.falta.length ? "var(--coral)" : "var(--mint)"}` }, p.falta.length ? `🛒 ${T5.missing}: ${p.falta.join(", ")}` : `★ ${T5.nothingMissing}`) : null));
+}
+function resultsBlock(res, title) {
+  const cards = (res?.pratos || []).map(resultCard).filter(Boolean);
+  const out = h("div", { class: "stack" });
+  if (title) out.append(h("h2", {}, title));
+  if (cards.length) out.append(...cards);
+  if (res?.criacao) out.append(h("button", { class: "card", onclick: () => go("prato", { id: 0, name: res.criacao.nome, desc: res.criacao.descricao, cat: "br", min: 0, dif: 0 }), style: "display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;color:var(--ink);background:var(--yolk-soft)" },
+    lunaSVG(64, true), h("div", { class: "stack", style: "gap:4px" }, h("span", { class: "tag y", style: "align-self:flex-start" }, T5.creation), h("h3", {}, res.criacao.nome), res.criacao.descricao ? h("span", { class: "muted small" }, res.criacao.descricao) : null)));
+  return out;
+}
+ph.mode = ph.mode || "foto"; ph.picked = ph.picked || [];
+const voice = { text: "", busy: false, on: false, res: null, dish: null, items: [] };
+async function recipesFromItems(items) { try { const r = await ai("pantry", { items }); if ((r?.pratos || []).length) return r; } catch {} return localPantry(items); }
+async function runVoice(text) {
+  text = String(text || "").trim(); if (!text) return;
+  voice.text = text; voice.busy = true; voice.res = null; voice.dish = null; render();
+  try {
+    const [items, dish] = await Promise.all([itemsFromText(text), dishFromText(text)]);
+    voice.items = items; voice.dish = dish;
+    voice.res = items.length ? await recipesFromItems(items) : dish ? null : await localChat([{ role: "user", content: text }]).then(r => ({ pratos: (r.pratos || []).map(id => ({ id })) }));
+  } catch { voice.res = { pratos: [] }; }
+  voice.busy = false; if (view === "foto") render();
+}
+vPhoto = function () {
+  const status = h("p", { class: "status", role: "status" });
+  const setS = (m, e) => { status.textContent = m || ""; status.classList.toggle("err", !!e); };
+  const seg = h("div", { class: "chips", role: "tablist", style: "justify-content:center" },
+    [["foto", "📸 Con una foto"], ["audio", "🎙 Con un audio"]].map(([k, l]) => h("button", { class: "chip", role: "tab", "aria-selected": String(ph.mode === k), "aria-pressed": String(ph.mode === k), style: "font-size:16px;padding:10px 18px", onclick: () => { ph.mode = k; render(); } }, l)));
+  const head = h("div", { class: "stack", style: "gap:6px;text-align:center;align-items:center" }, h("h1", {}, "Tu receta con una foto o un audio"), h("p", { class: "muted", style: "font-weight:600;max-width:34ch" }, "Muéstrale a Luna tu nevera, tu despensa o un plato, o dile lo que tienes. Ella te da la receta."));
+  const out = h("div", { class: "stack" });
+  let body;
+  if (ph.mode === "foto") {
+    const pick = (f) => { if (!f || !f.type.startsWith("image/")) return setS("Elige una imagen.", true); if (ph.url) URL.revokeObjectURL(ph.url); ph.file = f; ph.url = URL.createObjectURL(f); ph.result = null; ph.picked = []; render(); };
+    const drop = h("label", { class: "drop", ondragover: (e) => e.preventDefault(), ondrop: (e) => { e.preventDefault(); pick(e.dataTransfer.files[0]); } },
+      ph.url ? h("img", { src: ph.url, alt: "Tu foto" }) : h("div", { class: "stack", style: "align-items:center;gap:6px;padding:16px" }, fridgeArt(84), h("h2", {}, "Toma una foto"), h("span", { class: "muted small", style: "font-weight:700" }, "de tu nevera, tu despensa o un plato · o elige de la galería")),
+      ph.busy ? h("span", { class: "scanline" }) : null,
+      h("input", { type: "file", accept: "image/*", capture: "environment", "aria-label": "Tomar o elegir una foto", onchange: (e) => pick(e.target.files[0]) }));
+    const goBtn = h("button", { class: "primary big", disabled: !ph.file || ph.busy, onclick: async () => {
+      ph.busy = true; ph.result = null; render();
+      try { ph.result = await seePhoto(await toDataURL(ph.file)); }
+      catch (e) { ph.result = { erro: errMsg(e) }; }
+      if ((ph.result?.ingredientes || []).length) { ph.picked = ph.result.ingredientes.map(x => String(x).toLowerCase()).slice(0, 15); ph.result.recs = await recipesFromItems(ph.picked); }
+      ph.busy = false; if (view === "foto") render();
+    } }, ph.busy ? "Luna está mirando tu foto…" : "✨ Ver recetas con esta foto");
+    body = [drop, goBtn];
+    const r = ph.result;
+    if (r?.erro) setS(r.erro, true);
+    else if (r?.manual || (r && r.tipo === "nada")) {
+      // sin IA disponible: la persona marca en 2 toques lo que se ve en la foto
+      const chips = h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" }, [...new Set([...ph.picked, ...FRIDGE])].map(x => h("button", { class: "chip", "aria-pressed": String(ph.picked.includes(x)), onclick: () => { ph.picked = ph.picked.includes(x) ? ph.picked.filter(y => y !== x) : [...ph.picked, x]; ph.result.recs = null; render(); } }, (ph.picked.includes(x) ? "✓ " : "+ ") + x)));
+      const extra = h("input", { placeholder: "¿Algo más? Ej.: champiñones, crema", maxlength: 120, onkeydown: async (e) => { if (e.key === "Enter") { e.preventDefault(); const more = await itemsFromText(extra.value); ph.picked = [...new Set([...ph.picked, ...(more.length ? more : extra.value.split(/[,;]/).map(s => s.trim().toLowerCase()).filter(Boolean))])]; render(); } } });
+      out.append(h("section", { class: "card stack" }, h("div", { class: "row", style: "flex-wrap:nowrap;align-items:flex-start" }, lunaSVG(54, true), h("div", { class: "bubble", style: "box-shadow:none;background:var(--lav-soft)" }, "¡Linda foto! Toca lo que se ve en ella y te digo qué cocinar ahora mismo.")), chips, extra,
+        h("button", { class: "primary big", disabled: !ph.picked.length, onclick: async () => { ph.result.recs = await recipesFromItems(ph.picked); render(); } }, `🍳 Ver recetas con ${ph.picked.length || "lo que marqué"}${ph.picked.length ? " ingrediente" + (ph.picked.length > 1 ? "s" : "") : ""}`)));
+      if (r.recs) out.append(resultsBlock(r.recs, T5.results));
+    } else if (r?.recs) {
+      out.append(h("section", { class: "card stack" }, h("div", { class: "row", style: "flex-wrap:nowrap;align-items:flex-start" }, lunaSVG(54, true), h("div", { class: "bubble", style: "box-shadow:none;background:var(--lav-soft)" }, "Vi en tu foto: " + ph.picked.join(", ") + ". ¡Con eso salen estas recetas!"))), resultsBlock(r.recs, T5.results));
+    } else if (r) {
+      if (r.tem_comida === false) out.append(h("div", { class: "card" }, "No encontré comida en esa foto. Inténtalo de nuevo con la comida bien visible."));
+      else {
+        const main = byId(r.id); const custom = !main && r.nome_visto ? { name: String(r.nome_visto), desc: String(r.o_que_vejo || ""), cat: "br", min: 0, dif: 0, id: 0 } : null; const hit = main || custom;
+        const alts = (r.alternativas || []).map(byId).filter(x => x && x !== main).slice(0, 3);
+        out.append(h("section", { class: "card stack" },
+          h("div", { class: "row", style: "flex-wrap:nowrap;align-items:flex-start" }, lunaSVG(54, true), h("div", { class: "bubble", style: "box-shadow:none;background:var(--lav-soft)" }, "¡Lo encontré! ", hit ? `Parece ${hit.name}` : "No lo reconocí con seguridad.", r.confianca ? ` (${num(r.confianca)}% de certeza).` : ".", r.o_que_vejo ? " " + r.o_que_vejo : "")),
+          hit ? h("button", { class: "primary big", onclick: () => go("prato", hit) }, "Ver cómo hacerlo →") : null,
+          alts.length ? h("div", { class: "stack", style: "gap:8px" }, h("h3", {}, "También puede ser"), h("div", { class: "grid" }, alts.map(dishCard))) : null));
+      }
+    }
+  } else {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const live = h("p", { class: "bubble", style: "min-height:52px", "aria-live": "polite" }, voice.text || "Ej.: «Tengo pollo, papa, queso y crema» o «quiero un strogonoff».");
+    const ta = h("textarea", { rows: 2, placeholder: "O escríbelo aquí…", maxlength: 300 });
+    const big = h("button", { class: "mic" + (voice.on ? " on" : ""), "aria-label": voice.on ? "Dejar de escuchar" : "Hablar con Luna", style: "width:96px;height:96px;margin:0 auto", hidden: !SR, onclick: () => {
+      if (voice.on) { try { voice.rec?.stop(); } catch {} return; }
+      const rec = new SR(); voice.rec = rec; rec.lang = typeof LANG !== "undefined" ? LANG : "es-ES"; rec.interimResults = true; rec.continuous = false; let said = "";
+      rec.onstart = () => { voice.on = true; big.classList.add("on"); live.textContent = "Te escucho…"; };
+      rec.onresult = (e) => { said = [...e.results].map(x => x[0].transcript).join(" "); live.textContent = said; };
+      rec.onerror = (e) => { if (e.error === "not-allowed" || e.error === "service-not-allowed") setS("Micrófono no permitido. Puedes escribirlo abajo.", true); };
+      rec.onend = () => { voice.on = false; big.classList.remove("on"); if (said.trim()) runVoice(said); };
+      try { rec.start(); } catch { setS("No pude abrir el micrófono. Escríbelo abajo.", true); }
+    } }, (() => { const s = S("svg", { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": 2.2, "stroke-linecap": "round", style: "width:44px;height:44px" }); s.innerHTML = '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'; return s; })());
+    body = [h("section", { class: "card stack", style: "align-items:stretch;text-align:center" }, big, h("b", {}, SR ? (voice.on ? "Te escucho… habla normal" : "Toca y dime qué tienes o qué quieres comer") : "Escribe qué tienes o qué quieres comer"), live,
+      h("div", { class: "composer" }, ta, h("button", { class: "primary", style: "height:52px", onclick: () => runVoice(ta.value) }, "Enviar")),
+      h("div", { class: "ideas", style: "justify-content:center" }, ["Tengo papa, queso y crema", "Arroz, tomate y pimiento", "Quiero algo cremoso", "Un strogonoff"].map(t => h("button", { class: "chip", onclick: () => runVoice(t) }, t))))];
+    if (voice.busy) out.append(h("div", { class: "card stack" }, h("div", { class: "stir" }, fridgeArt(56), loadingLine("Luna está pensando tu receta…"))));
+    else {
+      if (voice.dish) out.append(h("section", { class: "card stack" }, h("div", { class: "row", style: "flex-wrap:nowrap;align-items:flex-start" }, lunaSVG(54, true), h("div", { class: "bubble", style: "box-shadow:none;background:var(--lav-soft)" }, `¡Ya sé! Hablas de ${voice.dish.name}.`)), h("button", { class: "primary big", onclick: () => go("prato", voice.dish) }, "Ver la receta →")));
+      if (voice.items.length && voice.res) out.append(h("p", { class: "muted small", style: "font-weight:700" }, "Entendí: " + voice.items.join(", ")));
+      if (voice.res) out.append(resultsBlock(voice.res, voice.items.length ? T5.results : "Mira lo que encontré para ti"));
+    }
+  }
+  return h("div", { class: "stack" }, topbar(), head, seg, ...body, status, out);
+};
+lunaSample();
+
+/* ===== F2 · Receta con lo que te gusta, lo que tienes y el tiempo que tienes ===== */
+if (!Array.isArray(st.prefs.likes)) st.prefs.likes = [];
+if (typeof st.prefs.maxMin !== "number") st.prefs.maxMin = 0;
+const TIME_OPTS = [[20, "⚡ 20 min"], [30, "30 min"], [45, "45 min"], [60, "1 hora"], [0, "Sin prisa"]];
+const LIKE_STYLES = [["cremoso", "🧀 Cremoso"], ["crujiente", "🍗 Crujiente"], ["ligero", "🥗 Ligero"], ["picante", "🌶 Picante"]];
+const LIKE_OPTS = () => [...LIKE_STYLES, ...Object.keys(CAT).map(k => ["cat:" + k, `${CAT_ICON[k]} ${CAT[k][0]}`])];
+function likeHit(d, like) {
+  const r = RB[d.id], txt = norm(d.name + " " + d.keys + " " + (r ? r.ingredientes.map(i => i.item).join(" ") : ""));
+  if (like.startsWith("cat:")) return d.cat === like.slice(4);
+  if (like === "cremoso") return /crema|cremos|queso|catupiry|requeson|gratin|bechamel|strogonoff/.test(txt);
+  if (like === "crujiente") return d.cat === "fr" || /crocan|crujien|empaniz|frito|freidora|apanad|panko/.test(txt);
+  if (like === "ligero") return d.cat === "sa" || d.cat === "fit" || !!r?.tags.includes("lig") || (r?.nutricao?.kcal || 999) <= 400;
+  if (like === "picante") return !!r?.tags.includes("pic") || /picante|chile|chipotle|jalape|aji|curry|pimienta de cayena/.test(txt);
+  return false;
+}
+function restrOk(d) {
+  const r = RB[d.id]; if (!r) return true;
+  const rs = norm(st.prefs.restr.join(" ")), ing = norm(r.ingredientes.map(i => i.item).join(" "));
+  if (/picante/.test(rs) && (r.tags.includes("pic") || /chile|chipotle|jalape|cayena|guindilla|gochujang/.test(ing))) return false;
+  if (/mani/.test(rs) && /mani|cacahu/.test(ing)) return false;
+  if (/huevo/.test(rs) && /huevo|yema|clara|mayonesa|alioli/.test(ing)) return false;
+  if (/marisco|camaron/.test(rs) && /camaron|langost|mejillon|salsa de ostras/.test(ing)) return false;
+  // sin gluten / sin lactosa: solo recetas marcadas como aptas (revisadas ingrediente por ingrediente)
+  if (/gluten/.test(rs) && !r.tags.includes("sg")) return false;
+  if (/lactosa/.test(rs) && !r.tags.includes("sl")) return false;
+  return true;
+}
+function restrBonus(d) {
+  const r = RB[d.id]; if (!r) return 0; const rs = norm(st.prefs.restr.join(" ")); let b = 0;
+  if (/lactosa/.test(rs)) b += r.tags.includes("sl") ? 3 : -3;
+  if (/gluten/.test(rs)) b += r.tags.includes("sg") ? 3 : -3;
+  if (/low carb/.test(rs)) b += r.tags.includes("lc") ? 4 : -2;
+  if (/grasa/.test(rs)) b += r.tags.includes("lig") ? 3 : -1;
+  return b;
+}
+const fitsTime = (d, max) => !max || (d.min || 0) <= max;
+// Ranking propio de Luna: une lo que tienes + lo que te gusta + tu tiempo + tus restricciones
+async function smartPantry(items, opts = {}) {
+  await loadAll();
+  const max = opts.maxMin ?? st.prefs.maxMin, likes = opts.likes ?? st.prefs.likes, have = (items || []).map(norm).filter(Boolean);
+  const seen = new Set(st.prefs.seen || []);
+  const rows = DISHES.map(d => {
+    const r = RB[d.id]; if (!r || !fitsTime(d, max) || !restrOk(d)) return null;
+    const usa = [], falta = [];
+    for (const i of r.ingredientes) {
+      if (isBasic(i.item)) continue;
+      const n = norm(i.item);
+      const hit = have.find(x => n.includes(x) || x.split(" ").some(w => w.length > 3 && n.includes(w)));
+      hit ? usa.push(i.item) : falta.push(i.item);
+    }
+    if (have.length && !usa.length) return null;
+    const hits = likes.filter(l => likeHit(d, l)), likeN = hits.length, likeW = hits.reduce((a, l) => a + (l.startsWith("cat:") ? 5 : 3), 0);
+    if (!have.length && likes.length && !likeN) return null;
+    let s = usa.length * 3 - falta.length * (have.length ? 1 : 0.3) + likeW + (likeN > 1 ? 2 : 0) + restrBonus(d);
+    if (isFav(d.id)) s += 1.5; if (!seen.has(d.id)) s += 1; if (max) s += (max - d.min) / 60;
+    return { id: d.id, usa: have.length ? [...new Set(usa)].slice(0, 5) : undefined, falta: have.length ? falta.slice(0, 4) : undefined, s };
+  }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 6).map(({ s, ...x }) => x);
+  return { pratos: rows };
+}
+// Si existe el servidor de Luna, sus resultados se filtran por tiempo y restricciones y se completan con el ranking propio
+async function prefPantry(items) {
+  const own = await smartPantry(items);
+  let srv = null; try { srv = await ai("pantry", { items, tempo_max_min: st.prefs.maxMin || null, gostos: st.prefs.likes.map(l => LIKE_OPTS().find(o => o[0] === l)?.[1] || l), restricoes: st.prefs.restr }); } catch {}
+  const ok = (srv?.pratos || []).filter(p => { const d = byId(p.id); return d && fitsTime(d, st.prefs.maxMin) && restrOk(d); });
+  const ids = new Set(ok.map(p => p.id));
+  const pratos = [...ok, ...own.pratos.filter(p => !ids.has(p.id))].slice(0, 6);
+  return { pratos, criacao: pratos.length ? null : srv?.criacao || (items.length ? { nome: "Pollo salteado con lo que tienes", descricao: "Saltea el pollo en cubos con " + items.slice(0, 4).join(", ") + ", ajo y cebolla; termina con un chorrito de limón." } : null) };
+}
+recipesFromItems = (items) => prefPantry(items);
+
+function momentCard() {
+  const setT = (m) => { st.prefs.maxMin = m; persist(); render(); };
+  const togL = (l) => { const L = st.prefs.likes; st.prefs.likes = L.includes(l) ? L.filter(x => x !== l) : [...L, l].slice(0, 6); persist(); render(); };
+  const rs = st.prefs.restr;
+  return h("section", { class: "card stack" },
+    h("h2", {}, "⏱ ¿Cuánto tiempo tienes hoy?"),
+    h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" }, TIME_OPTS.map(([m, l]) => h("button", { class: "chip", "aria-pressed": String(st.prefs.maxMin === m), onclick: () => setT(m) }, (st.prefs.maxMin === m ? "✓ " : "") + l))),
+    h("h2", {}, "😋 ¿Qué te gusta?"),
+    h("p", { class: "muted small" }, "Marca lo que te provoca. Luna pone primero los platos que más te gustan."),
+    h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" }, LIKE_OPTS().map(([k, l]) => h("button", { class: "chip", "aria-pressed": String(st.prefs.likes.includes(k)), onclick: () => togL(k) }, (st.prefs.likes.includes(k) ? "✓ " : "") + l))),
+    h("h2", {}, "🥗 ¿Alguna restricción?"),
+    h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" }, T5.restr.map(x => h("button", { class: "chip", "aria-pressed": String(rs.includes(x)), onclick: () => { st.prefs.restr = rs.includes(x) ? rs.filter(y => y !== x) : [...rs, x].slice(0, 6); persist(); render(); } }, (rs.includes(x) ? "✓ " : "") + x))));
+}
+
+vPantry = function () {
+  const items = st.pantry;
+  const status = h("p", { class: "status", role: "status" });
+  const chipsBox = h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" });
+  chipsBox.replaceChildren(...items.map(x => h("button", { class: "chip", "aria-pressed": "true", "aria-label": `${x} ✕`, onclick: () => { st.pantry = items.filter(i => i !== x); persist(); render(); } }, x + "  ✕")));
+  const addItems = (txt) => { String(txt).split(/[,;\n]| e | y /).map(s => s.trim().toLowerCase()).filter(Boolean).slice(0, 25).forEach(s => { if (!items.includes(s)) items.push(s); }); st.pantry = items.slice(0, 25); persist(); render(); };
+  const input = h("input", { id: "pantry-in", placeholder: T5.addPh, maxlength: 120, style: "flex:1 1 200px", onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); addItems(input.value); } } });
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const mic = SR ? h("button", { class: "yolk", style: "white-space:nowrap", onclick: () => {
+    const rec = new SR(); rec.lang = typeof LANG !== "undefined" ? LANG : "es-419"; rec.interimResults = false;
+    mic.textContent = T5.listening; mic.disabled = true;
+    rec.onresult = (e) => addItems(e.results[0][0].transcript);
+    rec.onerror = (e) => { if (e.error === "not-allowed") toast(ERR.not_granted); };
+    rec.onend = () => { mic.textContent = T5.listen; mic.disabled = false; };
+    try { rec.start(); } catch { mic.disabled = false; }
+  } }, T5.listen) : null;
+  const common = h("div", { style: "display:flex;flex-wrap:wrap;gap:8px" }, T5.common.filter(c => !items.includes(c)).map(c => h("button", { class: "chip", onclick: () => addItems(c) }, "+ " + c)));
+  const search = async () => {
+    if (!items.length && !st.prefs.likes.length) { status.textContent = "Marca lo que te gusta o agrega lo que tienes en casa."; status.classList.add("err"); return; }
+    pantryBusy = true; pantryResult = null; render();
+    try { pantryResult = await prefPantry(items); } catch (e) { pantryResult = { erro: errMsg(e) }; }
+    pantryBusy = false; if (view === "despensa") render();
+  };
+  const tl = TIME_OPTS.find(o => o[0] === st.prefs.maxMin)?.[1];
+  const results = h("div", { class: "stack" });
+  if (pantryBusy) results.append(h("div", { class: "card stack" }, h("div", { class: "stir" }, fridgeArt(56), loadingLine(T5.searching)), ...[85, 60, 75].map(w => h("div", { class: "skel", style: `width:${w}%` }))));
+  else if (pantryResult?.erro) results.append(h("p", { class: "status err" }, pantryResult.erro));
+  else if (pantryResult) {
+    if ((pantryResult.pratos || []).length || pantryResult.criacao) results.append(resultsBlock(pantryResult, st.prefs.maxMin ? `Hecho para ti · listo en ${tl}` : "Hecho para ti"));
+    else results.append(h("p", { class: "card" }, `No encontré platos en ${tl || "ese tiempo"} con eso. Prueba con más tiempo o con menos filtros.`));
+  }
+  return h("div", { class: "stack" }, topbar(),
+    h("button", { class: "plain", style: "align-self:flex-start", onclick: () => go("inicio") }, T5.back),
+    h("section", { class: "hero" }, fridgeArt(84), h("div", { class: "stack", style: "gap:6px" }, h("h1", {}, "Tu receta: lo que te gusta, lo que tienes y tu tiempo"), h("p", { class: "muted small", style: "font-weight:600" }, T5.pantryHint))),
+    momentCard(),
+    h("section", { class: "card stack" }, h("h2", {}, "🧺 ¿Qué tienes en casa?"), chipsBox, h("div", { class: "row" }, input, h("div", { class: "row", style: "flex:none" }, h("button", { onclick: () => addItems(input.value) }, T5.add), mic)), common,
+      items.length ? h("button", { class: "plain", style: "align-self:flex-start", onclick: () => { st.pantry = []; pantryResult = null; persist(); render(); } }, T5.clear) : null),
+    h("button", { class: "primary big", disabled: pantryBusy, onclick: search }, "🔎 " + T5.seeDishes), status, results);
+};
+
+/* ===== F3 · Recetas siempre distintas, nivel chef ===== */
+if (!Array.isArray(st.prefs.seen)) st.prefs.seen = [];
+if (typeof st.prefs.salt !== "number") st.prefs.salt = Math.floor(Math.random() * 1e6);
+const seenSet = () => new Set([...st.prefs.seen, ...st.done]);
+function markSeen(id) { id = num(id); if (!id || st.prefs.seen.includes(id)) return; st.prefs.seen.push(id); persist(); }
+const _go3 = go;
+go = function (v, d) { if (v === "prato" && d?.id) markSeen(d.id); return _go3(v, d); };
+// Orden propio de cada persona: así nadie recibe la misma secuencia y nunca se repite hasta ver las 300
+function myOrder() { const s = st.prefs.salt; return DISHES.slice().sort((a, b) => ((a.id * 7919 + s) % 10007) - ((b.id * 7919 + s) % 10007)); }
+function nextNew(skip = 0) {
+  const seen = seenSet(), list = myOrder().filter(d => !seen.has(d.id) && fitsTime(d, st.prefs.maxMin) && restrOk(d));
+  const pool = list.length ? list : myOrder().filter(d => !seen.has(d.id));
+  if (!pool.length) return null;
+  const chef = pool.filter(d => d.dif >= 2);
+  // 1 de cada 3 días Luna sugiere una receta nivel chef
+  const pickChef = chef.length && daySeed() % 3 === 0;
+  return (pickChef ? chef : pool)[skip % (pickChef ? chef : pool).length];
+}
+let newSkip = 0;
+function newForYouCard() {
+  const d = nextNew(newSkip); if (!d) return h("section", { class: "card stack", style: "background:var(--mint-soft)" }, h("h2", {}, "👑 ¡Cocinaste las 300!"), h("p", { class: "small" }, "Ya viste todo el recetario. Pídele a Luna una creación nueva en el chat."));
+  const total = DISHES.length || 300, seenN = Math.min(total, seenSet().size);
+  const secret = h("p", { class: "small", style: "font-weight:600;margin:0" }, "");
+  loadCat(d.cat).then(() => { const t = RB[d.id]?.toque_chef; if (t) secret.textContent = "🤫 Secreto de chef: " + (t.length > 110 ? t.slice(0, 107) + "…" : t); });
+  return h("section", { class: "card stack", style: "background:linear-gradient(135deg,var(--lav-soft),var(--yolk-soft));gap:10px" },
+    h("div", { class: "sechead" }, h("h2", {}, "🆕 Receta nueva para ti"), h("span", { class: "mini" }, `${seenN}/${total} descubiertas`)),
+    h("button", { class: "card", onclick: () => go("prato", d), style: "display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;color:var(--ink)" },
+      h("div", { style: `border-radius:16px;background:color-mix(in srgb, ${CAT[d.cat][1]} 22%, var(--surface))` }, dishArt(d, 76)),
+      h("div", { class: "stack", style: "gap:6px;min-width:0" }, h("h3", {}, d.name),
+        h("div", { class: "chiprow" }, h("span", { class: "mini" }, `⏱ ${d.min} min`), h("span", { class: "mini y" }, d.dif >= 2 ? "👨‍🍳 Nivel chef" : DIF[d.dif]), h("span", { class: "mini g" }, `${CAT_ICON[d.cat]} ${CAT[d.cat][0]}`)), secret)),
+    h("div", { class: "prog", style: "height:8px" }, h("i", { style: `width:${Math.round(seenN / total * 100)}%` })),
+    h("div", { class: "row" }, h("span", { class: "muted small", style: "font-weight:600;flex:1" }, `Te faltan ${total - seenN} recetas que nunca viste. Ninguna se repite.`),
+      h("button", { class: "plain", onclick: () => { newSkip++; render(); } }, "Otra nueva ↻")));
+}
+const _vHome3 = vHome;
+vHome = function () {
+  const el = _vHome3();
+  try { const stats = el.querySelector(".stats"); const c = newForYouCard(); stats ? stats.after(c) : el.append(c); } catch {}
+  return el;
+};
+surpriseBtn = function () {
+  return h("button", { class: "yolk", onclick: () => { const d = nextNew(Math.floor(Math.random() * 50)) || DISHES[Math.floor(Math.random() * DISHES.length)]; go("prato", d); } }, T2.surprise);
+};
+// Filtros extra en «300 platos» (F4 agrega el de calorías)
+const EXP_FILTERS = [["nuevas", "🆕 Nuevas para ti", (d) => !seenSet().has(d.id)], ["chef", "👨‍🍳 Nivel chef", (d) => d.dif >= 2]];
+vExplore = function () {
+  const grid = h("div", { class: "grid" });
+  const count = h("p", { class: "muted small" });
+  const paint = () => {
+    const q = norm(query.trim()), xf = EXP_FILTERS.find(f => f[0] === filter);
+    const list = DISHES.filter(d => (filter === "todos" || (xf ? xf[2](d) : filter === "rapidos" ? d.min <= 30 : filter === "feitos" ? isDone(d.id) : filter === "fav" ? isFav(d.id) : d.cat === filter)) && (!q || norm(d.name + " " + d.keys + " " + CAT[d.cat][0]).includes(q)));
+    const sorted = filter === "nuevas" ? myOrder().filter(d => list.includes(d)) : list;
+    grid.replaceChildren(...sorted.slice(0, 120).map(dishCard));
+    count.textContent = sorted.length ? `${sorted.length} platos${sorted.length > 120 ? " (mostrando 120; afina la búsqueda)" : ""}` : filter === "nuevas" ? "¡Ya viste todas! Pídele a Luna una creación nueva." : "No encontré ningún plato. Pregúntale a Luna: ella crea una receta desde cero.";
+  };
+  const search = h("input", { id: "busca", type: "search", placeholder: "Buscar: cremoso, freidora de aire, maíz, coreano…", value: query, oninput: (e) => { query = e.target.value; paint(); } });
+  const chips = h("div", { class: "chips", role: "group", "aria-label": "Categorías" }, [["todos", "Todos"], ...EXP_FILTERS.map(f => [f[0], f[1]]), ["rapidos", T2.quick], ["fav", "♥ Favoritos"], ["feitos", "✓ Ya lo hice"], ...Object.entries(CAT).map(([k, v]) => [k, v[0]])].map(([k, l]) => h("button", { class: "chip", "aria-pressed": String(filter === k), onclick: (e) => { filter = k; chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false")); e.currentTarget.setAttribute("aria-pressed", "true"); paint(); } }, l)));
+  paint();
+  return h("div", { class: "stack" }, topbar(), h("div", { class: "row between" }, h("h1", {}, "300 formas de cocinar pollo"), surpriseBtn()), search, chips, count, grid);
+};
+
+/* ===== F4 · Calorías en cada receta ===== */
+const KC = (d) => (d && (RB[d.id]?.nutricao?.kcal || d.kcal)) || 0;
+let kcalReady = false, kcalStarted = false;
+function startKcal() {
+  if (kcalStarted || !DISHES.length) return; kcalStarted = true;
+  loadAll().then(() => {
+    DISHES.forEach(d => { const k = RB[d.id]?.nutricao?.kcal; if (k) d.kcal = k; });
+    kcalReady = true;
+    const a = document.activeElement, typing = a && /INPUT|TEXTAREA|SELECT/.test(a.tagName);
+    if (!typing && (view === "inicio" || view === "explorar" || view === "menu") && !document.querySelector(".cook")) render();
+  });
+}
+const _render4 = render;
+render = function () { const r = _render4.apply(this, arguments); try { startKcal(); } catch {} return r; };
+
+const _dishCard4 = dishCard;
+dishCard = (d) => {
+  const el = _dishCard4(d), k = KC(d);
+  if (k) { const over = el.querySelector(".over"); if (over) over.append(h("span", { class: "mini" }, `🔥 ${k} kcal`)); }
+  return el;
+};
+const _statTiles4 = statTiles;
+statTiles = function (d) {
+  const el = _statTiles4(d), k = KC(d);
+  if (el && k) { const t = el.children[3]; if (t) t.replaceWith(h("div", { class: "tile" }, h("span", { class: "e" }, "⚡"), h("b", {}, String(k)), h("span", {}, "kcal/porción"))); }
+  return el;
+};
+const _proBlocks4 = proBlocks;
+proBlocks = function (r) {
+  const out = _proBlocks4(r), k = r?.nutricao?.kcal;
+  if (k && out[0]) out[0].append(h("p", { class: "small", style: "font-weight:700;margin:0" }, `🍽 ${portions} ${portions > 1 ? "porciones" : "porción"} = ${Math.round(k * portions)} kcal en total · ${k <= 400 ? "🟢 Ligera" : k <= 550 ? "🟡 Moderada" : "🟠 Contundente"}`));
+  return out;
+};
+EXP_FILTERS.push(["ligeros", "🔥 Hasta 400 kcal", (d) => { const k = KC(d); return k > 0 && k <= 400; }]);
+
+/* ===== F5 · Lista de compras (sale sola de las recetas, sin abrirlas antes) ===== */
+if (!Array.isArray(st.shop.ids)) st.shop.ids = [];      // [{id, por}] recetas agregadas a mano
+if (!Array.isArray(st.shop.extra)) st.shop.extra = [];  // productos escritos a mano
+if (!st.shop.checked || typeof st.shop.checked !== "object") st.shop.checked = {};
+if (typeof st.shop.usePlan !== "boolean") st.shop.usePlan = true;
+const SHOP_SOURCES = []; // F6 agrega el menú de los días elegidos
+const inShop = (id) => st.shop.ids.some(x => x.id === id);
+function addToShop(d, por) {
+  if (!d?.id) return false;
+  const cur = st.shop.ids.find(x => x.id === d.id);
+  if (cur) cur.por = por || cur.por; else st.shop.ids.push({ id: d.id, por: por || portions || 4 });
+  persist(); return true;
+}
+function shopRecipes() {
+  const out = new Map();
+  const add = (id, por, why) => { const d = byId(id); if (!d) return; const c = out.get(d.id); if (c) { c.por += por; c.why.add(why); } else out.set(d.id, { d, por, why: new Set([why]) }); };
+  st.shop.ids.forEach(x => add(x.id, x.por || 4, "receta"));
+  if (st.shop.usePlan) (st.plan || []).forEach(id => add(id, 4, "menú de la semana"));
+  for (const src of SHOP_SOURCES) for (const x of src() || []) add(x.id, x.por || 4, x.why || "menú");
+  return [...out.values()];
+}
+const SKIP_ING = /^(agua|agua caliente|agua tibia|hielo)$/;
+function shopGroups(recs) {
+  const groups = {};
+  for (const { d, por } of recs) {
+    const r = RB[d.id]; if (!r) continue;
+    const base = r.porcoes || 4;
+    for (const ing of r.ingredientes || []) {
+      const name = String(ing.item || "").trim(); if (!name || SKIP_ING.test(norm(name))) continue;
+      const sec = sectionOf(name), k = norm(name);
+      groups[sec] ??= new Map(); const g = groups[sec].get(k) || { name, qty: [], from: new Set() };
+      if (ing.quantidade) g.qty.push(scaleQty(String(ing.quantidade), por / base).replace(/ · .*$/, ""));
+      g.from.add(d.name); groups[sec].set(k, g);
+    }
+  }
+  for (const x of st.shop.extra) { const k = norm(x); groups.merc ??= new Map(); if (!groups.merc.has(k) && !Object.values(groups).some(g => g.has(k))) groups.merc.set(k, { name: x, qty: [], from: new Set(["a mano"]), extra: true }); }
+  return groups;
+}
+const SHOP_ORDER = ["acougue", "horti", "lati", "temp", "merc"];
+function shopText(groups) {
+  return "🛒 Mi lista de compras · Chef Luna\n" + SHOP_ORDER.filter(s => groups[s]?.size).map(s => `\n${T5.sections[s]}\n` + [...groups[s].values()].map(it => `${st.shop.checked[norm(it.name)] ? "✓" : "•"} ${it.name}${it.qty.length ? ` (${sumQty(it.qty)})` : ""}`).join("\n")).join("\n");
+}
+let shopLoaded = false, shopBack = "inicio";
+let openShop = function () { go("compras"); };
+vShopping = function () {
+  if (!shopLoaded) { loadAll().then(() => { shopLoaded = true; if (view === "compras") render(); }); return h("div", { class: "stack" }, topbar(), h("div", { class: "card stack" }, h("div", { class: "stir" }, fridgeArt(56), loadingLine("Luna está armando tu lista…")))); }
+  const recs = shopRecipes(), groups = shopGroups(recs);
+  const order = SHOP_ORDER.filter(s => groups[s]?.size);
+  const all = order.flatMap(s => [...groups[s].values()]), got = all.filter(it => st.shop.checked[norm(it.name)]).length;
+  const addIn = h("input", { id: "shop-add", placeholder: "Agregar algo más (ej.: detergente, frutas)", maxlength: 60, style: "flex:1 1 180px", onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); addExtra(); } } });
+  const addExtra = () => { const v = addIn.value.trim(); if (!v) return; v.split(/[,;]/).map(s => s.trim()).filter(Boolean).forEach(s => { if (!st.shop.extra.includes(s)) st.shop.extra.push(s); }); persist(); render(); };
+  const clearBtn = h("button", { class: "plain", onclick: (e) => { const b = e.currentTarget; if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = T5.confirmClear; b.style.color = "var(--coral)"; return; } st.shop.checked = {}; st.shop.ids = []; st.shop.extra = []; st.shop.usePlan = false; SHOP_CLEAR.forEach(f => f()); persist(); toast(T5.cleared); render(); } }, T5.clearList);
+  const share = h("button", { class: "primary", onclick: async () => {
+    const text = shopText(groups);
+    try { if (navigator.share) { await navigator.share({ title: "Lista de compras", text }); return; } } catch (e) { if (e?.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(text); toast("Lista copiada: pégala en WhatsApp"); } catch { toast("No pude copiar. Mantén presionada la lista para copiarla."); }
+  } }, "📤 Enviar / copiar lista");
+  const recRows = recs.map(({ d, por, why }) => h("div", { class: "row", style: "flex-wrap:nowrap" },
+    h("button", { class: "sug", style: "flex:1;min-width:0", onclick: () => go("prato", d) }, dishArt(d, 36), h("span", { style: "overflow:hidden;text-overflow:ellipsis" }, `${d.name} · ${por} porc.`)),
+    h("span", { class: "muted small", style: "flex:none" }, [...why].join(", ")),
+    st.shop.ids.some(x => x.id === d.id) ? h("button", { class: "plain", "aria-label": `Quitar ${d.name}`, onclick: () => { st.shop.ids = st.shop.ids.filter(x => x.id !== d.id); persist(); render(); } }, "✕") : null));
+  return h("div", { class: "stack" }, topbar(),
+    h("div", { class: "row between" }, h("button", { class: "plain", onclick: () => go(shopBack === "compras" ? "inicio" : shopBack) }, T5.back), all.length ? clearBtn : null),
+    h("h1", {}, "🛒 Tu lista de compras"),
+    all.length ? h("section", { class: "card stack", style: "gap:8px" },
+      h("div", { class: "row between" }, h("b", {}, `${got} de ${all.length} en el carrito`), share),
+      h("div", { class: "prog", style: "height:8px" }, h("i", { style: `width:${all.length ? Math.round(got / all.length * 100) : 0}%` }))) : null,
+    recs.length ? h("section", { class: "card stack", style: "gap:6px" }, h("h2", {}, `🍽 Para ${recs.length} receta${recs.length > 1 ? "s" : ""}`), ...recRows,
+      (st.plan || []).length ? h("label", { class: "row small", style: "font-weight:600" }, h("input", { type: "checkbox", checked: st.shop.usePlan, onchange: (e) => { st.shop.usePlan = e.target.checked; persist(); render(); } }), "Incluir el menú de la semana de «Guardados»") : null) :
+      h("section", { class: "card stack" }, h("p", { style: "font-weight:600;margin:0" }, "Tu lista está vacía."), h("p", { class: "muted small", style: "margin:0" }, "Abre cualquier receta y toca «🛒 Agregar a la lista». Luna suma todo y lo separa por sección del súper."),
+        h("button", { onclick: () => { filter = "todos"; go("explorar"); } }, "Ver las 300 recetas")),
+    ...order.map(sec => {
+      const items = [...groups[sec].values()].sort((a, b) => (!!st.shop.checked[norm(a.name)] - !!st.shop.checked[norm(b.name)]) || a.name.localeCompare(b.name));
+      return h("section", { class: "card stack", style: "gap:4px" }, h("h2", {}, T5.sections[sec]),
+        h("ul", { class: "ing" }, items.map((it, i) => { const id = `shop-${sec}-${i}`, k = norm(it.name), on = !!st.shop.checked[k];
+          return h("li", { class: on ? "got" : "" }, h("input", { type: "checkbox", id, checked: on, onchange: () => { on ? delete st.shop.checked[k] : (st.shop.checked[k] = true); persist(); render(); } }), h("label", { for: id }, it.name),
+            it.qty.length ? h("span", { class: "q" }, sumQty(it.qty)) : it.extra ? h("button", { class: "plain", "aria-label": `Quitar ${it.name}`, onclick: () => { st.shop.extra = st.shop.extra.filter(x => norm(x) !== k); persist(); render(); } }, "✕") : null); })));
+    }),
+    h("section", { class: "card stack" }, h("h2", {}, "➕ Algo más"), h("div", { class: "row" }, addIn, h("button", { onclick: addExtra }, T5.add))));
+};
+const SHOP_CLEAR = [];
+// Botón en cada receta
+const _shareBtn5 = shareBtn;
+shareBtn = function (d, r) {
+  const orig = _shareBtn5(d, r);
+  if (!d?.id) return orig;
+  const add = h("button", { class: inShop(d.id) ? "" : "yolk", onclick: () => { const was = inShop(d.id); addToShop(d, portions); add.className = ""; add.textContent = "✓ En tu lista · Ver lista"; if (was) openShop("prato"); else toast(`Agregado: ${d.name} (${portions} porciones)`); } }, inShop(d.id) ? "✓ En tu lista · Ver lista" : "🛒 Agregar a la lista de compras");
+  return h("div", { class: "row", style: "gap:8px" }, add, orig);
+};
+// Acceso en el inicio
+function shopCta() {
+  const n = shopRecipes().length;
+  return h("button", { class: "card", onclick: () => openShop("inicio"), style: "display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;width:100%;color:var(--ink);background:var(--mint-soft)" },
+    h("span", { style: "font-size:40px" }, "🛒"), h("div", { class: "stack", style: "gap:4px" }, h("h2", {}, "Lista de compras"), h("span", { class: "muted small", style: "font-weight:600" }, n ? `${n} receta${n > 1 ? "s" : ""} en la lista · lista por sección del súper` : "Arma tu lista en 1 toque desde cualquier receta")), h("span", { style: "font-size:24px;color:var(--mint)" }, "→"));
+}
+const _vHome5 = vHome;
+vHome = function () { const el = _vHome5(); try { const anchor = [...el.children].find(c => c.textContent.includes("Receta nueva para ti")) || el.querySelector(".stats"); const c = shopCta(); anchor ? anchor.after(c) : el.append(c); } catch {} return el; };
+const _go5 = go;
+go = function (v, d) { if (v === "compras" && view !== "compras") shopBack = view; return _go5(v, d); };
+openShop = function () { go("compras"); };
+// El menú de la semana de «Guardados» ya no depende de abrir cada receta antes
+const _weekShopping5 = weekShopping;
+weekShopping = function () {
+  if (!st.plan?.length || st.plan.some(id => !RB[id])) return _weekShopping5();
+  const groups = shopGroups((st.plan || []).map(id => ({ d: byId(id), por: 4 })).filter(x => x.d));
+  const items = SHOP_ORDER.flatMap(s => groups[s] ? [...groups[s].values()] : []).filter(it => !it.extra).map(it => ({ name: it.name, qty: it.qty.length ? [sumQty(it.qty)] : [] }));
+  return { items: items.sort((a, b) => a.name.localeCompare(b.name)), pending: 0 };
+};
+
+/* ===== F6 · Desayuno, almuerzo y cena para todos los días del año ===== */
+if (!st.prefs.menuSwap || typeof st.prefs.menuSwap !== "object") st.prefs.menuSwap = {};
+if (!Array.isArray(st.shop.menuDays)) st.shop.menuDays = [];
+const MEALS = [["d", "☕ Desayuno"], ["a", "🍽 Almuerzo"], ["c", "🌙 Cena"]];
+const BREAK_RE = /sandwich|wrap|bauru|beirute|pan pita|club|panini|bruschetta|croissant|x-pollo|tostada|tapioca|crepa|crepioca|muffin|quesadilla|panqueque|omelette|pan de ajo|bocadillo|arepa/;
+const LIGHT_CATS = new Set(["sa", "si", "fit", "ori", "mex", "med", "gr", "la"]);
+let menuPools = null;
+function pools() {
+  if (menuPools && menuPools.n === DISHES.length) return menuPools;
+  const isB = (d) => d.min <= 40 && (BREAK_RE.test(norm(d.name)) || d.cat === "la");
+  const B = DISHES.filter(isB), rest = DISHES.filter(d => !isB(d));
+  // Tres grupos sin platos en común: así el almuerzo y la cena nunca se cruzan
+  const C = rest.filter(d => d.min <= 45 && LIGHT_CATS.has(d.cat));            // cena más liviana y rápida
+  const inC = new Set(C.map(d => d.id)), noC = rest.filter(d => !inC.has(d.id));
+  const W = noC.filter(d => d.min >= 60 || (d.dif >= 2 && d.min >= 50));                       // almuerzo de fin de semana: con más tiempo, nivel chef
+  const inW = new Set(W.map(d => d.id));
+  const A = noC.filter(d => !inW.has(d.id));                                  // almuerzo de lunes a viernes
+  return (menuPools = { n: DISHES.length, B, W, A, C });
+}
+function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const permCache = new Map();
+function perm(list, key) {
+  const k = key + ":" + list.length; if (permCache.has(k)) return permCache.get(k);
+  const a = list.slice(), r = rng([...k].reduce((s, c) => (s * 31 + c.charCodeAt(0)) | 0, st.prefs.salt || 7));
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  permCache.set(k, a); return a;
+}
+const pad2 = (n) => String(n).padStart(2, "0");
+const dKey = (dt) => `${dt.getFullYear()}-${pad2(dt.getMonth() + 1)}-${pad2(dt.getDate())}`;
+const dayOfYear = (dt) => Math.round((new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()) - new Date(dt.getFullYear(), 0, 1)) / 864e5);
+const isWeekend = (dt) => dt.getDay() === 0 || dt.getDay() === 6;
+function weekendIndex(dt) { const n = dayOfYear(dt); return Math.floor((n + new Date(dt.getFullYear(), 0, 1).getDay()) / 7) * 2 + (dt.getDay() === 0 ? 1 : 0); }
+function menuFor(dt) {
+  const P = pools(), y = dt.getFullYear(), n = dayOfYear(dt), key = dKey(dt), sw = st.prefs.menuSwap;
+  const B = perm(P.B, "B" + y), A = perm(P.A, "A" + y), W = perm(P.W, "W" + y), C = perm(P.C, "C" + y);
+  const d = byId(sw[key + ":d"]) || B[n % B.length];
+  const a = byId(sw[key + ":a"]) || (isWeekend(dt) ? W[weekendIndex(dt) % W.length] : A[n % A.length]);
+  let c = byId(sw[key + ":c"]) || C[n % C.length];
+  if (c && a && c.id === a.id) c = C[(n + 1) % C.length];
+  return { d, a, c };
+}
+function swapMeal(dt, m) {
+  const P = pools(), cur = menuFor(dt), list = m === "d" ? P.B : m === "a" ? (isWeekend(dt) ? P.W : P.A) : P.C;
+  const taken = new Set([cur.d?.id, cur.a?.id, cur.c?.id]), seen = seenSet();
+  const opts = list.filter(x => !taken.has(x.id)), fresh = opts.filter(x => !seen.has(x.id));
+  const pool = fresh.length ? fresh : opts; const pick = pool[Math.floor(Math.random() * pool.length)];
+  if (pick) { st.prefs.menuSwap[dKey(dt) + ":" + m] = pick.id; persist(); }
+}
+const DOW = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+const MON = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const fmtDay = (dt) => `${DOW[dt.getDay()]} ${dt.getDate()} de ${MON[dt.getMonth()]}`;
+const todayDt = () => { const t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); };
+const addDays = (dt, k) => new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + k);
+let menuDay = null;
+// La lista de compras puede incluir días del menú
+SHOP_SOURCES.push(() => st.shop.menuDays.flatMap(k => { const [y, m, dd] = k.split("-").map(Number); const dt = new Date(y, m - 1, dd); if (dt < todayDt()) return []; const x = menuFor(dt); return [x.d, x.a, x.c].filter(Boolean).map(d => ({ id: d.id, por: 4, why: "menú " + dt.getDate() + "/" + (dt.getMonth() + 1) })); }));
+SHOP_CLEAR.push(() => { st.shop.menuDays = []; });
+function addDaysToShop(dts) { let n = 0; for (const dt of dts) { const k = dKey(dt); if (!st.shop.menuDays.includes(k)) { st.shop.menuDays.push(k); n++; } } st.shop.menuDays = st.shop.menuDays.filter(k => k >= dKey(todayDt())).slice(-31); persist(); return n; }
+function mealRow(dt, m, label, d, compact) {
+  if (!d) return null;
+  const k = KC(d);
+  return h("div", { class: "row", style: "flex-wrap:nowrap;gap:10px" },
+    h("button", { class: "sug", style: "flex:1;min-width:0;text-align:left", onclick: () => go("prato", d) }, dishArt(d, compact ? 40 : 56),
+      h("span", { class: "stack", style: "gap:2px;min-width:0" }, h("span", { class: "muted small", style: "font-weight:700" }, label), h("b", { style: "overflow:hidden;text-overflow:ellipsis" }, d.name),
+        compact ? null : h("span", { class: "small muted" }, `⏱ ${d.min} min${k ? ` · 🔥 ${k} kcal` : ""}${d.dif >= 2 ? " · 👨‍🍳 nivel chef" : ""}`))),
+    compact ? null : h("button", { class: "plain", "aria-label": `Cambiar ${label}`, onclick: () => { swapMeal(dt, m); render(); } }, "🔀"));
+}
+function vMenu() {
+  const dt = menuDay || todayDt(), today = todayDt(), x = menuFor(dt);
+  const total = [x.d, x.a, x.c].reduce((s, d) => s + (KC(d) || 0), 0);
+  const monday = addDays(dt, -((dt.getDay() + 6) % 7)), week = [...Array(7)].map((_, i) => addDays(monday, i));
+  const setDay = (d) => { menuDay = d; render(); };
+  const dateIn = h("input", { type: "date", id: "menu-date", value: dKey(dt), min: `${today.getFullYear()}-01-01`, max: `${today.getFullYear() + 1}-12-31`, style: "flex:1 1 160px", onchange: (e) => { const [y, m, d] = String(e.target.value).split("-").map(Number); if (y && m && d) setDay(new Date(y, m - 1, d)); } });
+  const inList = st.shop.menuDays.includes(dKey(dt));
+  return h("div", { class: "stack" }, topbar(),
+    h("button", { class: "plain", style: "align-self:flex-start", onclick: () => go("inicio") }, T5.back),
+    h("section", { class: "hero" }, lunaSVG(84, true), h("div", { class: "stack", style: "gap:6px" }, h("h1", {}, "Tu menú de todo el año"), h("p", { class: "muted small", style: "font-weight:600" }, "Desayuno, almuerzo y cena para cada día, fines de semana incluidos. Toca 🔀 para cambiar un plato."))),
+    h("div", { class: "row", style: "gap:8px" }, h("button", { class: "chip", "aria-label": "Día anterior", onclick: () => setDay(addDays(dt, -1)) }, "◀"), dateIn, h("button", { class: "chip", "aria-label": "Día siguiente", onclick: () => setDay(addDays(dt, 1)) }, "▶"),
+      dKey(dt) !== dKey(today) ? h("button", { class: "chip", onclick: () => setDay(today) }, "Hoy") : null),
+    h("div", { class: "chips", role: "group", "aria-label": "Semana" }, week.map(w => h("button", { class: "chip", "aria-pressed": String(dKey(w) === dKey(dt)), onclick: () => setDay(w) }, `${DOW[w.getDay()].slice(0, 3)} ${w.getDate()}`))),
+    h("section", { class: "card stack", style: "gap:12px" },
+      h("div", { class: "row between" }, h("h2", { style: "text-transform:capitalize" }, (dKey(dt) === dKey(today) ? "Hoy · " : "") + fmtDay(dt)), isWeekend(dt) ? h("span", { class: "mini y" }, "Fin de semana") : null),
+      ...MEALS.map(([m, l]) => mealRow(dt, m, l, x[m])),
+      total ? h("p", { class: "small", style: "font-weight:700;margin:0" }, `🔥 Total del día: ${total} kcal por persona`) : null),
+    h("section", { class: "card stack", style: "gap:8px" }, h("h2", {}, "🛒 Compras del menú"),
+      h("div", { class: "row", style: "gap:8px" },
+        h("button", { class: inList ? "" : "yolk", onclick: () => { if (inList) return go("compras"); addDaysToShop([dt]); toast("Día agregado a la lista de compras"); render(); } }, inList ? "✓ Día en la lista · Ver" : "Agregar este día"),
+        h("button", { onclick: () => { const n = addDaysToShop(week.filter(w => w >= today)); toast(n ? `${n} día${n > 1 ? "s" : ""} agregado${n > 1 ? "s" : ""} a la lista` : "La semana ya está en la lista"); go("compras"); } }, "Agregar la semana")),
+      h("p", { class: "muted small", style: "margin:0" }, "Luna suma los ingredientes y los separa por sección del súper.")));
+}
+function menuTodayCard() {
+  const dt = todayDt(), x = menuFor(dt);
+  return h("section", { class: "card stack", style: "gap:8px;background:var(--yolk-soft)" },
+    h("div", { class: "sechead" }, h("h2", {}, "📅 Tu menú de hoy"), h("button", { class: "plain", onclick: () => { menuDay = null; go("menu"); } }, "Ver el año →")),
+    ...MEALS.map(([m, l]) => mealRow(dt, m, l, x[m], true)));
+}
+const _vHome6 = vHome;
+vHome = function () { const el = _vHome6(); try { const anchor = [...el.children].find(c => c.textContent.includes("Receta nueva para ti")) || el.querySelector(".stats"); const c = menuTodayCard(); anchor ? anchor.before(c) : el.append(c); } catch {} return el; };
+const _render6 = render;
+render = function () {
+  if (view !== "menu") return _render6.apply(this, arguments);
+  document.querySelectorAll("#tabs button").forEach(b => b.dataset.v === "inicio" ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  const app = $("#app"); app.replaceChildren(); const v = vMenu(); v.classList.add("view"); app.append(v);
+  try { startKcal(); } catch {}
+};
+/* ===== F7: fuentes y seguridad (revisión 18/12) ===== */
+const SAFE7 = {
+  line: "🌡️ Punto seguro: el pollo está listo cuando llega a 74 °C en la parte más gruesa. Sin termómetro, corta: el jugo sale claro y no queda nada rosado.",
+  tips: [
+    "Marina siempre en la nevera, nunca a temperatura ambiente.",
+    "No laves el pollo crudo: el agua salpica bacterias y no las elimina; solo la cocción las elimina.",
+    "La marinada que tocó pollo crudo no se usa como salsa, salvo que hierva antes.",
+    "Guarda en la nevera antes de 2 horas (1 hora si hace más de 32 °C). Cocido, dura 3 a 4 días en la nevera y 2 a 6 meses congelado.",
+    "Alergias: los filtros revisan los ingredientes de la receta, no las marcas. Si tienes alergia o celiaquía, revisa la etiqueta de cada producto (salsas, caldos, embutidos).",
+  ],
+  src: [
+    "Calorías y nutrientes: calculados ingrediente por ingrediente con la Tabla Brasileña de Composición de Alimentos TACO (NEPA-Unicamp, 4.ª y 2.ª ed.) y la tabla Nutritive Value of Foods del USDA (HG-72). Condimentos y salsas industriales usan valores de referencia.",
+    "Seguridad alimentaria: guía del Servicio de Inocuidad de los Alimentos del USDA (FSIS), Kitchen Companion.",
+    "Son estimaciones por porción (receta para 4). Cambian según la marca, el corte y si el pollo lleva piel.",
+  ],
+};
+const _proBlocks7 = proBlocks;
+proBlocks = function (r) {
+  const out = _proBlocks7(r);
+  out.push(h("section", { class: "card stack", style: "gap:8px;background:var(--mint-soft, var(--lav-soft))" }, h("p", { class: "small", style: "margin:0;font-weight:700" }, SAFE7.line)));
+  const det = h("details", { class: "card", style: "padding:14px 16px" },
+    h("summary", { style: "font-weight:800;cursor:pointer" }, "📚 Fuentes y seguridad"),
+    h("ul", { class: "small", style: "margin:10px 0 6px;padding-left:18px;display:grid;gap:6px" }, SAFE7.tips.map(t => h("li", {}, t))),
+    h("p", { class: "small muted", style: "margin:8px 0 4px;font-weight:700" }, r && r.id ? "De dónde salen los números" : "Esta receta la creó Luna"),
+    r && r.id ? h("ul", { class: "small muted", style: "margin:0;padding-left:18px;display:grid;gap:6px" }, SAFE7.src.map(t => h("li", {}, t)))
+      : h("p", { class: "small muted", style: "margin:0" }, "Sus calorías son una estimación de la IA, no de las tablas oficiales. Sigue el punto seguro de 74 °C."));
+  out.push(det);
+  return out;
+};
 
 /* ===== boot ===== */
 (async () => {

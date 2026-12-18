@@ -1,4 +1,4 @@
-=116|sl,sg|520,34,60,14|Arroz con pollo brasileño, todo en una olla.
+=116|sl,sg|730,32,82,29|Arroz con pollo brasileño, todo en una olla.
 Muslos en presas=800 g; Arroz=2 tazas; Cebolla=1; Ajo=3 dientes; Tomate=2; Pimiento=1/2; Arvejas=1/2 taza; Agua caliente=4 tazas; Aceite=2 cdas; Sal y perejil=al gusto
 fritar|Dora|Dora el pollo sazonado.|10
 refogar|Sofríe|Agrega cebolla, ajo, tomate y pimiento.|4
@@ -8,7 +8,7 @@ servir|Reposa|Reposa 5 minutos y termina con perejil.|5
 *Agua caliente: el arroz cocina parejo.
 !Destapar seguido: el arroz no se cocina bien.
 >Ensalada verde
-=117|sg|560,34,60,18|Risotto de pollo con azafrán.
+=117|sg|520,33,58,14|Risotto de pollo con azafrán.
 Arroz arborio=1 1/2 tazas; Pechuga en cubos=400 g; Caldo caliente=5 tazas; Cebolla=1/2; Vino blanco=1/2 taza; Azafrán=1 pizca; Mantequilla=2 cdas; Parmesano=1/2 taza
 fritar|Pollo|Dora el pollo y reserva.|8
 refogar|Arroz|Sofríe cebolla en mantequilla y nacara el arroz 2 minutos.|4
@@ -18,7 +18,7 @@ misturar|Mantecado|Apaga y agrega pollo, mantequilla y parmesano; tapa 2 minutos
 *El risotto debe quedar "all'onda": fluido como una ola.
 !Lavar el arroz arborio: pierde el almidón que da cremosidad.
 >Ensalada de rúcula
-=118|sg|540,34,58,18|Risotto de pollo con limón.
+=118|sg|500,33,58,14|Risotto de pollo con limón.
 Arroz arborio=1 1/2 tazas; Pechuga en cubos=400 g; Caldo=5 tazas; Limón=1 (ralladura y jugo); Cebolla=1/2; Mantequilla=2 cdas; Parmesano=1/2 taza
 fritar|Pollo|Dora el pollo y reserva.|8
 refogar|Arroz|Sofríe cebolla y nacara el arroz.|4
@@ -27,7 +27,7 @@ misturar|Termina|Fuera del fuego: pollo, mantequilla, parmesano, ralladura y jug
 *Ralladura al final: aroma fresco.
 !Limón al principio: corta el almidón.
 >Ensalada
-=119|sg|580,36,56,22|Arroz al horno con pollo y queso.
+=119|sg|610,44,56,23|Arroz al horno con pollo y queso.
 Arroz cocido=4 tazas; Pollo desmenuzado=400 g; Arvejas y maíz=1 taza; Crema de leche=200 g; Mozzarella=150 g; Tomate=1; Sal=al gusto
 misturar|Mezcla|Mezcla arroz, pollo, verduras y crema.|4
 misturar|Fuente|Pasa a fuente y cubre con mozzarella y tomate.|3
@@ -35,7 +35,7 @@ assar|Hornea|Hornea a 200 °C 20 minutos.|20
 *Ideal para usar arroz del día anterior.
 !Arroz seco sin crema suficiente: queda duro.
 >Ensalada
-=120|sl,sg|560,36,62,16|Paella de pollo con pimiento y azafrán.
+=120|sl,sg|780,33,79,36|Paella de pollo con pimiento y azafrán.
 Muslos en trozos=800 g; Arroz de grano corto=2 tazas; Pimiento rojo=1; Judías verdes=1 taza; Tomate rallado=1; Ajo=3 dientes; Azafrán=1 pizca; Pimentón=1 cdta; Caldo caliente=5 tazas; Aceite de oliva=4 cdas
 fritar|Dora|Dora el pollo en la paellera con aceite.|12
 refogar|Sofrito|Agrega pimiento, judías, ajo, tomate y pimentón.|6
@@ -45,7 +45,7 @@ servir|Reposa|Tapa con un paño 5 minutos.|5
 *No revolver: el fondo tostado (socarrat) es lo mejor.
 !Revolver: queda risotto.
 >Limón y ensalada
-=121|sl,sg|540,36,58,16|Arroz carretero con pollo, al estilo gaúcho.
+=121|sl,sg|640,44,79,15|Arroz carretero con pollo, al estilo gaúcho.
 Pollo en cubos=600 g; Arroz=2 tazas; Tocino o linguiça=100 g; Cebolla=1; Ajo=3 dientes; Tomate=2; Agua caliente=4 tazas; Perejil=al gusto
 fritar|Dora|Dora el tocino y el pollo.|10
 refogar|Sofríe|Agrega cebolla, ajo y tomate.|4
@@ -54,14 +54,14 @@ servir|Termina|Perejil al final.|1
 *Plato de cocina de campo: rinde mucho.
 !Mucha sal: el tocino ya sala.
 >Ensalada de tomate
-=122|sl,sg|520,32,64,12|Arroz a la griega con pollo, pasas y verduras.
+=122|sl,sg|490,35,59,11|Arroz a la griega con pollo, pasas y verduras.
 Arroz cocido=4 tazas; Pollo cocido en cubos=400 g; Zanahoria en cubitos=1; Arvejas=1/2 taza; Pasas=1/3 taza; Pimiento=1/2; Aceite=2 cdas; Sal=al gusto
 refogar|Verduras|Saltea zanahoria, pimiento y arvejas.|5
 misturar|Une|Agrega pollo, pasas y arroz; saltea 3 minutos.|3
 *Típico de fiestas brasileñas.
 !Verduras crudas: tienen que quedar tiernas.
 >Pernil o ensalada
-=123|sl,sg,lig|420,36,40,12|Pollo con quinoa y verduras salteadas.
+=123|sl,sg,lig|390,34,34,13|Pollo con quinoa y verduras salteadas.
 Quinoa=1 taza; Pechuga en cubos=500 g; Calabacín=1; Pimiento=1; Cebolla=1/2; Ajo=2 dientes; Limón=1; Aceite=2 cdas; Sal=al gusto
 cozinhar|Quinoa|Lava la quinoa y cocina 15 minutos en el doble de agua.|15
 fritar|Pollo|Dora el pollo.|8
@@ -70,7 +70,7 @@ misturar|Une|Mezcla todo con limón.|2
 *Lavar la quinoa quita el amargor.
 !Quinoa sin lavar: amarga.
 >Ensalada
-=124|sl,sg,pic|560,36,56,20|Jambalaya de pollo con salchicha, estilo cajún.
+=124|sl,sg,pic|620,41,68,20|Jambalaya de pollo con salchicha, estilo cajún.
 Pollo en cubos=500 g; Salchicha ahumada=200 g; Arroz=1 1/2 tazas; Pimiento=1; Cebolla=1; Apio=1 rama; Tomate triturado=1 taza; Condimento cajún=1 cda; Caldo=3 tazas
 fritar|Dora|Dora pollo y salchicha.|10
 refogar|Sofríe|Agrega cebolla, pimiento y apio.|5
@@ -78,7 +78,7 @@ cozinhar|Arroz|Agrega arroz, tomate, cajún y caldo; tapa 20 minutos.|20
 *Pimiento, cebolla y apio son la "santísima trinidad" cajún.
 !Destapar: el arroz queda crudo.
 >Cebolleta
-=125|sg|540,34,56,20|Arroz cremoso con pollo y queso crema.
+=125|sg|570,42,42,25|Arroz cremoso con pollo y queso crema.
 Arroz cocido=3 tazas; Pollo desmenuzado=400 g; Queso crema=150 g; Leche=1/2 taza; Maíz=1/2 taza; Cebolla=1/2; Mozzarella=100 g
 refogar|Sofríe|Sofríe la cebolla y agrega el pollo.|5
 cozinhar|Cremoso|Agrega arroz, queso crema, leche y maíz; mezcla 4 minutos.|4
@@ -86,7 +86,7 @@ misturar|Queso|Termina con mozzarella hasta derretir.|2
 *Listo en 15 minutos con arroz sobrante.
 !Poca leche: queda seco.
 >Ensalada
-=126|sl,sg|580,38,50,24|Feijão tropeiro con pollo: frijoles, harina de yuca y huevo.
+=126|sl,sg|520,37,58,16|Feijão tropeiro con pollo: frijoles, harina de yuca y huevo.
 Frijoles cocidos=2 tazas; Pollo en cubos=400 g; Tocino=100 g; Harina de yuca=1 taza; Huevos=2; Cebolla=1; Ajo=2 dientes; Col rizada=1 taza; Sal=al gusto
 fritar|Tocino y pollo|Dora el tocino y el pollo.|10
 refogar|Sofríe|Agrega cebolla, ajo y los huevos revueltos.|4
@@ -95,7 +95,7 @@ refogar|Col|Termina con la col en tiras.|2
 *Frijoles bien escurridos: el tropeiro queda suelto.
 !Frijoles con caldo: se empasta.
 >Arroz y torresmo
-=127|sl,sg|500,30,52,18|Cuscús paulista de pollo, moldeado y decorado.
+=127|sl,sg|600,42,66,20|Cuscús paulista de pollo, moldeado y decorado.
 Harina de maíz=2 tazas; Pollo desmenuzado=400 g; Tomate=3; Arvejas=1/2 taza; Palmito=1/2 taza; Huevos duros=2; Aceitunas=10; Caldo=2 tazas; Cebolla=1; Aceite=3 cdas
 refogar|Base|Sofríe cebolla, tomate, pollo, arvejas y palmito; agrega caldo.|8
 misturar|Harina|Agrega la harina de maíz de a poco hasta formar una masa que se despega.|6
@@ -104,7 +104,7 @@ servir|Desmolda|Espera 10 minutos y desmolda.|10
 *Unta el molde con aceite: desmolda perfecto.
 !Masa muy seca: se agrieta.
 >Ensalada
-=128|sl,sg|460,30,56,12|Cuscús nordestino (copos de maíz al vapor) con pollo.
+=128|sl,sg|360,34,45,5|Cuscús nordestino (copos de maíz al vapor) con pollo.
 Copos de maíz (flocão)=2 tazas; Agua=1 taza; Sal=1 cdta; Pollo guisado desmenuzado=400 g; Cebolla=1; Tomate=2; Cilantro=al gusto
 misturar|Hidrata|Hidrata los copos con el agua y sal 10 minutos.|10
 cozinhar|Vapor|Cocina en cuscusera al vapor 10 minutos.|10
@@ -113,7 +113,7 @@ servir|Sirve|Sirve el cuscús con el pollo encima.|1
 *Sin cuscusera: un colador sobre una olla con agua, tapado.
 !Mucha agua al hidratar: queda pasta.
 >Mantequilla y queso coalho
-=129|sg|580,36,56,22|Baião de dois: arroz y frijol caupí con pollo y queso.
+=129|sg|570,40,56,19|Baião de dois: arroz y frijol caupí con pollo y queso.
 Arroz=1 taza; Frijol caupí cocido=1 1/2 tazas; Pollo en cubos=400 g; Queso coalho en cubos=150 g; Tocino=80 g; Cebolla=1; Ajo=2 dientes; Cilantro=al gusto; Agua=2 tazas
 fritar|Dora|Dora tocino y pollo.|10
 refogar|Sofríe|Agrega cebolla y ajo.|3
@@ -122,7 +122,7 @@ misturar|Queso|Agrega el queso dorado y cilantro.|3
 *Dora el queso coalho aparte: queda chicloso y dorado.
 !Queso sin dorar: se derrite y desaparece.
 >Ensalada
-=130|sl,sg|560,34,58,20|Arroz biro-biro con pollo, papas paja y huevo.
+=130|sl,sg|510,34,52,17|Arroz biro-biro con pollo, papas paja y huevo.
 Arroz cocido=4 tazas; Pollo en cubos=400 g; Huevos=3; Tocino=80 g; Cebolla=1; Papas paja=1 taza; Perejil=al gusto
 fritar|Tocino y pollo|Dora tocino y pollo.|10
 refogar|Cebolla|Agrega cebolla y los huevos revueltos.|4
@@ -131,7 +131,7 @@ servir|Termina|Al servir, papas paja y perejil.|1
 *Papas paja al final: siguen crujientes.
 !Revolver mucho: el arroz se rompe.
 >Ensalada
-=131|sl,sg,lig|440,38,40,12|Pollo guisado con lentejas.
+=131|sl,sg|380,30,20,20|Pollo guisado con lentejas.
 Lentejas=1 1/2 tazas; Muslos deshuesados en cubos=500 g; Zanahoria=1; Cebolla=1; Ajo=2 dientes; Tomate=2; Comino=1 cdta; Caldo=4 tazas; Aceite=2 cdas
 fritar|Dora|Dora el pollo.|8
 refogar|Sofríe|Agrega cebolla, ajo, zanahoria, tomate y comino.|5
@@ -139,7 +139,7 @@ cozinhar|Lentejas|Agrega lentejas y caldo; cocina 30 minutos.|30
 *Remoja las lentejas 1 hora: más digestivas.
 !Sal al inicio: endurece las lentejas.
 >Arroz blanco
-=132|sl,sg|560,38,56,18|Arroz de gallina a la portuguesa con chorizo.
+=132|sl,sg|940,41,79,47|Arroz de gallina a la portuguesa con chorizo.
 Pollo en presas=800 g; Arroz=2 tazas; Chorizo=150 g; Cebolla=1; Ajo=3 dientes; Vino blanco=1/2 taza; Caldo=4 tazas; Laurel=1 hoja; Aceite de oliva=3 cdas
 fritar|Dora|Dora el pollo y el chorizo en rodajas.|12
 refogar|Sofríe|Agrega cebolla, ajo y laurel; desglasa con vino.|4
@@ -147,7 +147,7 @@ cozinhar|Arroz|Agrega arroz y caldo caliente; cocina 18 minutos.|18
 *Debe quedar algo caldoso (malandrinho).
 !Arroz seco: no es el estilo portugués.
 >Ensalada
-=133|sg|540,34,58,18|Risotto de pollo con hongos.
+=133|sg|530,35,59,14|Risotto de pollo con hongos.
 Arroz arborio=1 1/2 tazas; Pechuga en cubos=400 g; Hongos (shiitake o champiñón)=200 g; Caldo=5 tazas; Cebolla=1/2; Vino blanco=1/2 taza; Mantequilla=2 cdas; Parmesano=1/2 taza
 fritar|Pollo y hongos|Dora el pollo y los hongos; reserva.|10
 refogar|Arroz|Sofríe cebolla y nacara el arroz; vino.|5

@@ -1,4 +1,4 @@
-=97||620,40,62,22|Pasta con pollo en salsa blanca.
+=97||720,46,88,19|Pasta con pollo en salsa blanca.
 Pasta corta=400 g; Pechuga en cubos=500 g; Leche=2 tazas; Harina=2 cdas; Mantequilla=2 cdas; Cebolla=1/2; Queso rallado=1/2 taza; Sal y nuez moscada=al gusto
 cozinhar|Pasta|Cocina la pasta al dente en agua con sal.|10
 fritar|Pollo|Dora el pollo sazonado.|8
@@ -7,7 +7,7 @@ misturar|Une|Mezcla pasta, pollo y salsa.|2
 *Guarda media taza del agua de la pasta para ajustar la salsa.
 !Pasta pasada: se rompe al mezclar.
 >Ensalada verde
-=98||640,44,52,28|Lasaña de pollo con salsa de tomate y bechamel.
+=98||920,75,69,38|Lasaña de pollo con salsa de tomate y bechamel.
 Láminas de lasaña=12; Pollo cocido desmenuzado=600 g; Salsa de tomate=2 tazas; Bechamel=2 tazas; Mozzarella=250 g; Parmesano=1/2 taza; Cebolla=1; Ajo=2 dientes; Aceite=1 cda
 refogar|Relleno|Sofríe cebolla y ajo, agrega pollo y salsa de tomate.|8
 misturar|Arma|Capas: salsa, láminas, pollo, bechamel, mozzarella. Repite y termina con bechamel y parmesano.|12
@@ -17,7 +17,7 @@ servir|Reposa|Reposa 15 minutos antes de cortar.|15
 *Reposar hace que las capas se asienten y se corte limpio.
 !Poca salsa: las láminas quedan duras.
 >Ensalada
-=99||680,44,62,28|Fettuccine Alfredo con pollo.
+=99||830,48,81,34|Fettuccine Alfredo con pollo.
 Fettuccine=400 g; Pechuga en tiras=500 g; Crema de leche=300 g; Parmesano=1 taza; Mantequilla=2 cdas; Ajo=1 diente; Pimienta=al gusto
 cozinhar|Pasta|Cocina la pasta al dente.|10
 fritar|Pollo|Dora el pollo en mantequilla con ajo.|8
@@ -26,7 +26,7 @@ misturar|Une|Mezcla con la pasta y un poco del agua de cocción.|2
 *Parmesano de verdad, rallado en el momento.
 !Fuego alto: el queso se apelmaza.
 >Pan de ajo
-=100|sl|560,40,64,14|Penne con pollo y brócoli.
+=100|sl,pic|630,40,82,15|Penne con pollo y brócoli.
 Penne=400 g; Pechuga en cubos=500 g; Brócoli=1 cabeza; Ajo=3 dientes; Aceite de oliva=3 cdas; Ají molido=1 pizca; Sal=al gusto
 cozinhar|Pasta y brócoli|Cocina la pasta; 3 minutos antes del final agrega el brócoli.|11
 fritar|Pollo|Dora el pollo con ajo y ají.|8
@@ -34,7 +34,7 @@ misturar|Une|Saltea todo junto con aceite y un poco de agua de cocción.|2
 *El brócoli en la misma olla ahorra tiempo.
 !Brócoli pasado: se deshace.
 >Parmesano rallado
-=101||540,32,60,18|Ñoquis de papa con salsa de pollo desmenuzado.
+=101||570,43,85,7|Ñoquis de papa con salsa de pollo desmenuzado.
 Papas harinosas=1 kg; Harina=1 1/2 tazas; Huevo=1; Pollo cocido desmenuzado=400 g; Salsa de tomate=2 tazas; Cebolla=1; Sal=al gusto
 cozinhar|Papas|Cocina las papas con piel; pela y haz puré caliente.|30
 misturar|Masa|Agrega huevo, sal y harina hasta una masa suave.|8
@@ -44,7 +44,7 @@ cozinhar|Cocina los ñoquis|Hierve en agua con sal; retira cuando floten.|4
 *Poca harina: ñoquis livianos.
 !Amasar mucho: quedan duros.
 >Parmesano
-=102||600,40,48,26|Canelones rellenos de pollo, gratinados.
+=102||790,60,81,25|Canelones rellenos de pollo, gratinados.
 Placas de canelón=16; Pollo desmenuzado=500 g; Ricota=200 g; Espinaca=1 taza; Salsa de tomate=2 tazas; Bechamel=1 1/2 tazas; Queso rallado=1/2 taza
 misturar|Relleno|Mezcla pollo, ricota y espinaca salteada.|5
 misturar|Rellena|Rellena los canelones y acomoda sobre salsa de tomate.|15
@@ -53,7 +53,7 @@ assar|Hornea|Hornea a 190 °C 30 minutos.|30
 *Placas precocidas evitan que se rompan.
 !Poca salsa: los bordes quedan duros.
 >Ensalada verde
-=103||560,42,58,18|Espaguetis con pollo al pesto.
+=103||720,41,81,25|Espaguetis con pollo al pesto.
 Espaguetis=400 g; Pechuga en tiras=500 g; Pesto=1/2 taza; Tomates cherry=1 taza; Parmesano=1/4 taza; Aceite=1 cda; Sal=al gusto
 cozinhar|Pasta|Cocina al dente.|10
 fritar|Pollo|Dora el pollo.|8
@@ -61,7 +61,7 @@ misturar|Une|Mezcla pasta, pollo, pesto, tomates y un poco de agua de cocción.|
 *El agua de la pasta hace que el pesto se adhiera.
 !Pesto sobre el fuego: se oscurece.
 >Parmesano
-=104||640,42,56,26|Pasta al horno con pollo y queso.
+=104||860,61,91,28|Pasta al horno con pollo y queso.
 Pasta corta=400 g; Pollo desmenuzado=500 g; Salsa de tomate=2 tazas; Crema de leche=200 g; Mozzarella=200 g; Orégano=1 cdta
 cozinhar|Pasta|Cocina la pasta 2 minutos menos que el paquete.|8
 misturar|Mezcla|Mezcla pasta, pollo, salsa y crema.|3
@@ -69,7 +69,7 @@ assar|Gratina|Pasa a fuente, cubre con mozzarella y hornea a 200 °C 20 minutos.
 *Pasta un poco cruda termina de cocinarse en el horno.
 !Pasta cocida de más: queda blanda.
 >Ensalada
-=105||580,40,46,24|Rondelli (rollitos de pasta) rellenos de pollo y queso.
+=105||630,53,46,25|Rondelli (rollitos de pasta) rellenos de pollo y queso.
 Láminas de lasaña=8; Pollo desmenuzado=400 g; Jamón=100 g; Queso=150 g; Salsa blanca=2 tazas; Salsa de tomate=1 taza; Parmesano=3 cdas
 misturar|Rellena|Extiende pollo, jamón y queso sobre cada lámina cocida; enrolla.|15
 cortar|Corta|Corta cada rollo en rodajas de 4 cm.|5
@@ -78,7 +78,7 @@ assar|Hornea|Hornea a 190 °C 25 minutos.|25
 *Enrolla apretado para que no se abran.
 !Láminas muy cocidas: se rompen.
 >Ensalada verde
-=106||560,32,58,20|Ravioles de masa fresca rellenos de pollo.
+=106||500,40,49,14|Ravioles de masa fresca rellenos de pollo.
 Harina=2 tazas; Huevos=3; Pollo desmenuzado=300 g; Ricota=150 g; Parmesano=1/4 taza; Nuez moscada=1 pizca; Mantequilla y salvia=para servir
 misturar|Masa|Amasa harina y huevos 10 minutos; reposa 30 minutos tapada.|40
 misturar|Relleno|Mezcla pollo, ricota, parmesano y nuez moscada.|5
@@ -87,7 +87,7 @@ cozinhar|Cocina|Hierve 3 minutos y saltea con mantequilla y salvia.|5
 *Saca el aire alrededor del relleno: no revientan.
 !Masa gruesa: quedan duros.
 >Parmesano
-=107||620,42,60,22|Pasta cremosa con pollo en una sola olla.
+=107||760,48,93,21|Pasta cremosa con pollo en una sola olla.
 Pasta corta=400 g; Pechuga en cubos=500 g; Caldo=4 tazas; Leche=1 taza; Queso crema=100 g; Ajo=3 dientes; Espinaca=2 tazas; Parmesano=1/2 taza
 fritar|Dora|Dora el pollo con ajo en la olla.|8
 cozinhar|Pasta|Agrega pasta, caldo y leche; cocina revolviendo hasta que la pasta esté lista.|12
@@ -95,7 +95,7 @@ misturar|Termina|Agrega queso crema, espinaca y parmesano.|2
 *La pasta suelta almidón y espesa sola la salsa.
 !No revolver: se pega al fondo.
 >Ensalada
-=108||600,42,58,22|Tallarines con pollo y tomate seco.
+=108||670,39,84,19|Tallarines con pollo y tomate seco.
 Tallarines=400 g; Pechuga en tiras=500 g; Tomate seco=1/2 taza; Ajo=3 dientes; Albahaca=unas hojas; Crema de leche=150 g; Aceite=2 cdas
 cozinhar|Pasta|Cocina al dente.|10
 fritar|Pollo|Dora el pollo con ajo y tomate seco.|8
@@ -103,7 +103,7 @@ misturar|Une|Agrega crema y pasta; termina con albahaca.|3
 *Usa el aceite del tomate seco para dorar.
 !Mucha crema: tapa el sabor del tomate.
 >Parmesano
-=109||580,36,40,28|Crepas rellenas de pollo, gratinadas con salsa.
+=109||550,56,36,20|Crepas rellenas de pollo, gratinadas con salsa.
 Harina=1 taza; Leche=1 1/2 tazas; Huevos=2; Pollo desmenuzado=500 g; Salsa de tomate=1 1/2 tazas; Mozzarella=150 g; Sal=al gusto
 misturar|Masa|Licúa harina, leche, huevos y sal; reposa 15 minutos.|17
 fritar|Crepas|Cocina crepas finas en sartén untada.|15
@@ -112,7 +112,7 @@ assar|Gratina|Cubre con salsa y mozzarella; hornea a 200 °C 15 minutos.|15
 *La primera crepa casi siempre sale mal: es normal.
 !Masa con grumos: cuela.
 >Ensalada
-=110|sl,pic|540,40,62,14|Penne arrabbiata con pollo, picante.
+=110|sl,pic|660,39,88,16|Penne arrabbiata con pollo, picante.
 Penne=400 g; Pechuga en cubos=500 g; Tomate triturado=2 tazas; Ajo=4 dientes; Ají molido=1 cdta; Perejil=al gusto; Aceite de oliva=3 cdas
 fritar|Pollo|Dora el pollo y reserva.|8
 refogar|Ajo picante|Sofríe ajo y ají en aceite 1 minuto.|1
@@ -121,7 +121,7 @@ misturar|Une|Mezcla con la pasta y perejil.|2
 *Ajusta el ají a tu gusto.
 !Ajo quemado: amarga toda la salsa.
 >Pan
-=111||600,40,58,22|Pasta con pollo y queso crema, rápida y cremosa.
+=111||750,42,82,27|Pasta con pollo y queso crema, rápida y cremosa.
 Pasta=400 g; Pechuga en cubos=500 g; Queso crema=200 g; Leche=1/2 taza; Ajo=2 dientes; Cebolleta=al gusto; Aceite=1 cda
 cozinhar|Pasta|Cocina al dente.|10
 fritar|Pollo|Dora el pollo con ajo.|8
@@ -130,7 +130,7 @@ misturar|Une|Mezcla con la pasta y cebolleta.|2
 *Lista en 20 minutos.
 !Queso crema frío directo: forma grumos; agrega leche.
 >Ensalada
-=112|sl|520,40,60,12|Fusilli con pollo y calabacín.
+=112|sl|630,38,83,15|Fusilli con pollo y calabacín.
 Fusilli=400 g; Pechuga en cubos=500 g; Calabacines=2; Ajo=2 dientes; Limón=1; Aceite de oliva=3 cdas; Sal y pimienta=al gusto
 cozinhar|Pasta|Cocina al dente.|10
 fritar|Pollo|Dora el pollo.|8
@@ -139,7 +139,7 @@ misturar|Une|Mezcla todo con limón y aceite.|2
 *Calabacín a fuego alto: dora sin aguarse.
 !Tapar el calabacín: suelta agua.
 >Parmesano
-=113||600,42,52,24|Conchiglioni rellenos de pollo, al horno.
+=113||870,63,101,22|Conchiglioni rellenos de pollo, al horno.
 Conchiglioni=24; Pollo desmenuzado=500 g; Ricota=200 g; Espinaca=1 taza; Salsa de tomate=2 tazas; Mozzarella=150 g
 cozinhar|Pasta|Cocina las conchas 2 minutos menos.|10
 misturar|Relleno|Mezcla pollo, ricota y espinaca.|5
@@ -148,7 +148,7 @@ assar|Hornea|Cubre con mozzarella y hornea a 190 °C 20 minutos.|20
 *Una manga o bolsa con punta cortada ayuda a rellenar.
 !Conchas pasadas: se rompen.
 >Ensalada
-=114||660,44,58,26|Espaguetis carbonara con pollo.
+=114||740,44,79,26|Espaguetis carbonara con pollo.
 Espaguetis=400 g; Pechuga en cubos=400 g; Tocino=100 g; Yemas=4; Parmesano=3/4 taza; Pimienta negra=1 cdta
 cozinhar|Pasta|Cocina al dente; guarda 1 taza del agua.|10
 fritar|Pollo y tocino|Dora el tocino y luego el pollo en su grasa.|10
@@ -157,7 +157,7 @@ misturar|Une fuera del fuego|Mezcla pasta caliente con pollo, apaga y agrega la 
 *Fuera del fuego: el huevo queda cremoso, no revuelto.
 !Mezclar sobre el fuego: se hace huevo revuelto.
 >Ensalada
-=115|pic|640,42,58,26|Pasta con pollo cajún cremoso.
+=115|pic|660,41,84,17|Pasta con pollo cajún cremoso.
 Pasta=400 g; Pechuga en tiras=500 g; Condimento cajún (pimentón, ajo, cebolla, cayena, orégano)=1 1/2 cdas; Crema de leche=200 g; Pimiento=1; Cebolla=1/2; Parmesano=1/4 taza
 temperar|Sazona|Cubre el pollo con el condimento cajún.|3
 fritar|Dora|Dora el pollo y reserva.|8

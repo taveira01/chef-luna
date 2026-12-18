@@ -1,30 +1,30 @@
-=263|sg|480,38,14,30|Pollo tikka masala: pollo marinado en yogur en salsa de tomate y crema.
+=263|sg|390,42,13,19|Pollo tikka masala: pollo marinado en yogur en salsa de tomate y crema.
 Pechuga en cubos=700 g; Yogur=1/2 taza; Garam masala=2 cdtas; Cúrcuma=1 cdta; Comino=1 cdta; Ajo=4 dientes; Jengibre=1 cda; Tomate triturado=1 1/2 tazas; Crema de leche=1/2 taza; Cebolla=1; Mantequilla=2 cdas
-temperar|Marina|Marina el pollo con yogur, la mitad de las especias, ajo y jengibre 1 hora.|60
+temperar|Marina|Marina el pollo con yogur, la mitad de las especias, ajo y jengibre 1 hora, en la nevera.|60
 grelhar|Dora|Dora el pollo en sartén muy caliente o grill.|8
 refogar|Salsa|Sofríe cebolla en mantequilla, resto de especias, tomate; 10 minutos.|12
 misturar|Une|Agrega crema y pollo; 5 minutos.|5
 *Dorar el pollo marinado da el sabor del horno tandoor.
 !Especias crudas: tuéstalas en la grasa.
 >Arroz basmati y pan naan
-=264|sg|380,40,6,20|Pollo tandoori rojo, marinado en yogur y especias.
+=264|sg|480,37,3,34|Pollo tandoori rojo, marinado en yogur y especias.
 Muslos=8; Yogur=1 taza; Pimentón=2 cdtas; Garam masala=2 cdtas; Comino=1 cdta; Ajo=4 dientes; Jengibre=1 cda; Limón=1; Sal=al gusto
 cortar|Cortes|Haz cortes profundos en el pollo.|3
-temperar|Marina|Marina con todo toda la noche.|720
+temperar|Marina|Marina con todo toda la noche, en la nevera.|720
 assar|Hornea|Hornea a 230 °C en rejilla 30 minutos.|30
 *Cortes = la marinada llega adentro.
 !Horno tibio: no se tuesta.
 >Arroz y cebolla con limón
-=265|sg|520,38,14,36|Butter chicken (murgh makhani) cremoso.
+=265|sg|500,34,11,36|Butter chicken (murgh makhani) cremoso.
 Muslos en cubos=700 g; Yogur=1/2 taza; Garam masala=2 cdtas; Tomate triturado=1 1/2 tazas; Mantequilla=4 cdas; Crema=1/2 taza; Ajo=4 dientes; Jengibre=1 cda; Azúcar=1 cdta; Fenogreco seco=1 cdta (opcional)
-temperar|Marina|Marina con yogur y la mitad del garam masala 1 hora.|60
+temperar|Marina|Marina con yogur y la mitad del garam masala 1 hora, en la nevera.|60
 grelhar|Dora|Dora el pollo.|8
 cozinhar|Salsa|Mantequilla, ajo, jengibre, tomate y especias; 15 minutos y licúa.|17
 misturar|Une|Agrega crema, azúcar, fenogreco y pollo.|5
 *Más suave que el tikka masala.
 !Salsa sin licuar: no queda sedosa.
 >Naan
-=266|sl,sg|440,34,10,30|Pollo al curry con leche de coco.
+=266|sl,sg|460,40,7,31|Pollo al curry con leche de coco.
 Pechuga en cubos=700 g; Leche de coco=400 ml; Curry en polvo=2 cdas; Cebolla=1; Ajo=3 dientes; Jengibre=1 cdta; Tomate=1; Cilantro=al gusto; Aceite=2 cdas
 refogar|Base|Sofríe cebolla, ajo, jengibre y curry.|5
 fritar|Pollo|Agrega pollo y dora.|6
@@ -33,17 +33,17 @@ servir|Termina|Cilantro.|1
 *El curry tostado en aceite libera aroma.
 !Hervir fuerte la leche de coco: se separa.
 >Arroz
-=267|sl,sg|580,38,62,18|Biryani de pollo con arroz basmati y especias.
+=267|sg|790,32,81,36|Biryani de pollo con arroz basmati y especias.
 Muslos en presas=800 g; Arroz basmati=2 tazas; Yogur=1/2 taza; Cebollas=2; Garam masala=2 cdtas; Cúrcuma=1 cdta; Azafrán=1 pizca en 2 cdas de leche; Hierbabuena=1 puñado; Ajo y jengibre=1 cda; Aceite=4 cdas
 fritar|Cebolla crujiente|Fríe las cebollas en tiras hasta dorar oscuro.|12
-temperar|Pollo|Marina el pollo con yogur, especias, ajo-jengibre y la mitad de la cebolla.|30
+temperar|Pollo|Marina el pollo con yogur, especias, ajo-jengibre y la mitad de la cebolla, en la nevera.|30
 cozinhar|Arroz|Hierve el arroz 6 minutos (a medio cocer).|6
 misturar|Capas|Capa de pollo, arroz, hierbabuena, cebolla y azafrán.|5
 cozinhar|Dum|Tapa hermético, fuego mínimo 35 minutos.|35
 *Cocción "dum": al vapor sellado.
 !Arroz cocido completo: se pasa.
 >Raita (yogur con pepino)
-=268|sg|500,36,14,34|Pollo korma suave con castañas y crema.
+=268|sg|440,43,10,25|Pollo korma suave con castañas y crema.
 Pechuga en cubos=700 g; Castañas de cajú=1/2 taza; Yogur=1/2 taza; Crema=1/2 taza; Cebolla=1; Ajo y jengibre=1 cda; Garam masala=1 cdta; Cardamomo=3 vainas; Mantequilla=2 cdas
 misturar|Pasta|Licúa castañas remojadas con un poco de agua.|5
 refogar|Base|Cebolla, ajo-jengibre y especias en mantequilla.|6
@@ -52,31 +52,31 @@ misturar|Crema|Termina con crema.|2
 *Plato ideal para quien no come picante.
 !Yogur hervido fuerte: se corta.
 >Arroz basmati
-=269|sl,sg,pic|440,36,10,28|Pollo vindaloo, picante y ácido.
+=269|sl,sg,pic|420,33,9,27|Pollo vindaloo, picante y ácido.
 Muslos en cubos=700 g; Vinagre=1/4 taza; Chiles secos=6; Ajo=6 dientes; Jengibre=1 cda; Comino=1 cdta; Canela=1/2 cdta; Cebolla=2; Tomate=1; Aceite=3 cdas
 misturar|Pasta|Licúa chiles remojados, ajo, jengibre, especias y vinagre.|5
-temperar|Marina|Marina el pollo 2 horas.|120
+temperar|Marina|Marina el pollo 2 horas, en la nevera.|120
 refogar|Cebolla|Dora la cebolla.|8
 cozinhar|Guisa|Agrega pollo y tomate; 30 minutos.|30
 *De origen goano (influencia portuguesa).
 !Muy picante para principiantes: reduce chiles.
 >Arroz
-=270||520,34,46,22|Shawarma de pollo en pan árabe.
+=270||470,38,36,18|Shawarma de pollo en pan árabe.
 Muslos deshuesados=700 g; Yogur=1/2 taza; Comino=1 cdta; Pimentón=1 cdta; Cúrcuma=1/2 cdta; Canela=1 pizca; Ajo=4 dientes; Limón=1; Pan árabe=4; Salsa de ajo (toum) o yogur=al gusto
-temperar|Marina|Marina con yogur, especias, ajo y limón 2 horas.|120
+temperar|Marina|Marina con yogur, especias, ajo y limón 2 horas, en la nevera.|120
 assar|Cocina|Hornea a 220 °C 25 minutos y corta en tiras.|25
 servir|Arma|Pan, pollo, salsa, tomate, pepinillo y cebolla.|4
 *Dorar las tiras en sartén al final: bordes tostados.
 !Pan frío: se rompe.
 >Papas fritas
-=271|sl,sg|400,38,4,26|Pollo al horno con zaatar.
+=271|sl,sg|540,35,2,43|Pollo al horno con zaatar.
 Muslos=8; Zaatar=2 cdas; Limón=1; Ajo=3 dientes; Aceite de oliva=3 cdas; Sumaq=1 cdta (opcional)
 temperar|Unta|Mezcla zaatar, limón, ajo y aceite; unta el pollo.|10
 assar|Hornea|Hornea a 210 °C 40 minutos.|40
 *Zaatar: tomillo, ajonjolí y zumaque.
 !Zaatar quemado: cubre con aluminio al final.
 >Pan pita y hummus
-=272|sl,sg,lc|320,32,6,18|Kafta de pollo en brocheta.
+=272|sl,sg,lc|220,30,3,9|Kafta de pollo en brocheta.
 Pollo picado=600 g; Cebolla rallada=1; Perejil=1 puñado; Hierbabuena=1 cda; Comino=1 cdta; Pimienta de Jamaica=1/2 cdta; Sal=al gusto; Palitos=8
 misturar|Masa|Mezcla todo y amasa 3 minutos.|5
 misturar|Forma|Moldea alrededor de los palitos.|8
@@ -84,7 +84,7 @@ grelhar|Asa|Asa 10 minutos girando.|10
 *Escurre la cebolla rallada: la masa se sostiene.
 !Masa floja: se cae del palito.
 >Tabule y yogur
-=273|sl,sg|460,36,34,18|Tajín marroquí de pollo con albaricoques.
+=273|sl,sg|560,39,20,37|Tajín marroquí de pollo con albaricoques.
 Muslos=8; Albaricoques secos=1/2 taza; Cebolla=2; Ajo=3 dientes; Jengibre=1 cdta; Canela=1 rama; Comino=1 cdta; Cúrcuma=1 cdta; Caldo=1 taza; Almendras=1/4 taza; Cilantro=al gusto
 fritar|Dora|Dora el pollo.|10
 refogar|Especias|Cebolla, ajo y especias.|6
@@ -93,7 +93,7 @@ servir|Termina|Almendras tostadas y cilantro.|1
 *Dulce y especiado: muy marroquí.
 !Fuego alto: se pega.
 >Cuscús
-=274|sl,sg|580,38,62,18|Kabsa árabe: arroz especiado con pollo.
+=274|sl,sg|820,40,89,32|Kabsa árabe: arroz especiado con pollo.
 Pollo en presas=1 kg; Arroz basmati=2 tazas; Cebolla=1; Tomate=2; Ajo=3 dientes; Especias kabsa (cardamomo, canela, clavo, pimienta negra, cúrcuma)=1 cda; Pasas=1/4 taza; Almendras=1/4 taza; Caldo=4 tazas
 fritar|Dora|Dora el pollo.|10
 refogar|Base|Cebolla, ajo, tomate y especias.|6
@@ -103,7 +103,7 @@ servir|Sirve|Arroz, pollo dorado al horno, pasas y almendras.|5
 *Dorar el pollo cocido en el horno al final: piel crocante.
 !Arroz sin lavar: pegajoso.
 >Salsa de tomate picante
-=275||560,34,40,30|Musakhan palestino: pollo con zumaque y cebolla sobre pan.
+=275||960,43,48,66|Musakhan palestino: pollo con zumaque y cebolla sobre pan.
 Muslos=8; Cebollas=4; Zumaque=3 cdas; Aceite de oliva=1/2 taza; Piñones=1/4 taza; Pan árabe=4
 cozinhar|Cebollas|Cocina las cebollas en aceite con zumaque 20 minutos.|20
 assar|Pollo|Hornea el pollo con zumaque a 200 °C 40 minutos.|40
@@ -111,14 +111,14 @@ assar|Arma|Pan, cebolla, pollo y piñones; hornea 5 minutos.|5
 *El zumaque da acidez a limón.
 !Poco aceite: el pan se seca.
 >Yogur
-=276|sg|380,40,6,20|Pollo tikka en brochetas.
+=276|sg|230,39,2,6|Pollo tikka en brochetas.
 Pechuga en cubos=700 g; Yogur=1/2 taza; Garam masala=1 cdta; Pimentón=1 cdta; Ajo y jengibre=1 cda; Limón=1; Palitos=8
-temperar|Marina|Marina 2 horas.|120
+temperar|Marina|Marina 2 horas, en la nevera.|120
 grelhar|Asa|Ensarta y asa 12 minutos.|12
 *Con cebolla y pimiento entre los cubos.
 !Marinada con mucho yogur goteando: humea.
 >Chutney de hierbabuena
-=277|sl,sg|480,36,18,30|Maafe: guiso africano de pollo con salsa de maní.
+=277|sl,sg,pic|670,43,28,44|Maafe: guiso africano de pollo con salsa de maní.
 Muslos=8; Mantequilla de maní=1/3 taza; Tomate triturado=1 taza; Cebolla=1; Ajo=3 dientes; Jengibre=1 cdta; Camote=1; Caldo=2 tazas; Chile=1
 fritar|Dora|Dora el pollo.|10
 refogar|Base|Cebolla, ajo, jengibre y chile.|5
@@ -126,21 +126,21 @@ cozinhar|Guisa|Tomate, caldo, maní y camote; 35 minutos.|35
 *Revuelve el fondo: el maní se pega.
 !Mantequilla de maní con azúcar: dulce de más.
 >Arroz blanco
-=278|sl,sg,lig|340,38,6,16|Shish tawook libanés: brochetas con ajo y yogur.
+=278|sg,lig|310,40,5,13|Shish tawook libanés: brochetas con ajo y yogur.
 Pechuga en cubos=700 g; Yogur=1/2 taza; Ajo=5 dientes; Limón=1; Pasta de tomate=1 cda; Pimentón=1 cdta; Aceite=2 cdas; Palitos=8
-temperar|Marina|Marina 3 horas.|180
+temperar|Marina|Marina 3 horas, en la nevera.|180
 grelhar|Asa|Asa 12 minutos.|12
 *Servir con toum (salsa de ajo libanesa).
 !Pechuga mucho tiempo: seca.
 >Pan, toum y pepinillos
-=279|sl,sg,lig|340,38,6,16|Joojeh kabab persa con azafrán y limón.
+=279|sg,lig|290,39,5,13|Joojeh kabab persa con azafrán y limón.
 Pechuga en cubos=700 g; Azafrán=1 pizca en 2 cdas de agua caliente; Cebolla rallada=1; Limón=2; Yogur=1/4 taza; Aceite=2 cdas
-temperar|Marina|Marina con azafrán, cebolla, limón y yogur toda la noche.|720
+temperar|Marina|Marina con azafrán, cebolla, limón y yogur toda la noche, en la nevera.|720
 grelhar|Asa|Asa 12 minutos.|12
 *El azafrán tiñe de dorado.
 !Azafrán sin hidratar: no suelta color.
 >Arroz con mantequilla
-=280|sl,sg,pic|440,36,12,28|Pollo madrás: curry picante del sur de India.
+=280|sl,sg,pic|450,32,6,33|Pollo madrás: curry picante del sur de India.
 Muslos en cubos=700 g; Curry madrás=2 cdas; Chile=1; Cebolla=1; Ajo y jengibre=1 cda; Tomate=1 taza; Leche de coco=1/2 taza; Aceite=3 cdas
 refogar|Base|Cebolla, ajo-jengibre, curry y chile.|7
 cozinhar|Pollo|Pollo y tomate; 20 minutos.|20

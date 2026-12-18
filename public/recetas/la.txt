@@ -1,11 +1,11 @@
-=152||380,28,36,14|Sándwich natural de pollo, zanahoria y mayonesa.
+=152||310,27,28,9|Sándwich natural de pollo, zanahoria y mayonesa.
 Pan de molde=8 rebanadas; Pollo cocido desmenuzado=300 g; Zanahoria rallada=1; Mayonesa=4 cdas; Lechuga=4 hojas; Tomate=1; Sal=al gusto
 misturar|Relleno|Mezcla pollo, zanahoria, mayonesa y sal.|4
 misturar|Arma|Rellena el pan con el pollo, lechuga y tomate.|5
 *Envuelto en film dura 1 día en la nevera.
 !Tomate mojado: humedece el pan.
 >Jugo natural
-=153||520,36,40,22|Hamburguesa de pollo casera.
+=153||400,36,39,10|Hamburguesa de pollo casera.
 Pollo picado=600 g; Cebolla rallada=1/2; Ajo=1 diente; Pan rallado=3 cdas; Pan de hamburguesa=4; Lechuga, tomate, queso=al gusto; Sal y pimienta=al gusto
 misturar|Masa|Mezcla pollo, cebolla, ajo, pan rallado, sal y pimienta.|4
 misturar|Forma|Forma 4 hamburguesas.|4
@@ -14,7 +14,7 @@ misturar|Arma|Arma con pan tostado y toppings.|3
 *Manos mojadas para formar: no se pega.
 !Aplastar en la plancha: se seca.
 >Papas fritas
-=154||440,30,40,16|Wrap de pollo con verduras.
+=154||370,39,25,12|Wrap de pollo con verduras.
 Tortillas de trigo=4; Pollo a la plancha en tiras=400 g; Lechuga=2 tazas; Tomate=1; Queso rallado=1/2 taza; Yogur o salsa=4 cdas
 misturar|Relleno|Calienta las tortillas.|2
 misturar|Arma|Rellena con pollo, verduras, queso y salsa.|5
@@ -22,14 +22,14 @@ misturar|Enrolla|Dobla los lados y enrolla apretado.|3
 *Dóralo en sartén cerrado hacia abajo: no se abre.
 !Mucho relleno: se rompe.
 >—
-=155||480,32,42,18|Bauru de pollo: pan francés con queso fundido y tomate.
+=155||400,36,37,12|Bauru de pollo: pan francés con queso fundido y tomate.
 Pan francés=4; Pollo desmenuzado=300 g; Queso=150 g; Tomate=2; Pepinillo=opcional; Orégano=al gusto
 misturar|Relleno|Abre el pan y pon pollo, queso, tomate y orégano.|5
 grelhar|Funde|Tapa y calienta en sartén hasta fundir el queso.|5
 *Típico de São Paulo.
 !Fuego alto: pan quemado y queso frío.
 >—
-=156||620,38,48,28|Sándwich de pollo crujiente en pan brioche.
+=156|pic|400,38,39,10|Sándwich de pollo crujiente en pan brioche.
 Filetes de pollo empanizados=4; Pan brioche=4; Lechuga=4 hojas; Pepinillos=8 rodajas; Mayonesa=4 cdas; Miel=1 cda; Salsa picante=1 cdta
 misturar|Salsa|Mezcla mayonesa, miel y picante.|2
 fritar|Pollo|Fríe el pollo empanizado (ver receta de pollo frito).|10
@@ -37,21 +37,21 @@ misturar|Arma|Pan tostado, salsa, lechuga, pollo y pepinillos.|3
 *Pepinillos: el contraste ácido es clave.
 !Pan sin tostar: se humedece.
 >Papas
-=157||460,26,44,20|Perro caliente de pollo desmenuzado, al estilo brasileño.
+=157||540,44,62,13|Perro caliente de pollo desmenuzado, al estilo brasileño.
 Panes de perro=6; Pollo desmenuzado=400 g; Salsa de tomate=1 taza; Maíz=1/2 taza; Papas paja=1 taza; Queso rallado=1/2 taza; Mayonesa y kétchup=al gusto
 cozinhar|Relleno|Calienta el pollo con salsa y maíz.|6
 misturar|Arma|Rellena los panes y cubre con queso, papas paja y salsas.|5
 *Pan calentado al vapor: más suave.
 !Papas paja antes de tiempo: se ablandan.
 >—
-=158||500,32,38,24|Sándwich de pollo al horno, en pan de molde.
+=158||390,33,26,16|Sándwich de pollo al horno, en pan de molde.
 Pan de molde=8 rebanadas; Pollo desmenuzado=300 g; Queso crema=4 cdas; Mozzarella=100 g; Tomate=1; Orégano=al gusto
 misturar|Arma|Unta pan con queso crema, agrega pollo, tomate y mozzarella.|5
 assar|Hornea|Hornea a 200 °C hasta gratinar.|10
 *Ideal para merienda.
 !Horno frío: el pan se seca antes de gratinar.
 >—
-=159||540,38,40,24|Beirute de pollo: pan árabe prensado con queso y verduras.
+=159||400,38,29,14|Beirute de pollo: pan árabe prensado con queso y verduras.
 Pan árabe grande=2; Pollo en tiras=400 g; Queso=150 g; Lechuga=4 hojas; Tomate=2; Huevo frito=2; Orégano=al gusto
 grelhar|Pollo|Plancha el pollo.|8
 misturar|Arma|Abre el pan, rellena con pollo, queso, huevo, tomate y lechuga.|5
@@ -60,14 +60,14 @@ servir|Corta|Corta en triángulos.|1
 *Un plato pesado encima hace de prensa.
 !Pan fino: se rompe con mucho relleno.
 >—
-=160||420,32,40,12|Pollo en pan pita con salsa de yogur.
+=160||360,37,37,6|Pollo en pan pita con salsa de yogur.
 Pan pita=4; Pollo a la plancha=400 g; Yogur=1/2 taza; Ajo=1 diente; Pepino=1/2; Tomate=1; Cebolla morada=1/4
 misturar|Salsa|Mezcla yogur, ajo, pepino rallado y sal.|3
 misturar|Arma|Abre el pita y rellena con pollo, verduras y salsa.|4
 *Calienta el pita: se abre sin romperse.
 !Pita frío: se quiebra.
 >—
-=161||560,36,42,26|Club sándwich de pollo, tres pisos.
+=161||450,31,30,22|Club sándwich de pollo, tres pisos.
 Pan de molde tostado=9 rebanadas; Pollo a la plancha=300 g; Tocino=6 lonjas; Lechuga=4 hojas; Tomate=1; Mayonesa=4 cdas
 misturar|Piso 1|Pan, mayonesa, pollo y lechuga.|3
 misturar|Piso 2|Pan, mayonesa, tocino y tomate; tapa.|3
@@ -75,14 +75,14 @@ servir|Corta|Asegura con palillos y corta en triángulos.|2
 *Pan bien tostado: aguanta los pisos.
 !Sin palillos: se desarma.
 >Papas fritas
-=162||520,36,42,22|Panini de pollo con pesto y queso.
+=162||550,39,53,19|Panini de pollo con pesto y queso.
 Pan ciabatta=4; Pollo a la plancha=300 g; Pesto=4 cdas; Mozzarella=150 g; Tomate=1
 misturar|Arma|Unta pesto, pon pollo, tomate y mozzarella.|4
 grelhar|Prensa|Prensa en sandwichera o sartén con peso 5 minutos.|5
 *Pincela el pan por fuera con aceite: dora parejo.
 !Mucho pesto: se escurre.
 >Ensalada
-=163||620,32,64,24|Pizza de pollo con catupiry (queso crema).
+=163||620,41,52,28|Pizza de pollo con catupiry (queso crema).
 Masa de pizza=1 grande; Salsa de tomate=1/2 taza; Pollo desmenuzado=300 g; Catupiry o queso crema=150 g; Mozzarella=150 g; Orégano=al gusto
 misturar|Base|Estira la masa y cubre con salsa y mozzarella.|5
 misturar|Toppings|Distribuye el pollo y el catupiry en montoncitos.|3
@@ -90,7 +90,7 @@ assar|Hornea|Hornea a 250 °C (lo más alto) 12 minutos.|12
 *Horno al máximo y bien precalentado: base crujiente.
 !Mucha salsa: masa cruda.
 >—
-=164||360,22,36,14|Bruschetta de pollo con tomate y albahaca.
+=164||350,21,36,13|Bruschetta de pollo con tomate y albahaca.
 Pan italiano=8 rebanadas; Pollo desmenuzado=200 g; Tomates=3; Albahaca=unas hojas; Ajo=1 diente; Aceite de oliva=3 cdas; Sal=al gusto
 assar|Tuesta|Tuesta el pan y frótalo con ajo.|6
 misturar|Topping|Mezcla tomate picado, pollo, albahaca, aceite y sal.|4
@@ -98,7 +98,7 @@ servir|Arma|Cubre el pan justo antes de servir.|2
 *Arma al último momento: el pan sigue crujiente.
 !Tomate con mucho jugo: escúrrelo.
 >—
-=165||480,26,34,26|Croissant relleno de pollo cremoso.
+=165||460,32,27,25|Croissant relleno de pollo cremoso.
 Croissants=4; Pollo desmenuzado=300 g; Queso crema=4 cdas; Cebolleta=al gusto; Queso=4 lonjas
 misturar|Relleno|Mezcla pollo, queso crema y cebolleta.|3
 misturar|Rellena|Abre los croissants, rellena y agrega queso.|3
@@ -106,7 +106,7 @@ assar|Calienta|Hornea a 180 °C 6 minutos.|6
 *Calentar revive el hojaldre.
 !Horno muy caliente: se quema rápido.
 >Café
-=166||520,28,46,24|Pan de ajo relleno de pollo y queso.
+=166||490,32,37,23|Pan de ajo relleno de pollo y queso.
 Pan baguette=1; Mantequilla=4 cdas; Ajo=3 dientes; Perejil=al gusto; Pollo desmenuzado=250 g; Mozzarella=150 g
 misturar|Manteca de ajo|Mezcla mantequilla, ajo y perejil.|3
 cortar|Corta|Haz cortes al pan sin llegar al fondo.|3
@@ -115,7 +115,7 @@ assar|Hornea|Envuelto en aluminio, hornea a 200 °C 12 minutos; abre y dora 5.|1
 *Ideal para compartir en asados.
 !Cortar hasta el fondo: se desarma.
 >—
-=167||600,40,42,28|X-pollo: hamburguesa de lonchería brasileña con pollo.
+=167||530,50,42,17|X-pollo: hamburguesa de lonchería brasileña con pollo.
 Pan de hamburguesa=4; Filetes de pollo=4; Queso=4 lonjas; Huevos=4; Lechuga y tomate=al gusto; Maíz=1/2 taza; Papas paja=1 taza; Mayonesa=al gusto
 grelhar|Pollo|Plancha el pollo con queso encima.|10
 fritar|Huevo|Fríe los huevos.|4
@@ -123,14 +123,14 @@ misturar|Arma|Pan, mayonesa, pollo con queso, huevo, lechuga, tomate, maíz y pa
 *El "x" viene de "cheese" en portugués: lleva queso.
 !Se desarma: aplasta un poco al cerrar.
 >Refresco
-=168||380,26,32,16|Tostada de pollo con queso, rápida.
+=168||230,21,13,10|Tostada de pollo con queso, rápida.
 Pan de molde=4 rebanadas; Pollo desmenuzado=200 g; Queso=4 lonjas; Mantequilla=1 cda
 misturar|Arma|Pan, pollo y queso.|2
 grelhar|Dora|Dora en sartén con mantequilla 3 minutos por lado.|6
 *Tapa la sartén: el queso se funde más rápido.
 !Fuego alto: se quema por fuera.
 >—
-=169|sl,sg|340,24,40,8|Tapioca de pollo: crepa brasileña de almidón de yuca.
+=169|sl,sg|170,15,21,2|Tapioca de pollo: crepa brasileña de almidón de yuca.
 Goma de tapioca hidratada=1 taza; Pollo desmenuzado=200 g; Tomate=1; Orégano=al gusto
 misturar|Tapioca|Tamiza la goma sobre una sartén antiadherente caliente sin aceite, formando un disco.|2
 cozinhar|Cocina|Cuando se una (1 minuto), da vuelta.|2
@@ -138,7 +138,7 @@ misturar|Rellena|Rellena con pollo y tomate; dobla.|1
 *Sin gluten y sin grasa.
 !Sartén fría: no se une.
 >Café
-=170||420,28,36,18|Crepa de pollo y queso.
+=170||400,37,29,14|Crepa de pollo y queso.
 Harina=1 taza; Leche=1 1/2 tazas; Huevos=2; Pollo desmenuzado=300 g; Queso=100 g; Sal=al gusto
 misturar|Masa|Licúa harina, leche, huevos y sal.|3
 fritar|Crepas|Cocina crepas finas.|12

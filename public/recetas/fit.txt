@@ -1,4 +1,4 @@
-=281|sl,sg,lc,lig|260,40,2,10|Pollo sazonado en freidora de aire, jugoso y rápido.
+=281|sl,sg,lc,lig|210,32,1,8|Pollo sazonado en freidora de aire, jugoso y rápido.
 Filetes de pechuga=4; Pimentón=1 cdta; Ajo en polvo=1 cdta; Orégano=1/2 cdta; Aceite=1 cda; Sal y pimienta=al gusto
 temperar|Sazona|Unta con aceite y especias.|5
 assar|Freidora|200 °C 12 minutos, dando vuelta a la mitad.|12
@@ -6,21 +6,21 @@ servir|Reposa|Reposa 3 minutos.|3
 *Filetes del mismo grosor.
 !Canasta llena: no circula el aire.
 >Ensalada
-=282|sl,sg,lc|320,30,2,22|Alitas en freidora de aire, crujientes sin aceite.
+=282|sl,sg,lc|320,27,1,23|Alitas en freidora de aire, crujientes sin aceite.
 Alitas=1 kg; Polvo de hornear=1 cdta; Ajo en polvo=1 cdta; Pimentón=1 cdta; Sal=al gusto
 temperar|Seca|Seca y sazona con polvo de hornear y especias.|5
 assar|Freidora|180 °C 20 minutos, luego 200 °C 5 minutos.|25
 *El último golpe de calor: crujientes.
 !Alitas húmedas: no se doran.
 >Salsa de yogur
-=283|sl,lig|340,38,18,12|Pollo empanizado en freidora de aire.
+=283|sl,lig|250,36,12,6|Pollo empanizado en freidora de aire.
 Filetes=4; Pan rallado o panko=1 taza; Huevo=1; Ajo en polvo=1/2 cdta; Aceite en spray=un poco; Sal=al gusto
 misturar|Empaniza|Huevo y pan rallado.|5
 assar|Freidora|Rocía aceite y cocina a 190 °C 12 minutos, dando vuelta.|12
 *Rocía aceite en el empanizado: dora parejo.
 !Sin aceite: queda pálido.
 >Ensalada
-=284|sl,sg,lc,lig|220,40,2,6|Pollo desmenuzado para tuppers (base para toda la semana).
+=284|sl,sg,lc,lig|350,55,6,11|Pollo desmenuzado para tuppers (base para toda la semana).
 Pechuga=1 kg; Cebolla=1; Ajo=3 dientes; Laurel=2 hojas; Tomate=2; Aceite=1 cda; Sal y pimienta=al gusto
 cozinhar|Cocina|Cocina la pechuga con cebolla, ajo y laurel en agua con sal 20 minutos (o 10 en olla a presión).|20
 misturar|Desmenuza|Desmenuza con dos tenedores o batidora.|5
@@ -28,43 +28,43 @@ refogar|Sazona|Saltea con tomate y especias.|6
 *Dura 4 días en la nevera y 3 meses congelado.
 !Desmenuzar frío: cuesta más; hazlo tibio.
 >Arroz integral y verduras
-=285|sl,sg,lig|400,38,38,10|Pollo con camote al horno.
+=285|sl,sg,lig|380,36,32,12|Pollo con camote al horno.
 Pechugas en cubos=600 g; Camotes=2; Brócoli=1; Pimentón=1 cdta; Ajo=2 dientes; Aceite=2 cdas; Sal=al gusto
 cortar|Corta|Todo en cubos del mismo tamaño.|8
 assar|Hornea|Hornea a 200 °C 25 minutos.|25
 *Un plato completo y equilibrado.
 !Brócoli desde el inicio: se quema; agrégalo a los 10 minutos.
 >—
-=286|sl,lig|300,34,14,10|Hamburguesa de pollo fit con avena.
+=286|sl,lig|230,30,4,10|Hamburguesa de pollo fit con avena.
 Pollo picado=600 g; Avena=3 cdas; Cebolla rallada=1/2; Ajo=1 diente; Perejil=al gusto; Sal y pimienta=al gusto
 misturar|Masa|Mezcla todo.|4
 grelhar|Cocina|Forma y cocina en plancha 5 minutos por lado.|10
 *Congela crudas separadas por papel.
 !Masa húmeda: más avena.
 >Ensalada y pan integral
-=287|sl,lig|320,32,22,10|Panqueque de pollo con avena.
-Huevos=2; Avena=1/2 taza; Leche o bebida vegetal=1/4 taza; Pollo desmenuzado=150 g; Espinaca=1/2 taza
+=287|sl,lig|310,33,21,10|Panqueque de pollo con avena.
+Huevos=4; Avena=1 taza; Leche o bebida vegetal=1/2 taza; Pollo desmenuzado=300 g; Espinaca=1 taza
 misturar|Masa|Licúa huevos, avena y leche.|2
-fritar|Cocina|Cocina en sartén antiadherente 2 minutos por lado.|4
+fritar|Cocina|Cocina en sartén antiadherente, de a un panqueque por vez, 2 minutos por lado.|4
 misturar|Rellena|Rellena con pollo y espinaca.|1
 *Desayuno con mucha proteína.
 !Sartén muy caliente: se quema.
 >—
-=288|sg,lc,lig|280,32,2,16|Tortilla (omelette) de pollo.
-Huevos=3; Pollo desmenuzado=100 g; Tomate=1/2; Cebolleta=al gusto; Queso=2 cdas; Aceite=1 cdta
+=288|sg,lc,lig|230,26,2,13|Tortilla (omelette) de pollo.
+Huevos=6; Pollo desmenuzado=200 g; Tomate=1; Cebolleta=al gusto; Queso=4 cdas; Aceite=2 cdtas
 misturar|Bate|Bate los huevos con sal.|1
-fritar|Cocina|Vierte en sartén, agrega pollo, tomate y queso; dobla.|5
+fritar|Cocina|Haz 2 tortillas, una a la vez: vierte la mitad en la sartén, agrega pollo, tomate y queso; dobla.|5
 *Fuego medio: queda jugosa.
 !Fuego alto: se seca.
 >—
-=289|sl,sg,lc,lig|240,38,8,6|Pollo con brócoli al vapor.
+=289|sl,sg,lc,lig|210,35,5,5|Pollo con brócoli al vapor.
 Pechuga en cubos=600 g; Brócoli=1 cabeza; Ajo=2 dientes; Jengibre=1 cdta; Salsa de soya sin gluten=2 cdas; Limón=1
 cozinhar|Vapor|Cocina pollo y brócoli al vapor 12 minutos.|12
 misturar|Aliña|Soya, ajo, jengibre y limón.|2
 *Vapor conserva nutrientes.
 !Brócoli pasado: pierde color.
 >Arroz integral
-=290|sg,lc,lig|300,30,10,16|Calabacín relleno de pollo, gratinado.
+=290|sg,lc,lig|210,28,12,6|Calabacín relleno de pollo, gratinado.
 Calabacines=4; Pollo desmenuzado=300 g; Tomate=1; Cebolla=1/2; Queso=1/2 taza
 cortar|Vacía|Corta a lo largo y vacía con cuchara; pica la pulpa.|8
 refogar|Relleno|Saltea cebolla, pulpa, tomate y pollo.|8
@@ -72,7 +72,7 @@ assar|Hornea|Rellena, cubre con queso y hornea a 200 °C 20 minutos.|20
 *La pulpa va al relleno: nada se desperdicia.
 !Relleno aguado: escúrrelo.
 >—
-=291|sg,lc|360,40,6,20|Pizza con masa de pollo (baja en carbohidratos).
+=291|sg,lc|340,37,4,19|Pizza con masa de pollo (baja en carbohidratos).
 Pollo picado=500 g; Huevo=1; Parmesano=1/4 taza; Orégano=1 cdta; Salsa de tomate=1/2 taza; Mozzarella=150 g; Toppings=al gusto
 misturar|Base|Mezcla pollo, huevo, parmesano y orégano; extiende fino en papel de horno.|8
 assar|Precocina|Hornea a 220 °C 15 minutos.|15
@@ -80,7 +80,7 @@ assar|Toppings|Salsa, mozzarella y toppings; 10 minutos más.|10
 *Base fina: queda firme.
 !Base gruesa: queda húmeda.
 >Ensalada
-=292|sl,sg,lig|280,36,12,10|Pollo con verduras salteadas al wok.
+=292|sl,sg,lig|250,35,8,8|Pollo con verduras salteadas al wok.
 Pechuga en tiras=600 g; Pimiento=1; Zanahoria=1; Calabacín=1; Champiñones=100 g; Soya sin gluten=3 cdas; Jengibre=1 cdta; Aceite=1 cda
 fritar|Pollo|Saltea a fuego alto.|6
 fritar|Verduras|Agrega verduras 4 minutos.|4
@@ -88,7 +88,7 @@ misturar|Salsa|Soya y jengibre.|1
 *Rápido y colorido.
 !Wok frío: todo hierve.
 >Arroz integral
-=293|sg,lig|380,34,32,12|Escondidinho de camote con pollo.
+=293|sg|470,37,63,8|Escondidinho de camote con pollo.
 Camotes=800 g; Pollo desmenuzado=400 g; Tomate=2; Cebolla=1; Leche=1/4 taza; Queso=1/2 taza
 cozinhar|Puré|Cocina el camote y haz puré con leche.|20
 refogar|Relleno|Pollo con tomate y cebolla.|8
@@ -96,21 +96,21 @@ assar|Arma|Capas y queso; 20 minutos a 200 °C.|20
 *Camote: carbohidrato de absorción lenta.
 !Puré con mucha leche: no se sostiene.
 >Ensalada
-=294|sg,lig|320,36,10,14|Strogonoff fit con yogur.
+=294|sg,lig|250,37,7,8|Strogonoff fit con yogur.
 Pechuga en cubos=600 g; Champiñones=200 g; Cebolla=1; Yogur natural=1 taza; Mostaza=1 cda; Kétchup=1 cda; Aceite=1 cdta
 fritar|Dora|Dora pollo, cebolla y champiñones.|10
 misturar|Salsa|Apaga y agrega yogur, mostaza y kétchup.|2
 *Yogur con el fuego apagado: no se corta.
 !Hervir el yogur: se separa.
 >Arroz integral
-=295|sl,sg,lc,lig|260,38,4,10|Pollo con cúrcuma, antiinflamatorio y dorado.
+=295|sl,sg,lc,lig|210,32,1,8|Pollo con cúrcuma, antiinflamatorio y dorado.
 Pechuga en cubos=600 g; Cúrcuma=1 cdta; Pimienta negra=1/2 cdta; Ajo=2 dientes; Limón=1; Aceite de oliva=1 cda
 temperar|Sazona|Cúrcuma, pimienta, ajo y limón.|5
 fritar|Dora|Saltea 8 minutos.|8
 *La pimienta negra ayuda a absorber la cúrcuma.
 !Cúrcuma mancha: usa delantal.
 >Quinoa
-=296|sl,sg,lig|440,38,46,10|Tupper de pollo con arroz integral y verduras.
+=296|sl,sg,lig|400,44,42,6|Tupper de pollo con arroz integral y verduras.
 Arroz integral=1 taza; Pollo a la plancha=500 g; Brócoli=1; Zanahoria=1; Judías verdes=1 taza
 cozinhar|Arroz|Cocina el arroz integral 35 minutos.|35
 cozinhar|Verduras|Verduras al vapor 6 minutos.|6
@@ -119,14 +119,14 @@ misturar|Arma|Divide en 4 tuppers.|5
 *Dura 4 días en la nevera.
 !Verduras pasadas: se ponen grises.
 >—
-=297|sl,sg,lc,lig|220,30,6,8|Wraps de lechuga con pollo.
+=297|sl,sg,lc,lig|190,31,5,4|Wraps de lechuga con pollo.
 Pollo desmenuzado o picado=400 g; Hojas grandes de lechuga=8; Zanahoria=1; Pepino=1; Soya sin gluten=2 cdas; Limón=1
 cozinhar|Pollo|Saltea el pollo con soya y limón.|8
 servir|Arma|Rellena hojas de lechuga con pollo y verduras en tiras.|5
 *Lechuga bien fría: crujiente.
 !Lechuga mojada: se rompe.
 >—
-=298|sl,lig|340,34,18,14|Albóndigas de pollo en salsa de tomate.
+=298|sl,lig|290,33,13,12|Albóndigas de pollo en salsa de tomate.
 Pollo picado=600 g; Avena=3 cdas; Huevo=1; Ajo=2 dientes; Perejil=al gusto; Salsa de tomate=2 tazas; Albahaca=unas hojas
 misturar|Masa|Mezcla y forma albóndigas.|10
 assar|Dora|Hornea a 200 °C 15 minutos.|15
@@ -134,15 +134,15 @@ cozinhar|Salsa|Cocínalas en la salsa 10 minutos.|10
 *Horneadas en vez de fritas: más ligeras.
 !Masa blanda: más avena.
 >Pasta integral o calabacín
-=299|sl,sg,lig|300,28,24,10|Crepioca de pollo (tapioca con huevo).
-Huevo=1; Goma de tapioca=2 cdas; Pollo desmenuzado=100 g; Tomate=1/2
+=299|sl,sg,lig|300,37,16,9|Crepioca de pollo (tapioca con huevo).
+Huevos=4; Goma de tapioca=8 cdas; Pollo desmenuzado=400 g; Tomates=2
 misturar|Masa|Bate huevo con tapioca y sal.|1
-fritar|Cocina|Cocina en sartén antiadherente 2 minutos por lado.|4
+fritar|Cocina|Cocina 4 crepiocas, una a la vez, en sartén antiadherente 2 minutos por lado.|4
 misturar|Rellena|Rellena con pollo y tomate.|1
 *Sin gluten y lista en 5 minutos.
 !Sartén con aceite: no hace falta.
 >Café
-=300|sg,lc,lig|300,30,14,14|Berenjena rellena de pollo.
+=300|sg,lc,lig|210,28,11,6|Berenjena rellena de pollo.
 Berenjenas=2; Pollo desmenuzado=300 g; Tomate=2; Cebolla=1/2; Ajo=1 diente; Queso=1/2 taza
 cortar|Vacía|Corta a lo largo, haz cortes en la pulpa y hornea 15 minutos; vacía.|20
 refogar|Relleno|Pulpa picada, cebolla, ajo, tomate y pollo.|8

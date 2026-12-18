@@ -1,4 +1,4 @@
-=23|sl,sg,lc|480,44,2,32|Pollo entero asado con limón, romero y tomillo, dorado y jugoso.
+=23|sl,sg,lc|760,49,3,61|Pollo entero asado con limón, romero y tomillo, dorado y jugoso.
 Pollo entero=1,8 kg; Limón=2 unidades; Ajo=6 dientes; Romero=3 ramas; Tomillo=3 ramas; Aceite de oliva=3 cdas; Sal gruesa=1 cda; Pimienta=al gusto
 temperar|Sazona|Seca el pollo y frótalo por dentro y fuera con sal, pimienta, ajo machacado y aceite. Rellena con limón y hierbas.|15
 temperar|Reposa|Deja en la nevera 1 hora (o toda la noche) sin tapar para que la piel se seque.|60
@@ -7,7 +7,7 @@ servir|Reposa y corta|Comprueba 74 °C en el muslo, reposa 10 minutos y trincha.
 *Piel seca = piel crujiente: no lo tapes en la nevera.
 !Cortar apenas sale del horno: se escapan los jugos.
 >Papas al horno y ensalada
-=24|sl,sg|520,38,36,24|Muslos al horno con papas que se cocinan en los jugos del pollo.
+=24|sl,sg|710,40,42,43|Muslos al horno con papas que se cocinan en los jugos del pollo.
 Muslos con piel=8 unidades; Papas=6 medianas; Cebolla=1; Ajo=4 dientes; Pimentón=1 cdta; Romero=1 rama; Aceite de oliva=3 cdas; Sal y pimienta=al gusto
 temperar|Sazona|Sazona los muslos con sal, pimienta, pimentón, ajo y aceite.|10
 cortar|Papas|Corta las papas en gajos y la cebolla en cuartos; condimenta con sal y aceite.|8
@@ -16,34 +16,34 @@ assar|Dora|Destapa y hornea 25 minutos más hasta que la piel y las papas estén
 *Pon las papas debajo y los muslos encima: se bañan en el jugo.
 !Bandeja muy llena: se cocina al vapor y no dora.
 >Ensalada verde
-=25||560,40,30,30|Pollo entero relleno de farofa (harina de yuca tostada) con tocino.
+=25||1090,56,55,70|Pollo entero relleno de farofa (harina de yuca tostada) con tocino.
 Pollo entero=1,8 kg; Harina de yuca=1 1/2 tazas; Tocino en cubos=100 g; Cebolla=1; Mantequilla=2 cdas; Huevos duros=2; Aceitunas=10; Limón=1; Ajo y sal=al gusto
 temperar|Marina|Sazona el pollo con limón, ajo y sal; 1 hora en la nevera.|60
 fritar|Farofa|Dora el tocino, agrega cebolla y mantequilla, luego la harina; tuesta 5 minutos. Suma huevo y aceitunas picados.|10
 misturar|Rellena|Rellena el pollo con la farofa y cierra con palillos.|5
-assar|Hornea|Hornea tapado a 200 °C 50 minutos y destapado 30 más hasta dorar.|80
+assar|Hornea|Hornea tapado a 200 °C 50 minutos y destapado 30 más hasta dorar. Está listo cuando el muslo y el centro del relleno llegan a 74 °C.|80
 *Ata las patas para que el relleno no se salga.
 !Relleno muy apretado: queda crudo en el centro.
 >Ensalada de tomate
-=26|sl,sg|470,42,4,32|Pollo rostizado de panadería, con piel dorada y adobo intenso.
+=26|sl,sg|760,48,1,61|Pollo rostizado de panadería, con piel dorada y adobo intenso.
 Pollo entero=1,8 kg; Ajo=5 dientes; Pimentón=1 cda; Orégano=1 cdta; Vinagre=2 cdas; Aceite=3 cdas; Sal=1 cda; Pimienta=al gusto
 misturar|Adobo|Licúa ajo, pimentón, orégano, vinagre, aceite, sal y pimienta.|3
-temperar|Marina|Unta el pollo por dentro y fuera; reposa mínimo 2 horas.|120
-assar|Hornea en rejilla|Hornea a 190 °C sobre rejilla con una bandeja con agua debajo, girándolo a la mitad.|80
+temperar|Marina|Unta el pollo por dentro y fuera; reposa mínimo 2 horas, en la nevera.|120
+assar|Hornea en rejilla|Hornea a 190 °C sobre rejilla con una bandeja con agua debajo, girándolo a la mitad. Está listo cuando el muslo llega a 74 °C.|80
 servir|Sirve|Deja reposar 10 minutos antes de cortar.|10
 *El agua en la bandeja evita humo y mantiene el pollo jugoso.
 !Horno muy fuerte desde el inicio: se quema por fuera y queda crudo adentro.
 >Papas fritas y farofa
-=27|sl|460,40,12,24|Pollo guisado al horno con cerveza oscura y cebolla.
+=27|sl|580,36,15,39|Pollo guisado al horno con cerveza oscura y cebolla.
 Muslos y contramuslos=1,2 kg; Cerveza oscura=1 lata (350 ml); Cebollas=2; Ajo=4 dientes; Mostaza=1 cda; Miel=1 cda; Laurel=2 hojas; Aceite=2 cdas; Sal y pimienta=al gusto
-temperar|Marina|Mezcla cerveza, mostaza, miel, ajo, sal y pimienta; marina el pollo 1 hora.|60
+temperar|Marina|Mezcla cerveza, mostaza, miel, ajo, sal y pimienta; marina el pollo 1 hora, en la nevera.|60
 fritar|Dora|Dora el pollo en aceite en una cacerola que vaya al horno.|8
 assar|Hornea|Agrega cebolla, laurel y la marinada; hornea tapado a 180 °C 40 minutos.|40
 assar|Reduce|Destapa y hornea 20 minutos más hasta que la salsa reduzca.|20
 *Una cerveza oscura da un sabor caramelizado profundo.
 !Cerveza muy amarga: la salsa amarga; equilibra con más miel.
 >Puré de papas
-=28|sl|480,44,8,28|Pollo a la lata: asado de pie sobre una lata de cerveza, jugoso por dentro.
+=28|sl|650,43,2,52|Pollo a la lata: asado de pie sobre una lata de cerveza, jugoso por dentro.
 Pollo entero=1,6 kg; Lata de cerveza=1 (a la mitad); Pimentón=1 cda; Ajo en polvo=1 cdta; Azúcar morena=1 cdta; Sal=1 cda; Pimienta=1 cdta; Aceite=2 cdas
 misturar|Condimento|Mezcla pimentón, ajo, azúcar, sal y pimienta.|2
 temperar|Unta|Unta el pollo con aceite y el condimento por todas partes.|5
@@ -53,7 +53,7 @@ servir|Retira con cuidado|Retira la lata con guantes (está muy caliente) y repo
 *La cerveza hierve dentro y cocina al vapor por dentro.
 !Lata llena: rebalsa y no evapora.
 >Ensalada de col
-=29|sl,sg|420,32,18,24|Muslos al horno glaseados con miel y mostaza.
+=29|sl,sg|530,35,15,36|Muslos al horno glaseados con miel y mostaza.
 Muslos=8 unidades; Miel=3 cdas; Mostaza=3 cdas; Ajo=2 dientes; Jugo de limón=1 cda; Aceite=1 cda; Sal y pimienta=al gusto
 misturar|Glaseado|Mezcla miel, mostaza, ajo, limón y aceite.|3
 temperar|Sazona|Sazona los muslos con sal y pimienta y cubre con la mitad del glaseado.|5
@@ -62,15 +62,15 @@ assar|Glasea|Pinta con el resto y hornea 10 minutos más hasta caramelizar.|10
 *El glaseado al final evita que la miel se queme.
 !Miel desde el inicio: se quema antes de que el pollo esté listo.
 >Arroz blanco y verduras
-=30|sl,sg|430,32,16,26|Contramuslos al horno con naranja, ajo y romero.
+=30|sl,sg|560,35,16,39|Contramuslos al horno con naranja, ajo y romero.
 Contramuslos=8; Naranjas=2 (jugo y ralladura); Ajo=4 dientes; Romero=1 rama; Miel=1 cda; Aceite=2 cdas; Sal y pimienta=al gusto
-temperar|Marina|Mezcla jugo, ralladura, ajo, miel, aceite, sal y pimienta; marina 1 hora.|60
+temperar|Marina|Mezcla jugo, ralladura, ajo, miel, aceite, sal y pimienta; marina 1 hora, en la nevera.|60
 assar|Hornea|Hornea a 200 °C piel hacia arriba, con la marinada y rodajas de naranja.|35
 assar|Dora|Sube a 220 °C los últimos 10 minutos para dorar la piel.|10
 *Pon rodajas de naranja debajo de cada pieza: perfuman y no se queman.
 !Mucha marinada en la bandeja: la piel no se dora.
 >Arroz con hierbas
-=31|sl|450,30,22,26|Alitas al horno con salsa barbacoa casera.
+=31|sl|450,33,16,27|Alitas al horno con salsa barbacoa casera.
 Alitas=1,2 kg; Kétchup=1/2 taza; Azúcar morena=2 cdas; Vinagre=2 cdas; Salsa inglesa=1 cda; Pimentón ahumado=1 cdta; Ajo en polvo=1 cdta; Sal y pimienta=al gusto
 temperar|Sazona|Seca las alitas y sazona con sal, pimienta y ajo en polvo.|5
 assar|Hornea|Hornea en rejilla a 220 °C 30 minutos, dando vuelta a la mitad.|30
@@ -79,25 +79,25 @@ assar|Glasea|Baña las alitas en la salsa y hornea 8 minutos más.|8
 *Una pizca de polvo de hornear con la sal deja la piel extra crujiente.
 !Salsa desde el inicio: se quema.
 >Bastones de zanahoria y apio
-=32|sl,sg,lc|460,44,0,30|Pollo entero cocido en costra de sal: queda húmedo y perfumado.
+=32|sl,sg,lc|600,45,1,45|Pollo entero cocido en costra de sal: queda húmedo y perfumado.
 Pollo entero=1,6 kg; Sal gruesa=2 kg; Claras de huevo=3; Romero=2 ramas; Limón=1; Pimienta=al gusto
 misturar|Costra|Mezcla la sal con las claras hasta parecer arena húmeda.|5
 misturar|Cubre|Rellena el pollo con limón y romero; cubre completamente con la sal en una fuente.|10
-assar|Hornea|Hornea a 200 °C 75 minutos.|75
+assar|Hornea|Hornea a 200 °C 75 minutos. Está listo cuando el muslo llega a 74 °C.|75
 servir|Rompe la costra|Rompe la costra en la mesa, retira la piel salada y sirve.|5
 *No queda salado: la costra solo sella el vapor.
 !Dejar huecos en la costra: se escapa el vapor.
 >Verduras al vapor
-=33||620,42,26,38|Pollo entero relleno de farofa con tocino crujiente.
+=33||1020,54,38,72|Pollo entero relleno de farofa con tocino crujiente.
 Pollo entero=1,8 kg; Tocino=150 g; Harina de yuca=1 taza; Cebolla=1; Mantequilla=2 cdas; Perejil=1 puñado; Ajo=4 dientes; Limón=1; Sal=al gusto
-temperar|Marina|Sazona con limón, ajo y sal; reposa 1 hora.|60
+temperar|Marina|Sazona con limón, ajo y sal; reposa 1 hora, en la nevera.|60
 fritar|Relleno|Dora el tocino, agrega cebolla, mantequilla y harina; tuesta y suma perejil.|10
 misturar|Rellena|Rellena y ata las patas.|5
-assar|Hornea|Hornea tapado 50 minutos a 200 °C y destapado 30 minutos.|80
+assar|Hornea|Hornea tapado 50 minutos a 200 °C y destapado 30 minutos. Está listo cuando el muslo y el centro del relleno llegan a 74 °C.|80
 *Reserva un poco de tocino crujiente para decorar.
 !Farofa sin tostar: queda con sabor a crudo.
 >Ensalada verde
-=34|sg,lc|430,46,6,24|Pechugas rellenas de espinaca y ricota, al horno.
+=34|sg,lc|470,55,12,21|Pechugas rellenas de espinaca y ricota, al horno.
 Pechugas=4; Espinaca=2 tazas; Ricota=200 g; Parmesano=3 cdas; Ajo=2 dientes; Nuez moscada=1 pizca; Aceite=2 cdas; Sal y pimienta=al gusto
 refogar|Espinaca|Saltea la espinaca con ajo y deja enfriar; mezcla con ricota, parmesano y nuez moscada.|6
 cortar|Bolsillo|Abre un bolsillo en cada pechuga con un cuchillo afilado.|5
@@ -107,17 +107,17 @@ assar|Hornea|Termina en el horno a 190 °C 18 minutos.|18
 *Escurre bien la espinaca: si no, el relleno se aguada.
 !Pechuga muy fina: se rompe al rellenar.
 >Puré de calabaza
-=35||520,44,10,34|Rollo de pollo relleno de jamón y queso, horneado y en rodajas.
+=35||440,59,4,20|Rollo de pollo relleno de jamón y queso, horneado y en rodajas.
 Pechugas abiertas en filete fino=800 g; Jamón=150 g; Queso en lonjas=150 g; Zanahoria rallada=1; Mostaza=1 cda; Ajo=2 dientes; Aceite=1 cda; Sal y pimienta=al gusto
 temperar|Sazona|Aplana las pechugas y sazona con sal, pimienta, ajo y mostaza.|8
 misturar|Arma|Superpónlas sobre papel film, cubre con jamón, queso y zanahoria y enrolla apretado.|10
 misturar|Ata|Envuelve en papel aluminio bien cerrado.|3
-assar|Hornea|Hornea a 190 °C 35 minutos; abre y dora 10 minutos más.|45
+assar|Hornea|Hornea a 190 °C 35 minutos; abre y dora 10 minutos más. Está listo cuando el centro llega a 74 °C.|45
 servir|Corta|Reposa 10 minutos y corta en rodajas.|10
 *Enrolla bien apretado: las rodajas quedan perfectas.
 !Cortar caliente: se desarma.
 >Ensalada y arroz
-=36|sl,sg|420,34,22,20|Pollo al horno con calabaza asada y hierbas.
+=36|sl,sg|580,36,13,43|Pollo al horno con calabaza asada y hierbas.
 Muslos=8; Calabaza en cubos=600 g; Cebolla morada=1; Ajo=4 dientes; Tomillo=2 ramas; Pimentón=1 cdta; Aceite=3 cdas; Sal y pimienta=al gusto
 temperar|Sazona|Sazona el pollo con pimentón, ajo, sal y pimienta.|8
 misturar|Bandeja|Pon la calabaza y la cebolla con aceite y tomillo en la bandeja; los muslos encima.|5
@@ -125,7 +125,7 @@ assar|Hornea|Hornea a 200 °C 45 minutos hasta dorar.|45
 *La calabaza absorbe el jugo del pollo y se carameliza.
 !Calabaza en trozos muy chicos: se deshace.
 >Arroz integral
-=37|sg|510,40,8,34|Pollo desmenuzado cremoso gratinado con queso crema.
+=37|sg|710,65,9,46|Pollo desmenuzado cremoso gratinado con queso crema.
 Pollo cocido y desmenuzado=700 g; Queso crema=200 g; Crema de leche=200 g; Cebolla=1; Ajo=2 dientes; Mozzarella=150 g; Aceite=1 cda; Sal y orégano=al gusto
 refogar|Sofríe|Sofríe cebolla y ajo; agrega el pollo.|5
 misturar|Crema|Agrega queso crema y crema de leche, mezcla y ajusta la sal.|3
@@ -133,32 +133,32 @@ assar|Gratina|Pasa a una fuente, cubre con mozzarella y gratina a 220 °C.|15
 *Un toque de nuez moscada realza la crema.
 !Gratinar mucho tiempo: la crema se seca.
 >Arroz blanco
-=38|sl,sg|440,34,4,32|Muslos al horno con pimentón y ajo, piel crocante.
+=38|sl,sg|500,35,1,39|Muslos al horno con pimentón y ajo, piel crocante.
 Muslos=8; Pimentón dulce=1 cda; Pimentón ahumado=1 cdta; Ajo=5 dientes; Aceite=2 cdas; Sal y pimienta=al gusto
 misturar|Pasta|Mezcla los pimentones, ajo machacado, aceite, sal y pimienta.|3
-temperar|Unta|Unta los muslos y reposa 30 minutos.|30
+temperar|Unta|Unta los muslos y reposa 30 minutos, en la nevera.|30
 assar|Hornea|Hornea a 210 °C sobre rejilla 40 minutos.|40
 *Piel seca + rejilla = crocante sin freír.
 !Pimentón quemado: amarga; cubre con aluminio si se oscurece.
 >Papas y ensalada
-=39|sl,sg,lc|400,40,6,24|Pollo al horno con limón siciliano y aceitunas.
+=39|sl,sg,lc|560,35,3,45|Pollo al horno con limón siciliano y aceitunas.
 Muslos y contramuslos=1,2 kg; Limones=2; Aceitunas verdes=1/2 taza; Ajo=4 dientes; Orégano=1 cdta; Aceite de oliva=3 cdas; Sal y pimienta=al gusto
-temperar|Marina|Marina el pollo con jugo y ralladura de limón, ajo, orégano y aceite 30 minutos.|30
+temperar|Marina|Marina el pollo con jugo y ralladura de limón, ajo, orégano y aceite 30 minutos, en la nevera.|30
 assar|Hornea|Hornea a 200 °C con las aceitunas y rodajas de limón.|45
 servir|Sirve|Baña con los jugos de la bandeja.|1
 *Usa limón siciliano (amarillo grande): es menos ácido y más perfumado.
 !Mucho limón crudo: amarga al hornear la piel blanca.
 >Pan y ensalada
-=40|sl,sg,lc|470,44,2,32|Pollo mariposa (abierto) asado: más rápido y parejo.
+=40|sl,sg,lc|680,43,2,55|Pollo mariposa (abierto) asado: más rápido y parejo.
 Pollo entero=1,6 kg; Ajo=4 dientes; Limón=1; Pimentón=1 cdta; Romero=1 rama; Aceite=3 cdas; Sal y pimienta=al gusto
 cortar|Abre el pollo|Con tijera, corta a ambos lados del espinazo, retíralo y aplasta el pollo.|8
 temperar|Sazona|Unta con ajo, limón, pimentón, romero, aceite, sal y pimienta.|10
-assar|Hornea|Hornea a 220 °C piel arriba 45 minutos.|45
+assar|Hornea|Hornea a 220 °C piel arriba 45 minutos. Está listo cuando el muslo llega a 74 °C.|45
 servir|Reposa|Reposa 10 minutos y corta en piezas.|10
 *Abierto se cocina casi en la mitad del tiempo.
 !Piel hacia abajo: no dora.
 >Papas rústicas
-=41|sl,sg,lig|380,38,14,18|Pollo en papillote con verduras: jugoso y sin ensuciar.
+=41|sl,sg,lig|360,49,10,14|Pollo en papillote con verduras: jugoso y sin ensuciar.
 Pechugas=4; Calabacín=1; Zanahoria=1; Pimiento=1; Cebolla=1; Limón=1; Hierbas=1 cda; Aceite de oliva=2 cdas; Sal y pimienta=al gusto
 cortar|Corta|Corta las verduras en tiras finas.|8
 misturar|Arma|En cada hoja de aluminio pon verduras, una pechuga sazonada, limón, hierbas y aceite. Cierra bien.|8

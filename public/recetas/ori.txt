@@ -1,4 +1,4 @@
-=206|sl|380,36,16,20|Pollo xadrez: salteado de pollo con pimientos y maní en salsa de soya.
+=206|sl|360,37,13,17|Pollo xadrez: salteado de pollo con pimientos y maní en salsa de soya.
 Pechuga en cubos=600 g; Pimientos (verde y rojo)=2; Cebolla=1; Maní tostado=1/3 taza; Salsa de soya=4 cdas; Fécula=1 cda; Ajo=2 dientes; Jengibre=1 cdta; Aceite=2 cdas
 temperar|Marina|Marina el pollo con 2 cdas de soya y la fécula 10 minutos.|10
 fritar|Saltea el pollo|En sartén muy caliente, saltea el pollo hasta dorar; reserva.|6
@@ -7,7 +7,7 @@ misturar|Une|Vuelve el pollo, el resto de la soya con 1/4 taza de agua y el man�
 *Fuego máximo: las verduras quedan crujientes.
 !Verduras blandas: no es el estilo.
 >Arroz blanco
-=207|sl|520,32,60,16|Yakisoba de pollo con verduras.
+=207|sl|520,32,73,11|Yakisoba de pollo con verduras.
 Fideos para yakisoba=300 g; Pechuga en tiras=400 g; Repollo=2 tazas; Zanahoria=1; Brócoli=1 taza; Cebolla=1; Salsa de soya=5 cdas; Azúcar=1 cda; Fécula=1 cda; Aceite=2 cdas
 cozinhar|Fideos|Cocina los fideos y escurre.|5
 fritar|Pollo|Saltea el pollo y reserva.|6
@@ -16,7 +16,7 @@ cozinhar|Salsa|Mezcla soya, azúcar, fécula y 1/2 taza de agua; agrega con poll
 *Todo cortado antes de prender el fuego.
 !Sartén llena: se cocina al vapor.
 >—
-=208|sl|420,36,22,18|Pollo teriyaki brillante.
+=208|sl|370,32,13,20|Pollo teriyaki brillante.
 Muslos deshuesados=700 g; Salsa de soya=1/4 taza; Mirin o vino blanco=2 cdas; Azúcar o miel=2 cdas; Jengibre=1 cdta; Fécula=1 cdta; Ajonjolí=1 cda; Aceite=1 cda
 fritar|Dora|Dora los muslos piel abajo 8 minutos, da vuelta 4.|12
 cozinhar|Salsa|Agrega soya, mirin, azúcar y jengibre; reduce hasta glasear.|4
@@ -24,7 +24,7 @@ servir|Corta|Corta en tiras y espolvorea ajonjolí.|1
 *Reduce hasta que la salsa cubra la cuchara.
 !Salsa reducida de más: se quema el azúcar.
 >Arroz y brócoli
-=209|sl|480,28,56,16|Arroz frito con pollo y huevo (chaufa).
+=209|sl|370,24,40,12|Arroz frito con pollo y huevo (chaufa).
 Arroz cocido frío=3 tazas; Pollo en cubitos=300 g; Huevos=2; Cebolleta=3; Zanahoria=1; Arvejas=1/2 taza; Salsa de soya=3 cdas; Aceite=2 cdas; Ajo=2 dientes
 fritar|Pollo|Saltea el pollo con ajo; reserva.|5
 fritar|Huevo|Revuelve los huevos y reserva.|2
@@ -33,7 +33,7 @@ misturar|Une|Agrega pollo, huevo, soya y cebolleta.|2
 *Arroz del día anterior: queda suelto.
 !Arroz recién hecho: se empasta.
 >—
-=210|sl|520,30,52,22|Pollo agridulce chino, empanizado.
+=210|sl|460,36,38,18|Pollo agridulce chino, empanizado.
 Pechuga en cubos=600 g; Fécula=1/2 taza; Huevo=1; Pimiento=1; Piña=1 taza; Cebolla=1; Kétchup=3 cdas; Vinagre=3 cdas; Azúcar=3 cdas; Soya=1 cda; Aceite para freír=2 tazas
 misturar|Empaniza|Pasa el pollo por huevo y fécula.|5
 fritar|Fríe|Fríe a 175 °C hasta dorar.|6
@@ -42,7 +42,7 @@ misturar|Une|Mezcla el pollo con la salsa al servir.|1
 *Mezclar al último momento: sigue crujiente.
 !Salsa muy espesa: queda gomosa.
 >Arroz
-=211|sl,pic|420,36,16,24|Pollo Kung Pao con maní y chiles secos.
+=211|sl,pic|310,38,9,14|Pollo Kung Pao con maní y chiles secos.
 Pechuga en cubos=600 g; Maní=1/2 taza; Chiles secos=6; Cebolleta=4; Ajo=3 dientes; Jengibre=1 cdta; Salsa de soya=3 cdas; Vinagre=1 cda; Azúcar=1 cda; Fécula=1 cdta
 temperar|Marina|Marina el pollo con 1 cda de soya y fécula.|10
 fritar|Chiles|Saltea los chiles 30 segundos sin quemar.|1
@@ -51,7 +51,7 @@ misturar|Salsa|Agrega soya, vinagre, azúcar, maní y cebolleta.|2
 *Pimienta de Sichuan si consigues: adormece la lengua, es auténtico.
 !Chiles quemados: amargan.
 >Arroz blanco
-=212|sl,sg|320,36,6,16|Pollo salteado con jengibre y cebolleta.
+=212|sl,sg|250,33,2,11|Pollo salteado con jengibre y cebolleta.
 Pechuga en láminas=600 g; Jengibre en tiras=2 cdas; Cebolleta=6 tallos; Salsa de soya sin gluten=2 cdas; Aceite=2 cdas; Sal=al gusto
 fritar|Pollo|Saltea el pollo a fuego alto.|6
 fritar|Aromáticos|Agrega jengibre y cebolleta 1 minuto.|1
@@ -59,7 +59,7 @@ misturar|Sazona|Soya y sal.|1
 *El jengibre en tiras finas perfuma sin picar.
 !Cebolleta mucho tiempo: se marchita.
 >Arroz jazmín
-=213|sl,pic|400,36,10,22|Pad kra pao: pollo salteado con albahaca y huevo frito (Tailandia).
+=213|sl,pic|350,31,4,22|Pad kra pao: pollo salteado con albahaca y huevo frito (Tailandia).
 Pollo picado=500 g; Albahaca=1 taza; Ajo=4 dientes; Chiles=2; Salsa de ostras=1 cda; Salsa de soya=1 cda; Azúcar=1 cdta; Huevos=4; Aceite=3 cdas
 fritar|Base|Saltea ajo y chile.|1
 fritar|Pollo|Agrega el pollo y las salsas; saltea 5 minutos.|5
@@ -68,7 +68,7 @@ fritar|Huevo|Fríe huevos con borde crocante.|4
 *Huevo frito en aceite bien caliente: bordes crujientes.
 !Albahaca cocida mucho: se pierde.
 >Arroz jazmín
-=214|sl|560,34,62,20|Pad thai de pollo.
+=214|sl|560,35,67,17|Pad thai de pollo.
 Fideos de arroz=250 g; Pechuga en tiras=400 g; Huevos=2; Brotes de soja=1 taza; Cebolleta=3; Maní=1/4 taza; Salsa de pescado=3 cdas; Azúcar=2 cdas; Pulpa de tamarindo o limón=2 cdas; Aceite=2 cdas
 misturar|Fideos|Remoja los fideos en agua caliente 8 minutos.|8
 fritar|Pollo|Saltea el pollo y empuja a un lado; revuelve los huevos.|6
@@ -77,7 +77,7 @@ servir|Termina|Brotes, cebolleta y maní.|1
 *Fideos al dente: terminan en la sartén.
 !Fideos muy remojados: se rompen.
 >Limón
-=215|sl,sg,pic|460,32,12,32|Curry verde tailandés con pollo y leche de coco.
+=215|sl,sg,pic|360,29,11,22|Curry verde tailandés con pollo y leche de coco.
 Pechuga en láminas=500 g; Pasta de curry verde=2 cdas; Leche de coco=400 ml; Berenjena o calabacín=1; Albahaca=unas hojas; Salsa de pescado=1 cda; Azúcar=1 cdta
 cozinhar|Pasta|Fríe la pasta de curry con un poco de leche de coco 2 minutos.|2
 cozinhar|Pollo|Agrega pollo y el resto de la leche; 8 minutos.|8
@@ -86,15 +86,15 @@ servir|Sazona|Salsa de pescado, azúcar y albahaca.|1
 *Ajusta la pasta de curry según el picante deseado.
 !Hervir fuerte: se separa.
 >Arroz jazmín
-=216|sl,sg|420,34,12,26|Satay de pollo con salsa de maní.
+=216|sl,sg|330,37,5,18|Satay de pollo con salsa de maní.
 Pechuga en tiras=600 g; Cúrcuma=1 cdta; Curry=1 cdta; Leche de coco=1/2 taza + 1/2 para salsa; Mantequilla de maní=4 cdas; Soya sin gluten=1 cda; Limón=1; Palitos=12
-temperar|Marina|Marina el pollo con cúrcuma, curry y leche de coco 30 minutos.|30
+temperar|Marina|Marina el pollo con cúrcuma, curry y leche de coco 30 minutos, en la nevera.|30
 grelhar|Asa|Ensarta y asa 8 minutos.|8
 cozinhar|Salsa|Calienta mantequilla de maní, leche de coco, soya y limón.|3
 *Remoja los palitos de madera: no se queman.
 !Salsa espesa: agrega agua tibia.
 >Pepino y arroz
-=217|sl|420,32,22,22|Pollo laqueado con miel y soya, brillante.
+=217|sl|500,35,16,32|Pollo laqueado con miel y soya, brillante.
 Muslos=8; Miel=3 cdas; Salsa de soya=4 cdas; Ajo=3 dientes; Jengibre=1 cdta; Vinagre=1 cda; Ajonjolí=1 cda
 misturar|Laca|Mezcla miel, soya, ajo, jengibre y vinagre.|2
 assar|Hornea|Hornea a 200 °C 30 minutos pincelando con la laca cada 10.|30
@@ -102,7 +102,7 @@ servir|Termina|Ajonjolí y cebolleta.|1
 *Pincelar varias veces = capa brillante.
 !Toda la laca al inicio: se quema.
 >Arroz
-=218|sl|540,32,40,26|Pollo General Tso: crujiente, picante y dulce.
+=218|sl,pic|410,35,26,18|Pollo General Tso: crujiente, picante y dulce.
 Pechuga en cubos=600 g; Fécula=1/2 taza; Huevo=1; Salsa de soya=3 cdas; Vinagre=2 cdas; Azúcar=3 cdas; Chiles secos=4; Ajo=3 dientes; Jengibre=1 cdta; Aceite para freír=2 tazas
 misturar|Empaniza|Huevo y fécula.|4
 fritar|Fríe|Fríe hasta crujiente.|8
@@ -111,7 +111,7 @@ misturar|Une|Mezcla el pollo al servir.|1
 *Brócoli al vapor de acompañamiento: equilibra.
 !Salsa sobre pollo con anticipación: se ablanda.
 >Arroz y brócoli
-=219|sl|440,36,16,26|Pollo salteado con castañas de cajú.
+=219|sl|370,37,12,19|Pollo salteado con castañas de cajú.
 Pechuga en cubos=600 g; Castañas de cajú=1/2 taza; Pimiento=1; Cebolla=1; Salsa de soya=3 cdas; Salsa de ostras=1 cda; Fécula=1 cdta; Aceite=2 cdas
 fritar|Castañas|Tuesta las castañas en sartén seca; reserva.|3
 fritar|Pollo|Saltea el pollo.|6
@@ -120,7 +120,7 @@ misturar|Salsa|Salsas, fécula disuelta y castañas.|2
 *Castañas al final: crujientes.
 !Castañas quemadas: amargan.
 >Arroz
-=220|sl|380,34,14,20|Yakitori: brochetas japonesas de pollo con salsa tare.
+=220|sl|310,27,12,15|Yakitori: brochetas japonesas de pollo con salsa tare.
 Muslos deshuesados=600 g; Cebolleta=6 tallos; Salsa de soya=1/4 taza; Mirin=1/4 taza; Azúcar=1 cda; Palitos=10
 cozinhar|Tare|Reduce soya, mirin y azúcar a la mitad.|6
 misturar|Arma|Ensarta pollo y cebolleta alternados.|10
@@ -128,7 +128,7 @@ grelhar|Asa|Asa 8 minutos, pincelando con tare al final.|8
 *Muslo es lo tradicional: jugoso.
 !Tare desde el inicio: se quema.
 >Arroz y cerveza fría
-=221|sl|520,34,62,14|Oyakodon: tazón de arroz con pollo y huevo (Japón).
+=221|sl|480,23,57,16|Oyakodon: tazón de arroz con pollo y huevo (Japón).
 Arroz cocido=4 tazas; Muslos en trozos=400 g; Cebolla=1; Huevos=4; Caldo dashi o de pollo=1 taza; Soya=3 cdas; Mirin=2 cdas; Azúcar=1 cda; Cebolleta=al gusto
 cozinhar|Base|Hierve caldo, soya, mirin y azúcar; agrega cebolla 3 minutos.|4
 cozinhar|Pollo|Agrega el pollo 6 minutos.|6
@@ -137,15 +137,15 @@ servir|Sirve|Sobre el arroz, con cebolleta.|1
 *Huevo poco cuajado es lo auténtico.
 !Batir mucho los huevos: pierde las vetas.
 >Encurtidos
-=222|sl|440,34,20,24|Pollo bulgogi coreano con pera y ajonjolí.
+=222|sl|330,21,10,22|Pollo bulgogi coreano con pera y ajonjolí.
 Muslos en láminas=700 g; Pera rallada=1/2; Soya=4 cdas; Azúcar=1 cda; Ajo=3 dientes; Jengibre=1 cdta; Aceite de ajonjolí=1 cda; Cebolleta=3; Ajonjolí=1 cda
-temperar|Marina|Marina el pollo con pera, soya, azúcar, ajo, jengibre y aceite 1 hora.|60
+temperar|Marina|Marina el pollo con pera, soya, azúcar, ajo, jengibre y aceite 1 hora, en la nevera.|60
 fritar|Saltea|Saltea a fuego alto hasta caramelizar.|8
 servir|Termina|Cebolleta y ajonjolí.|1
 *La pera ablanda la carne.
 !Sartén fría: no carameliza.
 >Arroz y hojas de lechuga
-=223|sl|360,22,40,12|Gyozas (empanadillas) de pollo (rinde 30).
+=223|sl|510,45,35,20|Gyozas (empanadillas) de pollo (rinde 30).
 Masas de gyoza=30; Pollo picado=400 g; Repollo picado=2 tazas; Cebolleta=3; Jengibre=1 cdta; Ajo=2 dientes; Soya=2 cdas; Aceite=2 cdas
 misturar|Relleno|Sala el repollo, escúrrelo y mezcla con pollo y aromáticos.|15
 misturar|Arma|Rellena y cierra plisando.|30
@@ -154,7 +154,7 @@ cozinhar|Vapor|Agrega 1/3 taza de agua, tapa 6 minutos hasta evaporar.|6
 *Dorado abajo y tierno arriba.
 !Repollo sin escurrir: relleno aguado.
 >Soya con vinagre
-=224|sl|420,24,52,12|Bao: panecillos al vapor rellenos de pollo.
+=224||430,31,54,9|Bao: panecillos al vapor rellenos de pollo.
 Harina=2 tazas; Levadura=5 g; Azúcar=1 cda; Leche tibia=3/4 taza; Aceite=1 cda; Pollo teriyaki desmenuzado=300 g; Pepino=1; Cebolleta=2
 misturar|Masa|Amasa harina, levadura, azúcar, leche y aceite; crece 1 hora.|70
 misturar|Forma|Divide en 10, estira óvalos y dobla con papel debajo.|15
@@ -163,7 +163,7 @@ servir|Rellena|Rellena con pollo, pepino y cebolleta.|3
 *Vapor sin destapar: no se arrugan.
 !Agua que gotea de la tapa: envuelve la tapa con un paño.
 >—
-=225|sl|520,32,62,14|Lo mein: fideos chinos de trigo con pollo.
+=225|sl|490,30,64,12|Lo mein: fideos chinos de trigo con pollo.
 Fideos de trigo=300 g; Pechuga en tiras=400 g; Repollo=2 tazas; Zanahoria=1; Cebolleta=3; Soya=4 cdas; Salsa de ostras=1 cda; Aceite de ajonjolí=1 cdta; Aceite=2 cdas
 cozinhar|Fideos|Cocina y escurre.|6
 fritar|Pollo|Saltea el pollo.|6

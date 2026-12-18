@@ -1,4 +1,4 @@
-=134|sl,sg|420,24,22,26|Salpicón de pollo con mayonesa, verduras y papas paja.
+=134|sl,sg|370,32,26,15|Salpicón de pollo con mayonesa, verduras y papas paja.
 Pollo cocido desmenuzado=400 g; Zanahoria rallada=1; Manzana en cubitos=1; Pasas=1/4 taza; Maíz=1/2 taza; Arvejas=1/2 taza; Mayonesa=1/2 taza; Papas paja=1 taza; Sal y perejil=al gusto
 misturar|Mezcla|Mezcla pollo, zanahoria, manzana, pasas, maíz y arvejas.|8
 misturar|Mayonesa|Agrega la mayonesa y ajusta la sal.|2
@@ -6,7 +6,7 @@ servir|Termina|Enfría 1 hora y cubre con papas paja al servir.|60
 *Pollo cocido en caldo con laurel queda más sabroso.
 !Papas paja de antemano: se ablandan.
 >Pan tostado
-=135||460,36,18,26|Ensalada César con pollo a la plancha.
+=135||320,30,13,16|Ensalada César con pollo a la plancha.
 Pechuga=2; Lechuga romana=1; Pan para crutones=2 rebanadas; Parmesano=1/3 taza; Mayonesa=3 cdas; Ajo=1 diente; Limón=1; Mostaza=1 cdta; Salsa inglesa=unas gotas; Aceite=2 cdas
 grelhar|Pollo|Plancha el pollo sazonado y corta en tiras.|10
 assar|Crutones|Tuesta el pan en cubos con aceite y ajo.|8
@@ -15,7 +15,7 @@ misturar|Arma|Mezcla lechuga con aderezo y cubre con pollo, crutones y parmesano
 *Lechuga bien seca: el aderezo se adhiere.
 !Aderezar con anticipación: la lechuga se marchita.
 >Limón
-=136|sl,sg,lig|340,30,24,14|Ensalada de pollo con mango y hojas verdes.
+=136|sl,sg,lig|280,30,15,11|Ensalada de pollo con mango y hojas verdes.
 Pechuga cocida en tiras=400 g; Mango=1; Hojas verdes=4 tazas; Cebolla morada=1/4; Cilantro=al gusto; Limón=2; Aceite de oliva=2 cdas; Miel=1 cdta; Sal=al gusto
 misturar|Aderezo|Mezcla limón, aceite, miel y sal.|2
 cortar|Corta|Corta el mango en cubos y la cebolla en pluma.|5
@@ -23,7 +23,7 @@ misturar|Arma|Mezcla hojas, pollo, mango, cebolla y cilantro con el aderezo.|2
 *Mango firme: no se deshace.
 !Mango verde: ácido y duro.
 >Pan pita
-=137|sg,lc|520,40,10,36|Ensalada Cobb con pollo, tocino, huevo y aguacate.
+=137|sg,lc|510,34,8,38|Ensalada Cobb con pollo, tocino, huevo y aguacate.
 Pechuga a la plancha=2; Lechuga=1; Tocino=6 lonjas; Huevos duros=2; Aguacate=1; Tomate=2; Queso azul=50 g; Vinagre=2 cdas; Aceite=4 cdas
 grelhar|Pollo|Plancha el pollo y corta en cubos.|10
 fritar|Tocino|Dora el tocino y desmenuza.|6
@@ -32,7 +32,7 @@ servir|Aderezo|Sirve con vinagreta aparte.|1
 *En filas de colores: se ve espectacular.
 !Aguacate cortado con anticipación: se oscurece.
 >Pan
-=138|sl|480,28,48,18|Ensalada fría de pasta con pollo.
+=138|sl|500,29,52,19|Ensalada fría de pasta con pollo.
 Pasta corta=250 g; Pollo cocido en cubos=300 g; Tomates cherry=1 taza; Pepino=1; Aceitunas=10; Mayonesa o aceite=1/4 taza; Limón=1; Orégano=1 cdta
 cozinhar|Pasta|Cocina, enjuaga con agua fría y escurre.|10
 misturar|Mezcla|Mezcla con pollo y verduras.|5
@@ -40,14 +40,14 @@ misturar|Aliña|Aliña con mayonesa o aceite, limón y orégano.|2
 *Enfriar 30 minutos mejora el sabor.
 !Pasta caliente con mayonesa: se corta.
 >Pan
-=139|sl,sg,lig|400,32,30,14|Ensalada de pollo con garbanzos.
+=139|sl,sg,lig|330,29,21,15|Ensalada de pollo con garbanzos.
 Garbanzos cocidos=1 1/2 tazas; Pollo cocido=300 g; Tomate=2; Pepino=1; Cebolla morada=1/4; Perejil=1 puñado; Limón=1; Aceite de oliva=3 cdas; Comino=1/2 cdta
 misturar|Mezcla|Mezcla garbanzos, pollo y verduras picadas.|8
 misturar|Aliña|Aliña con limón, aceite, comino y sal.|2
 *Mejor tras 20 minutos de reposo.
 !Garbanzos de lata sin enjuagar: sabor metálico.
 >Pan pita
-=140|sl,sg,pic,lig|360,32,16,18|Ensalada tailandesa de pollo con maní y limón.
+=140|sl,sg,pic,lig|240,33,7,9|Ensalada tailandesa de pollo con maní y limón.
 Pollo cocido desmenuzado=400 g; Repollo morado=2 tazas; Zanahoria=1; Cilantro y hierbabuena=1 puñado; Maní=1/4 taza; Limón=2; Salsa de pescado o soya sin gluten=1 cda; Azúcar=1 cdta; Chile=1
 misturar|Aderezo|Mezcla limón, salsa, azúcar y chile picado.|3
 misturar|Arma|Mezcla repollo, zanahoria, pollo y hierbas con el aderezo.|4
@@ -55,21 +55,21 @@ servir|Termina|Cubre con maní picado.|1
 *Repollo muy fino: absorbe el aderezo.
 !Maní de antemano: se ablanda.
 >Arroz jazmín
-=141|sl,sg,lc|420,30,10,30|Ensalada de pollo con aguacate.
+=141|sl,sg,lc|260,24,9,15|Ensalada de pollo con aguacate.
 Pollo cocido=300 g; Aguacates=2; Tomate=1; Cebolla morada=1/4; Cilantro=al gusto; Limón=2; Aceite=1 cda; Sal=al gusto
 misturar|Mezcla|Mezcla pollo, aguacate en cubos, tomate y cebolla.|5
 misturar|Aliña|Limón, aceite, sal y cilantro.|2
 *El limón evita que el aguacate se oscurezca.
 !Aguacate muy maduro: se hace puré.
 >Totopos o pan
-=142|sg,lig|300,34,10,12|Ensalada de pollo con mayonesa de yogur, ligera.
+=142|sg,lig|180,31,1,5|Ensalada de pollo con mayonesa de yogur, ligera.
 Pollo cocido desmenuzado=400 g; Yogur natural=1/2 taza; Mostaza=1 cdta; Apio=1 rama; Cebolleta=al gusto; Limón=1/2; Sal y pimienta=al gusto
 misturar|Aderezo|Mezcla yogur, mostaza, limón, sal y pimienta.|2
 misturar|Une|Mezcla con pollo, apio y cebolleta.|3
 *Perfecta para sándwiches y wraps.
 !Yogur azucarado: no funciona.
 >Pan integral o lechuga
-=143|sl,sg|420,32,38,14|Ensalada tibia de pollo y camote asado.
+=143|sl,sg|390,27,32,17|Ensalada tibia de pollo y camote asado.
 Pechuga=2; Camote=2; Rúcula=3 tazas; Cebolla morada=1/2; Nueces=1/4 taza; Aceite=3 cdas; Vinagre balsámico=1 cda; Sal=al gusto
 assar|Camote|Hornea el camote en cubos con aceite a 200 °C 25 minutos.|25
 grelhar|Pollo|Plancha el pollo y corta.|10
@@ -77,21 +77,21 @@ misturar|Arma|Mezcla rúcula, camote tibio, pollo, cebolla y nueces; aliña.|3
 *Servir tibio: el camote perfuma las hojas.
 !Rúcula con aderezo mucho antes: se marchita.
 >Pan
-=144|sl,sg,lig|420,34,36,14|Ensalada de quinoa con pollo y verduras.
+=144|sl,sg,lig|310,21,24,14|Ensalada de quinoa con pollo y verduras.
 Quinoa cocida=2 tazas; Pollo en cubos=300 g; Pepino=1; Tomates cherry=1 taza; Pimiento=1/2; Perejil=1 puñado; Limón=1; Aceite de oliva=3 cdas
 misturar|Mezcla|Mezcla quinoa fría, pollo y verduras.|5
 misturar|Aliña|Limón, aceite y sal.|2
 *Dura 3 días en la nevera: ideal para viandas.
 !Quinoa caliente: marchita las verduras.
 >—
-=145|sl,sg,lig|320,30,18,14|Ensalada de pollo con fresas y hojas.
+=145|sl,sg,lig|330,25,26,15|Ensalada de pollo con fresas y hojas.
 Pollo a la plancha=300 g; Fresas=1 taza; Espinaca o mix de hojas=4 tazas; Queso fresco o nueces=1/4 taza; Vinagre balsámico=1 cda; Miel=1 cdta; Aceite=3 cdas
 misturar|Aderezo|Mezcla balsámico, miel, aceite y sal.|2
 misturar|Arma|Hojas, fresas en cuartos, pollo en tiras y nueces.|4
 *Fresas y balsámico: combinación clásica.
 !Fresas lavadas y mojadas: aguan la ensalada.
 >Pan
-=146|sl,sg,lig|360,32,20,16|Ensalada oriental de pollo con ajonjolí.
+=146|sl,sg,lig|240,31,10,8|Ensalada oriental de pollo con ajonjolí.
 Pollo cocido desmenuzado=400 g; Repollo=3 tazas; Zanahoria=1; Cebolleta=2; Ajonjolí=1 cda; Salsa de soya sin gluten=2 cdas; Vinagre de arroz=1 cda; Aceite de ajonjolí=1 cda; Miel=1 cdta
 misturar|Aderezo|Mezcla soya, vinagre, aceite de ajonjolí y miel.|2
 misturar|Arma|Mezcla repollo, zanahoria, cebolleta y pollo.|4
@@ -99,14 +99,14 @@ servir|Termina|Ajonjolí tostado encima.|1
 *Tuesta el ajonjolí en sartén seca: más sabor.
 !Mucho aceite de ajonjolí: domina todo.
 >—
-=147|sl,sg|420,30,18,26|Ensalada coronation de pollo con curry (inglesa).
+=147|sl,sg|260,31,7,12|Ensalada coronation de pollo con curry (inglesa).
 Pollo cocido=400 g; Mayonesa=1/3 taza; Curry en polvo=2 cdtas; Chutney de mango o mermelada=1 cda; Pasas=2 cdas; Almendras=2 cdas; Cilantro=al gusto
 misturar|Salsa|Mezcla mayonesa, curry y chutney.|2
 misturar|Une|Mezcla con el pollo, pasas y almendras.|3
 *Ideal en sándwich o sobre hojas.
 !Curry crudo con sabor fuerte: tuéstalo 30 segundos en sartén seca.
 >Pan o lechuga
-=148|sl,sg,lig|400,34,32,14|Bowl de pollo con arroz y verduras (estilo poke).
+=148|sl,sg,lig|350,34,32,9|Bowl de pollo con arroz y verduras (estilo poke).
 Arroz cocido=2 tazas; Pollo a la plancha=400 g; Aguacate=1; Pepino=1; Zanahoria=1; Edamame o arvejas=1/2 taza; Salsa de soya sin gluten=3 cdas; Ajonjolí=1 cda
 misturar|Base|Pon arroz en cuencos.|2
 misturar|Toppings|Acomoda encima pollo, aguacate, pepino, zanahoria y edamame.|8
@@ -114,7 +114,7 @@ servir|Salsa|Rocía soya y ajonjolí.|1
 *Arma por sectores: se ve profesional.
 !Arroz muy caliente: calienta las verduras.
 >—
-=149|sl,sg,lig|300,34,18,10|Ensalada de pollo a la plancha con naranja.
+=149|sl,sg,lig|250,25,12,11|Ensalada de pollo a la plancha con naranja.
 Pechuga=2; Naranjas=2; Hojas verdes=4 tazas; Cebolla morada=1/4; Aceitunas negras=8; Aceite de oliva=2 cdas; Sal=al gusto
 grelhar|Pollo|Plancha el pollo y corta.|10
 cortar|Naranja|Pela a vivo y corta en supremas.|5
@@ -122,15 +122,15 @@ misturar|Arma|Mezcla todo con el jugo que soltó la naranja, aceite y sal.|3
 *El jugo de la naranja es el aderezo.
 !Dejar la piel blanca: amarga.
 >Pan
-=150|sl,sg,lig|380,32,30,12|Ensalada de pollo con frijol carita.
+=150|sl,sg,lig|310,29,19,14|Ensalada de pollo con frijol carita.
 Frijol carita cocido=1 1/2 tazas; Pollo cocido=300 g; Tomate=2; Cebolla morada=1/4; Pimiento=1/2; Cilantro=al gusto; Limón=1; Aceite=3 cdas
 misturar|Mezcla|Mezcla frijoles, pollo y verduras picadas.|6
 misturar|Aliña|Limón, aceite y sal.|2
 *Una vinagreta clásica del nordeste brasileño.
 !Frijoles pasados: se deshacen.
 >—
-=151|sl,sg,pic,lig|300,34,8,14|Larb de pollo: ensalada tailandesa de pollo picado con hierbas.
-Pollo picado=500 g; Chalota o cebolla morada=2; Hierbabuena y cilantro=1 puñado grande; Limón=2; Salsa de pescado o soya=2 cdas; Chile en polvo=1/2 cdta; Arroz tostado molido=1 cda; Hojas de lechuga=8
+=151|sl,sg,pic,lig|210,26,7,8|Larb de pollo: ensalada tailandesa de pollo picado con hierbas.
+Pollo picado=500 g; Chalota o cebolla morada=2; Hierbabuena y cilantro=1 puñado grande; Limón=2; Salsa de pescado o soya sin gluten=2 cdas; Chile en polvo=1/2 cdta; Arroz tostado molido=1 cda; Hojas de lechuga=8
 cozinhar|Pollo|Cocina el pollo picado con un poco de agua, desgranando, 6 minutos.|6
 misturar|Aliña|Apaga y agrega limón, salsa, chile, chalota y arroz tostado.|3
 misturar|Hierbas|Agrega las hierbas.|1

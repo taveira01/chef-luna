@@ -1,4 +1,4 @@
-=60|sl|520,42,28,26|Milanesa de pollo crujiente, empanizada en pan rallado.
+=60|sl|530,42,44,20|Milanesa de pollo crujiente, empanizada en pan rallado.
 Filetes finos de pechuga=4; Huevos=2; Pan rallado=1 1/2 tazas; Harina=1/2 taza; Ajo en polvo=1/2 cdta; Aceite para freír=1 taza; Limón=1; Sal y pimienta=al gusto
 temperar|Sazona|Aplana los filetes y sazona con sal, pimienta y ajo.|5
 misturar|Empaniza|Pasa por harina, huevo batido y pan rallado, presionando.|8
@@ -7,16 +7,16 @@ servir|Escurre|Escurre sobre rejilla y sirve con limón.|2
 *Escurre en rejilla, no en papel: queda crujiente por ambos lados.
 !Aceite frío: la milanesa absorbe grasa.
 >Puré y ensalada
-=61||640,40,34,38|Pollo frito estilo americano, marinado en suero de leche.
+=61|pic|850,45,53,50|Pollo frito estilo americano, marinado en suero de leche.
 Presas de pollo=1,2 kg; Leche=2 tazas + jugo de 1 limón; Harina=2 tazas; Pimentón=1 cda; Ajo en polvo=1 cdta; Pimienta de cayena=1/2 cdta; Aceite para freír=1 L; Sal=al gusto
 misturar|Suero|Mezcla la leche con el limón y deja 10 minutos (suero de leche casero).|10
-temperar|Marina|Marina el pollo en el suero con sal 4 horas o toda la noche.|240
+temperar|Marina|Marina el pollo en el suero con sal 4 horas o toda la noche, en la nevera.|240
 misturar|Enharina|Mezcla harina con especias; pasa el pollo escurrido apretando para formar costra.|8
 fritar|Fríe|Fríe a 160 °C 12–15 minutos hasta 74 °C dentro.|15
 *Unas gotas del suero en la harina forman grumitos extra crujientes.
 !Freír muchas piezas juntas: baja la temperatura y queda grasoso.
 >Ensalada de col y papas
-=62||420,32,24,22|Nuggets caseros de pollo, mejores que los comprados.
+=62||300,37,21,6|Nuggets caseros de pollo, mejores que los comprados.
 Pechuga=600 g; Huevo=1; Pan rallado=1 taza; Ajo en polvo=1/2 cdta; Cebolla en polvo=1/2 cdta; Aceite=para freír u hornear; Sal=al gusto
 misturar|Masa|Procesa la pechuga con huevo, sal y especias.|5
 misturar|Forma|Forma nuggets con las manos húmedas y pásalos por pan rallado.|15
@@ -24,7 +24,7 @@ fritar|Cocina|Fríe a 170 °C 4 minutos u hornea a 200 °C 15 minutos dando vuel
 *Congela los nuggets crudos en bandeja: duran 3 meses.
 !Masa muy blanda: agrega una cucharada de pan rallado.
 >Salsa de miel y mostaza
-=63|sl,sg|430,36,34,16|Tiras de pollo con cereal cornflakes, crujientes.
+=63|sl|350,37,18,14|Tiras de pollo con cereal cornflakes, crujientes.
 Pechuga en tiras=600 g; Cornflakes sin azúcar=3 tazas; Huevos=2; Pimentón=1 cdta; Ajo en polvo=1/2 cdta; Aceite=2 cdas; Sal=al gusto
 misturar|Tritura|Tritura los cornflakes con las manos (que queden trozos).|3
 misturar|Empaniza|Sazona las tiras, pásalas por huevo y luego por cereal.|8
@@ -32,7 +32,7 @@ assar|Hornea|Hornea a 200 °C rociadas con aceite 18 minutos, dando vuelta.|18
 *Al horno quedan crujientes sin freír.
 !Cereal azucarado: se quema.
 >Salsa barbacoa
-=64|sl,pic|560,34,38,28|Pollo frito coreano, glaseado picante dulce.
+=64|sl,pic|650,29,52,35|Pollo frito coreano, glaseado picante dulce.
 Alitas o muslos en trozos=1 kg; Fécula de maíz=1 taza; Gochujang (pasta coreana) o salsa picante=3 cdas; Miel=3 cdas; Salsa de soya=2 cdas; Ajo=3 dientes; Jengibre=1 cdta; Ajonjolí=1 cda; Aceite para freír=1 L
 misturar|Enharina|Sazona con sal y cubre con fécula.|5
 fritar|Primera fritura|Fríe a 160 °C 8 minutos y deja reposar 5.|13
@@ -42,17 +42,17 @@ misturar|Baña|Mezcla el pollo con el glaseado y espolvorea ajonjolí.|1
 *La doble fritura es el secreto coreano del crujiente.
 !Glasear antes de servir de inmediato: se ablanda.
 >Arroz blanco y pepino encurtido
-=65|sl|420,34,18,24|Karaage: pollo frito japonés marinado en soya y jengibre.
+=65|sl|470,32,17,29|Karaage: pollo frito japonés marinado en soya y jengibre.
 Muslos deshuesados=700 g; Salsa de soya=3 cdas; Jengibre rallado=1 cda; Ajo=2 dientes; Sake o vino blanco=1 cda; Fécula de papa o maíz=1/2 taza; Aceite para freír=1 L; Limón=1
 cortar|Corta|Corta los muslos en trozos de 4 cm.|5
-temperar|Marina|Marina con soya, jengibre, ajo y sake 30 minutos.|30
+temperar|Marina|Marina con soya, jengibre, ajo y sake 30 minutos, en la nevera.|30
 misturar|Fécula|Escurre y cubre con fécula.|3
 fritar|Fríe|Fríe a 170 °C 4 minutos, reposa 3 y refríe 1 minuto a 190 °C.|8
 servir|Sirve|Sirve con limón.|1
 *Muslo, no pechuga: queda jugoso.
 !Exceso de marinada: la fécula se empasta.
 >Arroz y mayonesa japonesa
-=66|sl,sg,pic|480,32,6,36|Alitas búfalo picantes, al horno o fritas.
+=66|sl,sg,pic|510,33,1,41|Alitas búfalo picantes, al horno o fritas.
 Alitas=1,2 kg; Salsa picante tipo búfalo=1/2 taza; Mantequilla o aceite=3 cdas; Ajo en polvo=1 cdta; Polvo de hornear=1 cda; Sal=al gusto
 temperar|Seca|Seca las alitas y mezcla con polvo de hornear, sal y ajo.|5
 assar|Hornea|Hornea en rejilla a 220 °C 45 minutos, girando a la mitad.|45
@@ -61,7 +61,7 @@ misturar|Baña|Mezcla las alitas calientes con la salsa.|1
 *El polvo de hornear (no bicarbonato) seca la piel y la vuelve crujiente.
 !Salsa fría: no se adhiere.
 >Bastones de apio y salsa de queso azul
-=67|sl|480,34,30,24|Pollo empanizado con coco rallado.
+=67|sl|510,39,72,7|Pollo empanizado con coco rallado.
 Pechuga en tiras=600 g; Coco rallado sin azúcar=1 taza; Pan rallado=1/2 taza; Huevos=2; Harina=1/2 taza; Aceite=para freír u hornear; Sal y pimienta=al gusto
 misturar|Mezcla|Mezcla el coco con el pan rallado.|2
 misturar|Empaniza|Harina, huevo y la mezcla de coco.|8
@@ -69,7 +69,7 @@ fritar|Cocina|Fríe a 170 °C 3 minutos por lado u hornea a 200 °C 18 minutos.|
 *Sírvelo con salsa agridulce de maracuyá.
 !Fuego alto: el coco se quema rápido.
 >Salsa agridulce y arroz
-=68|sl|470,38,28,22|Pollo empanizado con panko, extra crujiente.
+=68|sl|460,40,29,20|Pollo empanizado con panko, extra crujiente.
 Filetes de pechuga=4; Panko=1 1/2 tazas; Huevos=2; Harina=1/2 taza; Aceite para freír=1 taza; Sal y pimienta=al gusto
 temperar|Sazona|Sazona los filetes.|3
 misturar|Empaniza|Harina, huevo y panko, presionando bien.|8
@@ -77,7 +77,7 @@ fritar|Fríe|Fríe a 170 °C 3–4 minutos por lado.|8
 *El panko absorbe menos aceite que el pan rallado común.
 !Moverlo mucho al freír: se cae el empanizado.
 >Ensalada de repollo
-=69||320,18,26,16|Croquetas de pollo cremosas por dentro, crujientes por fuera.
+=69||580,34,40,31|Croquetas de pollo cremosas por dentro, crujientes por fuera.
 Pollo cocido y desmenuzado=300 g; Leche=2 tazas; Harina=1/2 taza + para empanizar; Mantequilla=3 cdas; Cebolla=1/2; Nuez moscada=1 pizca; Huevos=2; Pan rallado=1 taza; Aceite para freír=1 L; Sal=al gusto
 refogar|Sofríe|Sofríe la cebolla en mantequilla, agrega la harina y cocina 1 minuto.|4
 cozinhar|Bechamel|Agrega la leche poco a poco batiendo hasta una masa espesa; suma pollo, sal y nuez moscada.|8
@@ -87,7 +87,7 @@ fritar|Fríe|Fríe a 180 °C hasta dorar.|5
 *Masa bien fría = croquetas que no se abren.
 !Aceite poco caliente: revientan.
 >Ensalada verde
-=70||380,22,26,20|Bolitas de pollo rellenas de queso.
+=70||570,45,35,27|Bolitas de pollo rellenas de queso.
 Pollo cocido y desmenuzado=400 g; Papas cocidas=2; Queso mozzarella en cubos=150 g; Huevos=2; Pan rallado=1 taza; Cebolleta=al gusto; Aceite para freír=1 L; Sal=al gusto
 misturar|Masa|Mezcla el pollo con el puré de papa, cebolleta y sal.|5
 misturar|Rellena|Forma bolitas con un cubo de queso dentro.|15
@@ -96,17 +96,17 @@ fritar|Fríe|Fríe a 180 °C hasta dorar.|5
 *Congela 20 minutos antes de freír: el queso no se escapa.
 !Bolitas grandes: el queso no se derrite.
 >Salsa de tomate
-=71||560,48,20,32|Cordon bleu: pollo relleno de jamón y queso, empanizado.
+=71||540,64,34,15|Cordon bleu: pollo relleno de jamón y queso, empanizado.
 Pechugas=4; Jamón=4 lonjas; Queso=4 lonjas; Huevos=2; Pan rallado=1 taza; Harina=1/2 taza; Aceite=para freír u hornear; Sal y pimienta=al gusto
 cortar|Abre|Abre las pechugas como libro y aplánalas.|8
 misturar|Rellena|Pon jamón y queso, cierra y asegura con palillos.|5
 misturar|Empaniza|Harina, huevo y pan rallado.|6
 fritar|Dora|Dora en sartén 3 minutos por lado.|6
-assar|Termina|Termina en horno a 190 °C 15 minutos.|15
+assar|Termina|Termina en horno a 190 °C 15 minutos. Está listo cuando el centro llega a 74 °C.|15
 *Retira los palillos antes de servir.
 !Bordes abiertos: el queso se escapa.
 >Puré de papas
-=72|sl|420,30,26,20|Pollo popcorn: bocaditos crujientes para picar.
+=72|sl|500,38,41,19|Pollo popcorn: bocaditos crujientes para picar.
 Pechuga en cubos de 2 cm=600 g; Harina=1 taza; Fécula=1/2 taza; Pimentón=1 cdta; Ajo en polvo=1 cdta; Leche o agua con limón=1 taza; Aceite para freír=1 L; Sal=al gusto
 temperar|Remoja|Remoja los cubos en la leche con sal 20 minutos.|20
 misturar|Enharina|Mezcla harina, fécula y especias; cubre los cubos.|5
@@ -114,7 +114,7 @@ fritar|Fríe|Fríe a 175 °C 3–4 minutos en tandas.|8
 *La fécula en la mezcla da más crujiente.
 !Cubos de diferentes tamaños: unos se secan y otros quedan crudos.
 >Salsas para mojar
-=73|sl|470,40,26,22|Schnitzel de pollo a la alemana, muy fino y crujiente.
+=73|sl|480,40,33,20|Schnitzel de pollo a la alemana, muy fino y crujiente.
 Filetes de pechuga=4; Huevos=2; Pan rallado=1 taza; Harina=1/2 taza; Aceite=1 taza; Limón=1; Sal y pimienta=al gusto
 cortar|Aplana|Aplana los filetes a 5 mm entre plásticos.|8
 misturar|Empaniza|Harina, huevo batido y pan rallado sin presionar.|6
@@ -123,15 +123,15 @@ servir|Sirve|Sirve con limón.|1
 *Mover la sartén hace que la costra se separe y quede aireada.
 !Presionar el pan rallado: no se infla.
 >Ensalada de papa
-=74|sl,sg|460,36,26,22|Pollo frito con harina de maíz, crujiente y sin gluten.
+=74|sl,sg|660,31,43,40|Pollo frito con harina de maíz, crujiente y sin gluten.
 Presas pequeñas=1 kg; Harina de maíz fina=1 taza; Fécula=1/2 taza; Ajo=3 dientes; Limón=1; Pimentón=1 cdta; Aceite para freír=1 L; Sal=al gusto
-temperar|Marina|Marina con ajo, limón y sal 30 minutos.|30
+temperar|Marina|Marina con ajo, limón y sal 30 minutos, en la nevera.|30
 misturar|Enharina|Mezcla harina de maíz, fécula y pimentón; cubre el pollo.|5
 fritar|Fríe|Fríe a 165 °C 12 minutos hasta dorar y cocinar por dentro.|12
 *La harina de maíz da un crujiente diferente y dorado.
 !Fuego alto: dora por fuera y queda crudo.
 >Vinagreta
-=75|sl|520,36,40,22|Katsu de pollo con salsa tonkatsu casera.
+=75|sl|490,40,36,20|Katsu de pollo con salsa tonkatsu casera.
 Filetes de pechuga=4; Panko=1 1/2 tazas; Huevos=2; Harina=1/2 taza; Kétchup=3 cdas; Salsa inglesa=2 cdas; Salsa de soya=1 cda; Azúcar=1 cdta; Aceite para freír=1 taza; Sal=al gusto
 misturar|Salsa|Mezcla kétchup, salsa inglesa, soya y azúcar.|2
 misturar|Empaniza|Sazona, pasa por harina, huevo y panko.|8
@@ -140,7 +140,7 @@ servir|Sirve|Corta en tiras y sirve con salsa y repollo en juliana.|2
 *Corta con cuchillo afilado en un solo movimiento: no se despega el panko.
 !Freír a fuego alto: el panko se quema.
 >Arroz blanco y repollo
-=76|sl|420,42,14,22|Pollo empanizado con parmesano y hierbas.
+=76||380,41,11,18|Pollo empanizado con parmesano y hierbas.
 Filetes de pechuga=4; Parmesano rallado=1/2 taza; Pan rallado=1/2 taza; Perejil y orégano=1 cda; Huevos=2; Aceite=2 cdas; Sal y pimienta=al gusto
 misturar|Mezcla|Mezcla parmesano, pan rallado y hierbas.|2
 misturar|Empaniza|Pasa por huevo y por la mezcla.|6
@@ -148,7 +148,7 @@ assar|Hornea|Hornea a 200 °C rociado con aceite 20 minutos.|20
 *Al horno sobre rejilla queda crujiente por ambos lados.
 !Pan rallado sin parmesano: pierde sabor.
 >Pasta con tomate
-=77|sl|440,34,22,24|Tempura de pollo ligera y aireada.
+=77|sl|420,32,31,18|Tempura de pollo ligera y aireada.
 Pechuga en tiras=500 g; Harina=1 taza; Fécula=1/4 taza; Agua con gas muy fría=1 taza; Huevo=1; Aceite para freír=1 L; Salsa de soya=para servir; Sal=al gusto
 misturar|Masa|Mezcla apenas harina, fécula, huevo y agua helada (con grumos está bien).|2
 fritar|Fríe|Pasa las tiras sazonadas por la masa y fríe a 180 °C 3 minutos.|8

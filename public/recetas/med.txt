@@ -1,4 +1,4 @@
-=244|sl,sg,lc|380,38,4,22|Pollo al limón italiano (pollo al limone).
+=244|sl,sg,lc|380,31,2,27|Pollo al limón italiano (pollo al limone).
 Muslos deshuesados=700 g; Limones=2; Ajo=3 dientes; Caldo=1/2 taza; Romero=1 rama; Aceite de oliva=3 cdas; Alcaparras=1 cda; Sal y pimienta=al gusto
 fritar|Dora|Dora el pollo en aceite 6 minutos por lado.|12
 refogar|Ajo|Agrega ajo y romero 1 minuto.|1
@@ -6,23 +6,23 @@ cozinhar|Salsa|Agrega jugo de limón, caldo y alcaparras; reduce 4 minutos.|4
 *Rodajas de limón doradas en la sartén decoran y perfuman.
 !Limón en exceso: amargo.
 >Papas al horno
-=245|sl,sg,lig|340,38,8,16|Souvlaki: brochetas griegas de pollo.
+=245|sl,sg,lig|300,38,1,15|Souvlaki: brochetas griegas de pollo.
 Pechuga en cubos=700 g; Limón=1; Orégano=2 cdtas; Ajo=3 dientes; Aceite de oliva=3 cdas; Sal=al gusto; Palitos=8
-temperar|Marina|Marina con limón, orégano, ajo y aceite 1 hora.|60
+temperar|Marina|Marina con limón, orégano, ajo y aceite 1 hora, en la nevera.|60
 grelhar|Asa|Ensarta y asa 12 minutos girando.|12
 *Sirve con tzatziki y pan pita.
 !Cubos pequeños: se secan.
 >Tzatziki y pita
-=246||520,36,40,22|Gyros de pollo en pan pita con tzatziki.
+=246||490,39,36,19|Gyros de pollo en pan pita con tzatziki.
 Muslos deshuesados=700 g; Yogur=1 taza; Pepino=1/2; Ajo=3 dientes; Orégano=1 cdta; Pimentón=1 cdta; Pan pita=4; Tomate y cebolla=al gusto
-temperar|Marina|Marina el pollo con la mitad del yogur, ajo, orégano y pimentón 1 hora.|60
+temperar|Marina|Marina el pollo con la mitad del yogur, ajo, orégano y pimentón 1 hora, en la nevera.|60
 grelhar|Cocina|Cocina en sartén muy caliente y corta en tiras.|12
 misturar|Tzatziki|Mezcla yogur, pepino rallado escurrido, ajo y sal.|4
 servir|Arma|Pita, pollo, tzatziki, tomate y cebolla.|3
 *Pita caliente y flexible.
 !Pepino sin escurrir: tzatziki aguado.
 >Papas fritas
-=247|sl,sg|380,36,10,22|Pollo a la provenzal con tomate y hierbas.
+=247|sl,sg|580,36,5,44|Pollo a la provenzal con tomate y hierbas.
 Muslos=8; Tomates=3; Aceitunas negras=12; Ajo=4 dientes; Hierbas provenzales=1 cda; Vino blanco=1/2 taza; Aceite de oliva=3 cdas
 fritar|Dora|Dora el pollo.|10
 cozinhar|Guisa|Agrega ajo, tomate, hierbas y vino; tapa 30 minutos.|30
@@ -30,14 +30,14 @@ servir|Termina|Agrega aceitunas.|2
 *Lavanda culinaria (una pizca) si tienes: muy provenzal.
 !Mucha hierba seca: sabor a remedio.
 >Pan y arroz
-=248|sl,sg,lc|360,36,8,20|Pollo a la mediterránea con aceitunas, tomate y orégano.
+=248|sl,sg,lc|390,48,4,19|Pollo a la mediterránea con aceitunas, tomate y orégano.
 Pechugas=4; Tomates cherry=1 taza; Aceitunas=1/2 taza; Cebolla morada=1/2; Orégano=1 cdta; Ajo=2 dientes; Aceite de oliva=3 cdas
 assar|Bandeja|Pon todo en una bandeja con el pollo sazonado.|5
 assar|Hornea|Hornea a 200 °C 25 minutos.|25
 *Una sola bandeja: poco para lavar.
 !Pechuga mucho tiempo: se seca.
 >Cuscús o pan
-=249|sl,sg|360,40,2,20|Saltimbocca de pollo con jamón crudo y salvia.
+=249|sl,sg|290,36,1,12|Saltimbocca de pollo con jamón crudo y salvia.
 Filetes de pechuga=4; Jamón crudo=4 lonjas; Salvia=8 hojas; Vino blanco=1/2 taza; Aceite=2 cdas; Pimienta=al gusto
 misturar|Arma|Pon salvia y jamón sobre cada filete; sujeta con palillo.|5
 fritar|Dora|Dora primero del lado del jamón, luego el otro.|8
@@ -45,14 +45,14 @@ cozinhar|Salsa|Desglasa con vino y reduce.|3
 *Poca sal: el jamón ya sala.
 !Salvia seca: mejor fresca.
 >Puré
-=250|sl,sg|460,40,30,20|Pollo asado a la portuguesa con papas y aceite de oliva.
+=250|sl,sg|750,38,31,50|Pollo asado a la portuguesa con papas y aceite de oliva.
 Muslos=8; Papas pequeñas=800 g; Ajo=6 dientes; Pimentón=1 cdta; Laurel=2 hojas; Vino blanco=1/2 taza; Aceite de oliva=1/3 taza
 temperar|Sazona|Sazona con ajo, pimentón, vino y aceite.|10
 assar|Hornea|Hornea con las papas y laurel a 200 °C 50 minutos.|50
 *Aplasta las papas a la mitad (a murro): bordes crujientes.
 !Poco aceite: las papas se pegan.
 >Grelos o espinaca
-=251|sl,sg|480,36,26,24|Pollo con chorizo y garbanzos.
+=251|sl,sg|640,42,25,40|Pollo con chorizo y garbanzos.
 Muslos=6; Chorizo=150 g; Garbanzos cocidos=1 1/2 tazas; Pimiento=1; Cebolla=1; Ajo=3 dientes; Pimentón=1 cdta; Tomate=1 taza; Caldo=1 taza
 fritar|Dora|Dora chorizo y pollo.|10
 refogar|Sofríe|Cebolla, pimiento, ajo y pimentón.|5
@@ -60,7 +60,7 @@ cozinhar|Guisa|Tomate, caldo y garbanzos; 25 minutos.|25
 *El chorizo pinta y perfuma todo.
 !Pimentón quemado: amarga.
 >Pan
-=252|sl,sg|380,36,14,20|Pollo a la vasca con piperrada.
+=252|sl,sg|570,37,11,43|Pollo a la vasca con piperrada.
 Muslos=8; Pimientos verde y rojo=2; Cebolla=1; Tomates=3; Ajo=3 dientes; Aceite de oliva=3 cdas; Pimentón=1 cdta
 fritar|Dora|Dora el pollo.|10
 refogar|Piperrada|Pocha pimientos y cebolla 10 minutos; agrega tomate.|15
@@ -68,7 +68,7 @@ cozinhar|Une|Vuelve el pollo; 20 minutos.|20
 *Pochar = cocinar suave sin dorar.
 !Pimientos crudos: no es piperrada.
 >Pan
-=253|sg|480,36,18,28|Pollo a la normanda con manzana y crema.
+=253|sg|640,36,23,45|Pollo a la normanda con manzana y crema.
 Muslos=8; Manzanas=2; Cebolla=1; Sidra o jugo de manzana=1 taza; Crema de leche=150 g; Mantequilla=2 cdas
 fritar|Dora|Dora el pollo en mantequilla; reserva.|10
 fritar|Manzana|Dora la manzana en gajos y la cebolla.|6
@@ -77,14 +77,14 @@ misturar|Crema|Agrega crema y reduce 3 minutos.|3
 *Manzana ácida (verde): equilibra la crema.
 !Manzana harinosa: se deshace.
 >Puré
-=254|sl,sg|400,36,6,22|Pollo al vino blanco con hierbas.
+=254|sl,sg|560,35,5,39|Pollo al vino blanco con hierbas.
 Muslos=8; Vino blanco=1 taza; Cebolla=1; Ajo=3 dientes; Tomillo=2 ramas; Laurel=1; Aceite=2 cdas
 fritar|Dora|Dora el pollo.|10
 cozinhar|Guisa|Cebolla, ajo, hierbas y vino; tapa 30 minutos.|30
 *Vino seco, no dulce.
 !Sin evaporar el alcohol: sabor fuerte.
 >Arroz o pan
-=255|sg|520,36,36,24|Pollo con polenta cremosa y hongos.
+=255|sg|580,60,36,21|Pollo con polenta cremosa y hongos.
 Pechugas=4; Polenta instantánea=1 taza; Leche=2 tazas; Agua=2 tazas; Hongos=250 g; Parmesano=1/2 taza; Mantequilla=2 cdas; Ajo=2 dientes
 grelhar|Pollo|Plancha el pollo.|10
 fritar|Hongos|Saltea hongos con ajo y mantequilla.|6
@@ -93,44 +93,44 @@ servir|Sirve|Polenta, pollo en láminas y hongos.|2
 *Polenta cremosa, no firme.
 !Polenta en reposo: se endurece; sirve enseguida.
 >—
-=256||580,40,20,38|Pollo Kiev: relleno de mantequilla de hierbas, empanizado.
+=256||640,55,33,30|Pollo Kiev: relleno de mantequilla de hierbas, empanizado.
 Pechugas=4; Mantequilla=100 g; Perejil y eneldo=2 cdas; Ajo=1 diente; Huevos=2; Pan rallado=1 taza; Harina=1/2 taza; Aceite=para freír
 misturar|Mantequilla|Mezcla mantequilla, hierbas y ajo; forma cilindros y congela 20 minutos.|25
 misturar|Envuelve|Aplana las pechugas y envuelve la mantequilla, cerrando bien.|10
 misturar|Empaniza|Doble empanizado: harina, huevo, pan, huevo, pan.|10
-fritar|Cocina|Dora en aceite y termina en horno a 190 °C 15 minutos.|20
+fritar|Cocina|Dora en aceite y termina en horno a 190 °C 15 minutos. Está listo cuando el centro llega a 74 °C.|20
 *Al cortarlo, la mantequilla sale como un río.
 !Mal sellado: la mantequilla se escapa.
 >Puré y arvejas
-=257|sl,sg|460,36,26,22|Pollo Marbella con ciruelas, aceitunas y alcaparras.
+=257|sl,sg|680,35,22,48|Pollo Marbella con ciruelas, aceitunas y alcaparras.
 Muslos=8; Ciruelas pasas=1/2 taza; Aceitunas verdes=1/2 taza; Alcaparras=2 cdas; Ajo=4 dientes; Orégano=1 cdta; Vinagre=1/4 taza; Vino blanco=1/2 taza; Azúcar morena=2 cdas; Aceite=1/4 taza
-temperar|Marina|Marina todo menos azúcar y vino, toda la noche.|720
+temperar|Marina|Marina todo menos azúcar y vino, toda la noche, en la nevera.|720
 assar|Hornea|Pon en bandeja, rocía vino y azúcar; hornea a 180 °C 50 minutos.|50
 *Clásico de los años 80: dulce, salado y ácido.
 !Marinar poco: menos sabor.
 >Cuscús
-=258|sg,lc|400,40,8,24|Pollo con feta y tomate al horno.
+=258|sg,lc|460,55,3,24|Pollo con feta y tomate al horno.
 Pechugas=4; Queso feta=150 g; Tomates cherry=1 1/2 tazas; Orégano=1 cdta; Ajo=2 dientes; Aceite de oliva=3 cdas
 assar|Bandeja|Pollo sazonado, tomates, ajo y feta desmigado en una fuente.|5
 assar|Hornea|Hornea a 200 °C 25 minutos.|25
 *Rocía aceite y orégano antes de servir.
 !Mucha sal: el feta ya sala.
 >Pan o pasta
-=259|sl,sg|460,38,34,20|Pollo a la griega con papas, limón y orégano.
+=259|sl,sg|770,40,40,50|Pollo a la griega con papas, limón y orégano.
 Muslos=8; Papas=1 kg; Limones=2; Orégano=1 cda; Ajo=5 dientes; Caldo=1 taza; Aceite de oliva=1/3 taza
-temperar|Marina|Marina con limón, orégano, ajo y aceite.|20
+temperar|Marina|Marina con limón, orégano, ajo y aceite, en la nevera.|20
 assar|Hornea|Hornea con las papas en gajos y el caldo a 200 °C 60 minutos.|60
 *Las papas absorben limón y caldo: son la estrella.
 !Sin caldo: las papas se secan.
 >Ensalada griega
-=260|sl,sg|360,34,20,14|Pollo a la jardinera con verduras.
+=260|sl,sg|570,40,26,33|Pollo a la jardinera con verduras.
 Muslos=8; Zanahorias=2; Arvejas=1 taza; Papas=2; Cebolla=1; Tomate=2; Caldo=2 tazas
 fritar|Dora|Dora el pollo.|10
 cozinhar|Guisa|Verduras y caldo; 30 minutos.|30
 *Plato de domingo.
 !Arvejas desde el inicio: pierden color.
 >Pan
-=261|sl,sg|400,36,10,22|Pollo Marengo con tomate y champiñones.
+=261|sl,sg|570,37,5,43|Pollo Marengo con tomate y champiñones.
 Muslos=8; Champiñones=200 g; Tomates=3; Ajo=3 dientes; Vino blanco=1/2 taza; Perejil=al gusto; Aceite=3 cdas
 fritar|Dora|Dora el pollo.|10
 cozinhar|Guisa|Ajo, tomate y vino; 25 minutos.|25
@@ -138,7 +138,7 @@ fritar|Champiñones|Saltea champiñones y agrégalos.|5
 *Plato creado para Napoleón.
 !Champiñones en el guiso desde el inicio: se ablandan.
 >Pan tostado
-=262||620,40,52,26|Pollo Tetrazzini: pasta gratinada con pollo y champiñones.
+=262||680,45,65,25|Pollo Tetrazzini: pasta gratinada con pollo y champiñones.
 Espaguetis=300 g; Pollo desmenuzado=400 g; Champiñones=200 g; Crema de leche=200 g; Caldo=1 taza; Parmesano=1/2 taza; Mantequilla=2 cdas; Harina=2 cdas
 cozinhar|Pasta|Cocina la pasta al dente.|10
 cozinhar|Salsa|Mantequilla, champiñones, harina, caldo y crema.|8

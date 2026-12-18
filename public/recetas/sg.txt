@@ -1,4 +1,4 @@
-=171||300,14,34,12|Coxinha: croqueta brasileña en forma de muslo, rellena de pollo (rinde 25).
+=171||820,47,93,28|Coxinha: croqueta brasileña en forma de muslo, rellena de pollo (rinde 25).
 Caldo de pollo=2 tazas; Harina=2 tazas; Mantequilla=1 cda; Pollo cocido desmenuzado=400 g; Queso crema=3 cdas; Cebolla=1; Ajo=2 dientes; Huevos=2; Pan rallado=2 tazas; Aceite para freír=1 L
 refogar|Relleno|Sofríe cebolla y ajo, agrega pollo y queso crema; enfría.|10
 cozinhar|Masa|Hierve el caldo con mantequilla, agrega la harina de golpe y revuelve hasta despegar de la olla.|5
@@ -9,7 +9,7 @@ fritar|Fríe|Fríe a 180 °C hasta dorar.|10
 *Masa tibia y manos aceitadas: no se pega.
 !Aceite frío: se abren.
 >Salsa picante
-=172||280,10,26,16|Empanaditas (empadas) de masa quebrada con pollo (rinde 20).
+=172||870,34,75,48|Empanaditas (empadas) de masa quebrada con pollo (rinde 20).
 Harina=3 tazas; Mantequilla fría=200 g; Huevo=1 + 1 yema; Sal=1 cdta; Pollo desmenuzado=300 g; Tomate=1; Aceitunas=8; Cebolla=1/2; Arvejas=1/4 taza
 misturar|Masa|Arena la harina con la mantequilla, agrega huevo y sal hasta unir; reposa 30 minutos.|40
 refogar|Relleno|Sofríe cebolla, tomate, pollo, arvejas y aceitunas.|8
@@ -18,7 +18,7 @@ assar|Hornea|Pinta con yema y hornea a 180 °C 30 minutos.|30
 *Masa fría y poco amasada: queda quebradiza.
 !Relleno líquido: humedece la masa.
 >—
-=173||380,20,36,18|Tarta de pollo de licuadora, la más fácil.
+=173||830,50,57,44|Tarta de pollo de licuadora, la más fácil.
 Huevos=3; Leche=2 tazas; Aceite=1/2 taza; Harina=2 tazas; Queso rallado=1/2 taza; Polvo de hornear=1 cda; Pollo desmenuzado guisado=400 g; Maíz=1/2 taza
 misturar|Masa|Licúa huevos, leche, aceite, harina y queso; agrega el polvo de hornear con cuchara.|5
 misturar|Arma|Pon la mitad de la masa en molde, el relleno y cubre con el resto.|5
@@ -26,7 +26,7 @@ assar|Hornea|Hornea a 180 °C 40 minutos hasta dorar.|40
 *Relleno bien sazonado: la masa es neutra.
 !Abrir el horno al inicio: baja.
 >Ensalada
-=174||420,20,38,20|Tarta de pollo con masa quebrada.
+=174||820,41,64,43|Tarta de pollo con masa quebrada.
 Harina=2 1/2 tazas; Mantequilla=150 g; Huevo=1; Pollo guisado=400 g; Crema de leche=100 g; Cebolla=1; Tomate=1; Yema=1
 misturar|Masa|Une harina, mantequilla y huevo; reposa 30 minutos.|35
 refogar|Relleno|Pollo con cebolla, tomate y crema.|10
@@ -35,7 +35,7 @@ assar|Hornea|Pinta con yema y hornea a 180 °C 40 minutos.|40
 *Pincha la tapa: sale el vapor.
 !Masa con mucho agua: queda dura.
 >Ensalada
-=175||320,14,30,16|Pasteles fritos de feria rellenos de pollo.
+=175||560,29,52,26|Pasteles fritos de feria rellenos de pollo.
 Masa de pastel (discos)=12; Pollo desmenuzado=300 g; Queso crema=3 cdas; Aceitunas=8; Aceite para freír=1 L
 misturar|Relleno|Mezcla pollo, queso crema y aceitunas.|3
 misturar|Arma|Rellena los discos, cierra y sella con tenedor.|10
@@ -43,7 +43,7 @@ fritar|Fríe|Fríe a 190 °C hasta inflar y dorar.|6
 *Aceite bien caliente: la masa hace burbujas.
 !Relleno en los bordes: se abren.
 >Jugo de caña
-=176||280,14,32,10|Sfihas abiertas de pollo (rinde 16).
+=176||580,33,76,15|Sfihas abiertas de pollo (rinde 16).
 Harina=3 tazas; Levadura=10 g; Agua tibia=1 taza; Aceite=3 cdas; Pollo picado o desmenuzado=300 g; Tomate=1; Cebolla=1; Limón=1; Sal=al gusto
 misturar|Masa|Mezcla harina, levadura, agua, aceite y sal; amasa y deja crecer 1 hora.|70
 misturar|Relleno|Mezcla pollo, tomate y cebolla picados, limón y sal.|5
@@ -52,7 +52,7 @@ assar|Hornea|Hornea a 200 °C 15 minutos.|15
 *Relleno escurrido: base crujiente.
 !Masa sin crecer: queda dura.
 >Limón
-=177||520,24,40,28|Empadão goiano: tarta grande con pollo, chorizo, palmito y queso.
+=177||940,57,54,54|Empadão goiano: tarta grande con pollo, chorizo, palmito y queso.
 Masa quebrada=1 receta doble; Pollo guisado=400 g; Chorizo=150 g; Palmito=1 taza; Queso fresco=150 g; Huevos duros=2; Aceitunas=10; Yema=1
 fritar|Chorizo|Dora el chorizo.|6
 misturar|Relleno|Mezcla pollo, chorizo, palmito, queso, huevo y aceitunas.|5
@@ -61,7 +61,7 @@ assar|Hornea|Pinta con yema y hornea a 180 °C 45 minutos.|45
 *Es el plato de fiesta de Goiás.
 !Relleno seco: agrega un poco de caldo.
 >Ensalada
-=178||440,22,24,30|Quiche de pollo.
+=178||450,38,9,28|Quiche de pollo.
 Masa quebrada=1; Pollo desmenuzado=300 g; Huevos=3; Crema de leche=1 taza; Queso rallado=1 taza; Cebolla=1/2; Nuez moscada=1 pizca
 assar|Precocina la masa|Forra el molde y hornea la masa 10 minutos a 190 °C.|10
 misturar|Relleno|Bate huevos, crema, queso y nuez moscada; agrega pollo y cebolla.|4
@@ -69,7 +69,7 @@ assar|Hornea|Vierte en la masa y hornea a 180 °C 30 minutos.|30
 *Precocinar la masa evita base cruda.
 !Horno fuerte: el relleno se infla y agrieta.
 >Ensalada verde
-=179||420,22,34,22|Tarta de pollo con palmito.
+=179||640,32,57,32|Tarta de pollo con palmito.
 Masa quebrada=1 receta; Pollo guisado=300 g; Palmito=1 taza; Crema de leche=100 g; Cebolla=1; Tomate=1; Yema=1
 refogar|Relleno|Sofríe cebolla y tomate, agrega pollo, palmito y crema.|8
 misturar|Arma|Forra el molde, rellena y tapa.|10
@@ -77,14 +77,14 @@ assar|Hornea|Pinta con yema y hornea a 180 °C 40 minutos.|40
 *Palmito al final del sofrito: no se deshace.
 !Relleno caliente sobre masa cruda: se derrite la mantequilla.
 >Ensalada
-=180||260,12,26,12|Enrolladitos de pollo con masa (rinde 20).
+=180||710,38,63,32|Enrolladitos de pollo con masa (rinde 20).
 Masa de pan o de hojaldre=500 g; Pollo desmenuzado=300 g; Queso=100 g; Orégano=al gusto; Yema=1
 misturar|Arma|Corta la masa en rectángulos, rellena con pollo y queso y enrolla.|20
 assar|Hornea|Pinta con yema y hornea a 200 °C 20 minutos.|20
 *Ideal para fiestas y loncheras.
 !Relleno húmedo: se abren.
 >—
-=181||300,12,28,16|Risoles de pollo, media luna empanizada.
+=181||720,38,79,26|Risoles de pollo, media luna empanizada.
 Caldo=2 tazas; Harina=2 tazas; Mantequilla=1 cda; Pollo desmenuzado=300 g; Queso crema=3 cdas; Huevos=2; Pan rallado=1 1/2 tazas; Aceite para freír=1 L
 cozinhar|Masa|Como la coxinha: caldo con mantequilla y harina hasta despegar.|6
 misturar|Arma|Estira, corta discos, rellena y cierra en media luna.|25
@@ -93,7 +93,7 @@ fritar|Fríe|Fríe a 180 °C.|8
 *Sella bien los bordes con huevo.
 !Bordes sin sellar: se abren al freír.
 >—
-=182||380,18,48,12|Pan casero trenzado relleno de pollo.
+=182||820,47,102,23|Pan casero trenzado relleno de pollo.
 Harina=4 tazas; Levadura=10 g; Leche tibia=1 taza; Huevo=1; Azúcar=1 cda; Mantequilla=3 cdas; Pollo desmenuzado=400 g; Queso crema=4 cdas; Sal=1 cdta
 misturar|Masa|Amasa todo menos el relleno; crece 1 hora.|70
 misturar|Arma|Estira un rectángulo, rellena el centro, corta tiras a los lados y trénzalas encima.|15
@@ -101,14 +101,14 @@ assar|Hornea|Crece 20 minutos, pinta con huevo y hornea a 180 °C 30 minutos.|50
 *Queda lindo y rinde para 8 personas.
 !Mucho relleno: no se cierra la trenza.
 >—
-=183||560,30,60,22|Calzone de pollo (pizza cerrada).
+=183||770,49,96,20|Calzone de pollo (pizza cerrada).
 Masa de pizza=2 bollos; Pollo desmenuzado=300 g; Mozzarella=150 g; Ricota=100 g; Orégano=al gusto
 misturar|Arma|Estira, rellena la mitad y cierra doblando; sella bien.|8
 assar|Hornea|Haz un corte arriba y hornea a 230 °C 15 minutos.|15
 *El corte deja salir el vapor.
 !Sin sellar: se abre.
 >Salsa de tomate
-=184||420,22,32,22|Pastel salado de pollo para fiestas.
+=184||720,41,70,29|Pastel salado de pollo para fiestas.
 Pan de molde sin corteza=1 paquete; Pollo desmenuzado=400 g; Mayonesa=1 taza; Zanahoria rallada=1; Leche=1/2 taza; Papas paja=1 taza
 misturar|Relleno|Mezcla pollo, mayonesa y zanahoria.|4
 misturar|Arma|Capas de pan humedecido en leche y relleno.|15
@@ -116,7 +116,7 @@ servir|Enfría|Cubre con mayonesa y papas paja; enfría 2 horas.|120
 *Clásico de cumpleaños brasileño.
 !Pan muy mojado: se desarma.
 >—
-=185|sg|380,24,34,16|Tarta de pollo con base de puré de papa.
+=185|sg|450,39,38,15|Tarta de pollo con base de puré de papa.
 Papas=1 kg; Mantequilla=2 cdas; Leche=1/2 taza; Pollo guisado=400 g; Queso rallado=1/2 taza
 cozinhar|Puré|Cocina las papas y haz puré con mantequilla y leche.|25
 misturar|Arma|Capa de puré, pollo, otra capa de puré.|8
@@ -124,7 +124,7 @@ assar|Gratina|Cubre con queso y hornea a 200 °C 20 minutos.|20
 *Puré firme: la tarta se corta en porciones.
 !Puré líquido: no se sostiene.
 >Ensalada
-=186||400,18,30,24|Hojaldre relleno de pollo.
+=186||890,34,58,58|Hojaldre relleno de pollo.
 Masa de hojaldre=2 láminas; Pollo desmenuzado=300 g; Queso crema=4 cdas; Champiñones=100 g; Yema=1
 misturar|Relleno|Saltea champiñones y mezcla con pollo y queso crema.|8
 misturar|Arma|Rellena una lámina, cubre con la otra y sella.|6
@@ -132,7 +132,7 @@ assar|Hornea|Pinta con yema y hornea a 200 °C 25 minutos.|25
 *Hojaldre bien frío: sube más.
 !Relleno caliente: derrite el hojaldre.
 >Ensalada
-=187|sl|340,26,30,12|Kibbeh de pollo al horno.
+=187|sl|400,29,30,19|Kibbeh de pollo al horno.
 Trigo burgol=1 taza; Pollo picado=500 g; Cebolla=1; Hierbabuena=1 puñado; Comino=1 cdta; Aceite=3 cdas; Sal=al gusto
 misturar|Burgol|Remoja el burgol 30 minutos y escurre bien.|30
 misturar|Masa|Mezcla burgol, pollo, cebolla, hierbabuena y especias.|5
@@ -140,14 +140,14 @@ assar|Hornea|Extiende en fuente, marca rombos, rocía aceite y hornea a 200 °C 
 *Aprieta bien el burgol escurrido.
 !Burgol mojado: masa blanda.
 >Yogur y limón
-=188||260,14,24,12|Muffins salados de pollo (rinde 12).
+=188||550,32,38,29|Muffins salados de pollo (rinde 12).
 Harina=1 1/2 tazas; Huevos=2; Leche=3/4 taza; Aceite=1/3 taza; Polvo de hornear=1 cda; Pollo desmenuzado=250 g; Queso rallado=1/2 taza; Cebolleta=al gusto
 misturar|Masa|Mezcla líquidos y secos sin batir de más; agrega pollo, queso y cebolleta.|5
 assar|Hornea|Llena moldes y hornea a 180 °C 25 minutos.|25
 *Ideal para lonchera.
 !Batir mucho: quedan duros.
 >—
-=189||320,16,32,14|Empanadas de pollo al horno (rinde 12).
+=189||640,33,58,31|Empanadas de pollo al horno (rinde 12).
 Masa de empanada=12 discos; Pollo desmenuzado=300 g; Cebolla=1; Pimiento=1/2; Huevo duro=1; Aceitunas=8; Comino=1/2 cdta; Yema=1
 refogar|Relleno|Sofríe cebolla y pimiento, agrega pollo y comino; enfría y suma huevo y aceitunas.|10
 misturar|Arma|Rellena, cierra y haz el repulgue.|15
